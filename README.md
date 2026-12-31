@@ -12,6 +12,8 @@ brings runs in a sandbox that names what it may reach.
 
 ## Try one from a checkout
 
+Plugins need a Rexa newer than 0.9.2, on macOS.
+
 ```sh
 rexa plugin check plugins/typst
 rexa plugin link plugins/typst

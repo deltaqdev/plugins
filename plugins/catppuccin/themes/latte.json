@@ -1,0 +1,109 @@
+{
+  "name": "Catppuccin Latte",
+  "appearance": "light",
+  "colors": {
+    "background": "#eff1f5",
+    "background_elevated": "#e6e9ef",
+    "background_selected": "#ccd0da",
+    "comment_mark": "#8839ef40",
+    "hunk_line": "#1e66f526",
+    "hunk_gutter_hover": "#1e66f5",
+    "hunk_gutter_hover_glyph": "#eff1f5",
+    "drive_accent": "#fe640b",
+    "text": {
+      "primary": "#4c4f69",
+      "secondary": "#5c5f77",
+      "subtle": "#7c7f93",
+      "muted": "#9ca0b0"
+    },
+    "accent": {
+      "green": "#40a02b",
+      "red": "#d20f39",
+      "yellow": "#df8e1d",
+      "blue": "#1e66f5"
+    },
+    "border": {
+      "default": "#ccd0da",
+      "highlight": "#7287fd"
+    },
+    "editor": {
+      "cursor": "#dc8a78",
+      "selection": "#7c7f9340",
+      "line_number": "#8c8fa1",
+      "line_number_active": "#7287fd",
+      "indent_guide": "#bcc0cc"
+    },
+    "terminal": {
+      "cursor": "#dc8a78",
+      "ansi": [
+        "#5c5f77",
+        "#d20f39",
+        "#40a02b",
+        "#df8e1d",
+        "#1e66f5",
+        "#ea76cb",
+        "#179299",
+        "#acb0be",
+        "#6c6f85",
+        "#de293e",
+        "#49af3d",
+        "#eea02d",
+        "#456eff",
+        "#fe85d8",
+        "#2d9fa8",
+        "#bcc0cc"
+      ]
+    },
+    "swimlane": {
+      "local": "#1e66f5",
+      "remote": "#8839ef",
+      "base": "#fe640b",
+      "branch_1": "#df8e1d",
+      "branch_2": "#ea76cb",
+      "branch_3": "#e64553",
+      "branch_4": "#179299",
+      "branch_5": "#7287fd",
+      "dim": "#9ca0b0"
+    },
+    "syntax": {
+      "keyword": "#8839ef",
+      "function": "#1e66f5",
+      "function.builtin": "#fe640b",
+      "type": "#df8e1d",
+      "string": "#40a02b",
+      "string.special": "#ea76cb",
+      "escape": "#ea76cb",
+      "comment": "#7c7f93",
+      "number": "#fe640b",
+      "constant": "#fe640b",
+      "boolean": "#fe640b",
+      "property": "#1e66f5",
+      "operator": "#04a5e5",
+      "variable": "#4c4f69",
+      "variable.builtin": "#d20f39",
+      "variable.parameter": "#e64553",
+      "parameter": "#e64553",
+      "punctuation": "#7c7f93",
+      "attribute": "#df8e1d",
+      "constructor": "#df8e1d",
+      "module": "#df8e1d",
+      "namespace": "#df8e1d",
+      "label": "#209fb5",
+      "tag": "#1e66f5",
+      "embedded": "#4c4f69",
+      "markup": "#4c4f69",
+      "markup.heading": "#d20f39",
+      "markup.link": "#1e66f5",
+      "markup.raw": "#40a02b",
+      "markup.list": "#179299",
+      "markup.quote": "#ea76cb",
+      "text": "#4c4f69",
+      "text.title": "#d20f39",
+      "text.literal": "#40a02b",
+      "text.uri": "#1e66f5",
+      "text.reference": "#7287fd",
+      "diff.plus": "#40a02b",
+      "diff.minus": "#d20f39"
+    }
+  }
+}

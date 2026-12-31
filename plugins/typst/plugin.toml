@@ -1,0 +1,58 @@
+id = "rexa.typst"
+name = "Typst"
+version = "0.1.0"
+api = "1"
+description = "Typst highlighting, outline and the Tinymist language server."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "typst"
+extensions = ["typ"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "$", close = "$" },
+]
+autoclose_before = ";:.,=}])$ \n\t"
+grammar = "typst"
+queries = "languages/typst"
+
+[[grammar]]
+name = "typst"
+path = "grammars/typst.wasm"
+sha256 = "dbbf890c26343146e9e4a646d766211c2171f853b1807dad6bd510aeb3067737"
+repository = "https://github.com/uben0/tree-sitter-typst"
+rev = "46cf4ded12ee974a70bf8457263b67ad7ee0379d"
+
+# Tinymist reads the project and fetches the packages a document imports.
+[[language_server]]
+name = "tinymist"
+label = "Tinymist"
+languages = ["typst"]
+command = "tinymist"
+args = ["lsp"]
+root_markers = ["typst.toml"]
+
+[language_server.env]
+TYPST_PACKAGE_CACHE_PATH = "${cache}/packages"
+
+[language_server.sandbox]
+read = ["~/Library/Fonts"]
+network = ["packages.typst.org"]
+
+# github.com/Myriad-Dreamin/tinymist v0.15.14
+[language_server.download.darwin-aarch64]
+url = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.14/tinymist-aarch64-apple-darwin.tar.gz"
+sha256 = "2fb28a4d3e31e0e5502cb9243561a94f594bfbd6a3caeed0ead71d2fbbc41669"
+binary = "tinymist-aarch64-apple-darwin/tinymist"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.14/tinymist-x86_64-apple-darwin.tar.gz"
+sha256 = "d95aa2621b6b4f5493a22cbfa901a4d3cc1ca225d80e511fe263fa184f57e68d"
+binary = "tinymist-x86_64-apple-darwin/tinymist"

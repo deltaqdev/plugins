@@ -1,0 +1,109 @@
+{
+  "name": "Catppuccin Frappé",
+  "appearance": "dark",
+  "colors": {
+    "background": "#303446",
+    "background_elevated": "#292c3c",
+    "background_selected": "#414559",
+    "comment_mark": "#ca9ee640",
+    "hunk_line": "#8caaee26",
+    "hunk_gutter_hover": "#8caaee",
+    "hunk_gutter_hover_glyph": "#303446",
+    "drive_accent": "#ef9f76",
+    "text": {
+      "primary": "#c6d0f5",
+      "secondary": "#b5bfe2",
+      "subtle": "#949cbb",
+      "muted": "#737994"
+    },
+    "accent": {
+      "green": "#a6d189",
+      "red": "#e78284",
+      "yellow": "#e5c890",
+      "blue": "#8caaee"
+    },
+    "border": {
+      "default": "#414559",
+      "highlight": "#babbf1"
+    },
+    "editor": {
+      "cursor": "#f2d5cf",
+      "selection": "#949cbb40",
+      "line_number": "#838ba7",
+      "line_number_active": "#babbf1",
+      "indent_guide": "#51576d"
+    },
+    "terminal": {
+      "cursor": "#f2d5cf",
+      "ansi": [
+        "#51576d",
+        "#e78284",
+        "#a6d189",
+        "#e5c890",
+        "#8caaee",
+        "#f4b8e4",
+        "#81c8be",
+        "#a5adce",
+        "#626880",
+        "#e67172",
+        "#8ec772",
+        "#d9ba73",
+        "#7b9ef0",
+        "#f2a4db",
+        "#5abfb5",
+        "#b5bfe2"
+      ]
+    },
+    "swimlane": {
+      "local": "#8caaee",
+      "remote": "#ca9ee6",
+      "base": "#ef9f76",
+      "branch_1": "#e5c890",
+      "branch_2": "#f4b8e4",
+      "branch_3": "#ea999c",
+      "branch_4": "#81c8be",
+      "branch_5": "#babbf1",
+      "dim": "#737994"
+    },
+    "syntax": {
+      "keyword": "#ca9ee6",
+      "function": "#8caaee",
+      "function.builtin": "#ef9f76",
+      "type": "#e5c890",
+      "string": "#a6d189",
+      "string.special": "#f4b8e4",
+      "escape": "#f4b8e4",
+      "comment": "#949cbb",
+      "number": "#ef9f76",
+      "constant": "#ef9f76",
+      "boolean": "#ef9f76",
+      "property": "#8caaee",
+      "operator": "#99d1db",
+      "variable": "#c6d0f5",
+      "variable.builtin": "#e78284",
+      "variable.parameter": "#ea999c",
+      "parameter": "#ea999c",
+      "punctuation": "#949cbb",
+      "attribute": "#e5c890",
+      "constructor": "#e5c890",
+      "module": "#e5c890",
+      "namespace": "#e5c890",
+      "label": "#85c1dc",
+      "tag": "#8caaee",
+      "embedded": "#c6d0f5",
+      "markup": "#c6d0f5",
+      "markup.heading": "#e78284",
+      "markup.link": "#8caaee",
+      "markup.raw": "#a6d189",
+      "markup.list": "#81c8be",
+      "markup.quote": "#f4b8e4",
+      "text": "#c6d0f5",
+      "text.title": "#e78284",
+      "text.literal": "#a6d189",
+      "text.uri": "#8caaee",
+      "text.reference": "#babbf1",
+      "diff.plus": "#a6d189",
+      "diff.minus": "#e78284"
+    }
+  }
+}

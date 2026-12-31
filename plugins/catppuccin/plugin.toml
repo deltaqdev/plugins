@@ -1,0 +1,19 @@
+id = "rexa.catppuccin"
+name = "Catppuccin"
+version = "0.1.0"
+api = "1"
+description = "The four Catppuccin flavors."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/latte.json"
+
+[[theme]]
+path = "themes/frappe.json"
+
+[[theme]]
+path = "themes/macchiato.json"
+
+[[theme]]
+path = "themes/mocha.json"

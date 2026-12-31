@@ -1,0 +1,32 @@
+id = "rexa.rust"
+name = "Rust"
+version = "0.1.0"
+api = "1"
+description = "rust-analyzer in a sandbox: a project's build scripts and macros cannot open the rest of your files, and can reach only crates.io."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language_server]]
+name = "rust-analyzer"
+label = "Rust"
+languages = ["rust"]
+command = "rust-analyzer"
+root_markers = ["Cargo.toml", "rust-project.json"]
+install = "rustup component add rust-analyzer"
+
+# A download folder of its own: in the developer's, a build script could change
+# a crate that a later `cargo build` compiles outside the sandbox.
+[language_server.env]
+CARGO_HOME = "${cache}/cargo"
+# rustup's, which picks the toolchain rust-analyzer comes from. Left out where
+# there is no rustup.
+CARGO = "~/.cargo/bin/cargo"
+
+[language_server.initialization_options.cargo]
+targetDir = "${project_cache}/target"
+
+[language_server.sandbox]
+read = ["~/.rustup", "~/.cargo"]
+write = ["${project}/Cargo.lock"]
+deny = ["~/.cargo/credentials.toml", "~/.cargo/credentials"]
+network = ["index.crates.io", "static.crates.io"]

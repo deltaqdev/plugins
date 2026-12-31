@@ -1,0 +1,21 @@
+name: check
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  # A shipped grammar is the one its pinned commit builds, byte for byte.
+  grammars:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild every grammar
+        run: |
+          for plugin in plugins/*/; do
+            grep -q '^\[\[grammar\]\]' "$plugin/plugin.toml" || continue
+            scripts/build-grammar.sh "${plugin%/}"
+          done
+      - name: Compare with what is committed
+        run: git diff --exit-code -- plugins

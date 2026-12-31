@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "= Results": "markup.heading",
+    "import": "keyword",
+    "\"@preview": "string",
+    "// a remark": "comment",
+    "let": "keyword",
+    "greet": "function",
+    "none": "constant.builtin",
+    "return": "keyword",
+    "\"Hello ": "string",
+    "size": "property",
+    "11pt": "number",
+    "link": "function",
+    "fn": "keyword"
+  },
+  "outline": ["Results", "greet"]
+}

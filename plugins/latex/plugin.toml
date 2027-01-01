@@ -1,4 +1,4 @@
-id = "rexa.latex"
+id = "latex"
 name = "LaTeX"
 version = "0.1.0"
 api = "1"

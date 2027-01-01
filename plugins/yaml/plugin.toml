@@ -1,4 +1,4 @@
-id = "rexa.yaml"
+id = "yaml"
 name = "YAML"
 version = "0.1.0"
 api = "1"

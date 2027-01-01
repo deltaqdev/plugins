@@ -1,4 +1,4 @@
-id = "rexa.bash"
+id = "bash"
 name = "Bash"
 version = "0.1.0"
 api = "1"

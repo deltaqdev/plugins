@@ -101,7 +101,7 @@ def theme(spec, entry):
 
 def manifest(plugin, spec):
     lines = [
-        f'id = "rexa.{plugin}"',
+        f'id = "{plugin}"',
         f'name = "{spec["name"]}"',
         'version = "0.1.0"',
         'api = "1"',

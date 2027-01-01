@@ -1,4 +1,4 @@
-id = "rexa.csv"
+id = "csv"
 name = "CSV"
 version = "0.1.0"
 api = "1"

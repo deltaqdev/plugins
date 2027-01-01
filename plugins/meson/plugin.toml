@@ -1,4 +1,4 @@
-id = "rexa.meson"
+id = "meson"
 name = "Meson"
 version = "0.1.0"
 api = "1"

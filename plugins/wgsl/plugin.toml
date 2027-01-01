@@ -1,4 +1,4 @@
-id = "rexa.wgsl"
+id = "wgsl"
 name = "WGSL"
 version = "0.1.0"
 api = "1"

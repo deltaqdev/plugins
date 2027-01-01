@@ -1,11 +1,11 @@
-id = "rexa.vue"
+id = "vue"
 name = "Vue"
 version = "0.1.0"
 api = "1"
 description = "Vue single-file components: template, style and TypeScript checks."
 license = "MIT"
 repository = "https://github.com/deltaqdev/plugins"
-requires = ["rexa.typescript"]
+requires = ["typescript"]
 offer_for = ["vue"]
 
 # Vue's TypeScript half runs in the TypeScript server, which asks nothing of this one;

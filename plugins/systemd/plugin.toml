@@ -1,4 +1,4 @@
-id = "rexa.systemd"
+id = "systemd"
 name = "Desktop and systemd units"
 version = "0.1.0"
 api = "1"

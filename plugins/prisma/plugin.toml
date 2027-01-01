@@ -1,4 +1,4 @@
-id = "rexa.prisma"
+id = "prisma"
 name = "Prisma"
 version = "0.1.0"
 api = "1"

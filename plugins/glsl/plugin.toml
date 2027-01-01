@@ -1,4 +1,4 @@
-id = "rexa.glsl"
+id = "glsl"
 name = "GLSL"
 version = "0.1.0"
 api = "1"

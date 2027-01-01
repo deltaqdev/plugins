@@ -1,4 +1,4 @@
-id = "rexa.erlang"
+id = "erlang"
 name = "Erlang"
 version = "0.1.0"
 api = "1"

@@ -1,4 +1,4 @@
-id = "rexa.toml"
+id = "toml"
 name = "TOML"
 version = "0.1.0"
 api = "1"

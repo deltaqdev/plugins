@@ -1,4 +1,4 @@
-id = "rexa.gleam"
+id = "gleam"
 name = "Gleam"
 version = "0.1.0"
 api = "1"

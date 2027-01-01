@@ -1,4 +1,4 @@
-id = "rexa.powershell"
+id = "powershell"
 name = "PowerShell"
 version = "0.1.0"
 api = "1"

@@ -1,11 +1,11 @@
-id = "rexa.astro"
+id = "astro"
 name = "Astro"
 version = "0.1.0"
 api = "1"
 description = "Astro components: errors, completion and hover, and .astro imports in TypeScript."
 license = "MIT"
 repository = "https://github.com/deltaqdev/plugins"
-requires = ["rexa.typescript"]
+requires = ["typescript"]
 offer_for = ["astro"]
 
 [[language_server]]

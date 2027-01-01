@@ -1,4 +1,4 @@
-id = "rexa.eslint"
+id = "eslint"
 name = "ESLint"
 version = "0.1.0"
 api = "1"

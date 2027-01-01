@@ -1,4 +1,4 @@
-id = "rexa.cmake"
+id = "cmake"
 name = "CMake"
 version = "0.1.0"
 api = "1"

@@ -1,4 +1,4 @@
-id = "rexa.terraform"
+id = "terraform"
 name = "Terraform"
 version = "0.1.0"
 api = "1"

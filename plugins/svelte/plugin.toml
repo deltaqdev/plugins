@@ -1,11 +1,11 @@
-id = "rexa.svelte"
+id = "svelte"
 name = "Svelte"
 version = "0.1.0"
 api = "1"
 description = "Svelte components: errors, completion and hover, and .svelte imports in TypeScript."
 license = "MIT"
 repository = "https://github.com/deltaqdev/plugins"
-requires = ["rexa.typescript"]
+requires = ["typescript"]
 offer_for = ["svelte"]
 
 [[language_server]]

@@ -1,4 +1,4 @@
-id = "rexa.nginx"
+id = "nginx"
 name = "nginx"
 version = "0.1.0"
 api = "1"

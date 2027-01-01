@@ -443,7 +443,7 @@ def write_plugin(nvim, commit, plugin, known):
     manifest = folder / "plugin.toml"
     hashes = old_hashes(manifest)
     header = [
-        f'id = "rexa.{plugin["name"]}"',
+        f'id = "{plugin["name"]}"',
         f'name = {toml_value(plugin["label"])}',
         f'version = {toml_value(plugin.get("version", "0.1.0"))}',
         'api = "1"',

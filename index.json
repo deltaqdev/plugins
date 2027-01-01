@@ -2,15 +2,15 @@
   "api": "1",
   "plugins": [
     {
-      "id": "rexa.astro",
+      "id": "astro",
       "name": "Astro",
       "version": "0.1.0",
       "description": "Astro components: errors, completion and hover, and .astro imports in TypeScript.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/astro",
       "requires": [
-        "rexa.typescript"
+        "typescript"
       ],
       "offer_for": [
         "astro"
@@ -30,8 +30,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "b5b1120793ab39ed254194967e940b66108c39a75aaf606d32b2c65477add7dd",
-          "size": 924
+          "sha256": "96a4a2790913ee37b52235b4f934b4c11e9592f6b370bf005dd0637bb2472213",
+          "size": 914
         },
         {
           "path": "servers/astro/deno.lock",
@@ -46,12 +46,12 @@
       ]
     },
     {
-      "id": "rexa.ayu",
+      "id": "ayu",
       "name": "Ayu",
       "version": "0.1.0",
       "description": "Ayu dark, mirage and light.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/ayu",
       "requires": [],
       "offer_for": [],
@@ -79,8 +79,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "3a1cd99b1b0a89923a088a303743900f1fa79b98b69c611781cbe04cd06c97bf",
-          "size": 283
+          "sha256": "801f0896c5b8184ff3ec527ebebb1dd4c10878b1f4948380530a8cd6635a8e72",
+          "size": 278
         },
         {
           "path": "themes/dark.json",
@@ -100,12 +100,12 @@
       ]
     },
     {
-      "id": "rexa.bash",
+      "id": "bash",
       "name": "Bash",
       "version": "0.1.0",
       "description": "Shell script completion, hover and go to definition; ShellCheck's warnings when it is on PATH.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/bash",
       "requires": [],
       "offer_for": [
@@ -126,8 +126,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "7111608505b02b2968c6bae8061676054fc8e59eed0c8720251a58952875a29f",
-          "size": 613
+          "sha256": "828c6fc9a2f549d9168c658fbef1b832837ffda8130fe4bbaea0a40692cbc0e7",
+          "size": 608
         },
         {
           "path": "servers/bash/deno.lock",
@@ -142,12 +142,12 @@
       ]
     },
     {
-      "id": "rexa.catppuccin",
+      "id": "catppuccin",
       "name": "Catppuccin",
       "version": "0.1.0",
       "description": "The four Catppuccin flavors.",
       "license": "MIT",
-      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/catppuccin",
       "requires": [],
       "offer_for": [],
@@ -179,8 +179,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "d8ebe38836268500e57bd93de318080e7fd7d16db55e13115adc1a52be51b766",
-          "size": 341
+          "sha256": "bdfc6562e0ae412119b36f1144b7c46028c0240080a9b781ad4178177e798293",
+          "size": 336
         },
         {
           "path": "themes/frappe.json",
@@ -205,12 +205,12 @@
       ]
     },
     {
-      "id": "rexa.clojure",
+      "id": "clojure",
       "name": "Clojure",
       "version": "0.1.0",
       "description": "Clojure highlighting and outline, with clojure-lsp.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/clojure",
       "requires": [],
       "offer_for": [],
@@ -271,18 +271,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "dd131a9d5883aca20a17abcace673d48e071bdc09d61de673d0d1bfd7d1ec54f",
-          "size": 1783
+          "sha256": "60bc98a34bcce1c1f21143140cd8f4d9bba9c014c780da01332c06ba597a1871",
+          "size": 1778
         }
       ]
     },
     {
-      "id": "rexa.cmake",
+      "id": "cmake",
       "name": "CMake",
       "version": "0.1.0",
       "description": "CMake errors, completion and formatting with neocmakelsp.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/cmake",
       "requires": [],
       "offer_for": [
@@ -303,18 +303,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "c6ab2e1648f7267797e349c6a5e875c0dc2a77432237b6880936a0ac46f34a74",
-          "size": 1016
+          "sha256": "2f4116cd0964f6872a1e77f3a3250994c50168af2acbdca4f3c3899308e6385f",
+          "size": 1011
         }
       ]
     },
     {
-      "id": "rexa.cpp",
+      "id": "cpp",
       "name": "C and C++",
       "version": "0.1.0",
       "description": "C and C++ errors, completion and navigation with clangd.",
       "license": "Apache-2.0 WITH LLVM-exception",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/cpp",
       "requires": [],
       "offer_for": [
@@ -337,18 +337,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "b4abfb369ab525efc5dba15cc5dae5a382c858586476db9c1f007010eade9120",
-          "size": 1024
+          "sha256": "fea8a9ef52487486d18a02bc0726bcfd9d9b640fb92836a462d47135747b9f13",
+          "size": 1019
         }
       ]
     },
     {
-      "id": "rexa.css",
+      "id": "css",
       "name": "CSS",
       "version": "0.1.0",
       "description": "CSS and SCSS errors, completion and hover.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/css",
       "requires": [],
       "offer_for": [
@@ -371,8 +371,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "62cb3097edcf8defd3e673d09aeeb33e92476a968e5592875949431687eb3b42",
-          "size": 674
+          "sha256": "d8b3b29ad10189d438fb06cc4a3fa848d22cb50f4579bece85235320765ba5ec",
+          "size": 669
         },
         {
           "path": "servers/css/deno.lock",
@@ -387,12 +387,12 @@
       ]
     },
     {
-      "id": "rexa.csv",
+      "id": "csv",
       "name": "CSV",
       "version": "0.1.0",
       "description": "CSV and TSV highlighting, a color for each column.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/csv",
       "requires": [],
       "offer_for": [],
@@ -452,18 +452,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "859acbe191104308924be416426141260a53af025d881e84ac3b5dd08f270628",
-          "size": 1088
+          "sha256": "57456ff381f6946b4c15c26e3a45cc48beae7be53d6ee1cf6ab435dd70efcffa",
+          "size": 1083
         }
       ]
     },
     {
-      "id": "rexa.docker",
+      "id": "docker",
       "name": "Docker",
       "version": "0.1.0",
       "description": "Dockerfile errors, completion and hover.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/docker",
       "requires": [],
       "offer_for": [
@@ -484,8 +484,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "c19b5d5747e4eb99ef5b0e6b549c1bf3428b37ed4bcaed813bb6ecf57b498528",
-          "size": 513
+          "sha256": "4ef6db74fe7e3448185fd620f49e1bc11c8fb0e176ff237529f1ff0fe2b1f3b3",
+          "size": 508
         },
         {
           "path": "servers/docker/deno.lock",
@@ -500,12 +500,12 @@
       ]
     },
     {
-      "id": "rexa.dracula",
+      "id": "dracula",
       "name": "Dracula",
       "version": "0.1.0",
       "description": "Dracula and its light theme, Alucard.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/dracula",
       "requires": [],
       "offer_for": [],
@@ -529,8 +529,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "6bf721bf1b05efc6951362d57bcdf7c438b8c89227ce31d5ef67fe30c3b4e859",
-          "size": 267
+          "sha256": "55938c52c9105c91a7031a792f08701d6063b52b5e3d7c3d5dc4d3d47d9a529f",
+          "size": 262
         },
         {
           "path": "themes/alucard.json",
@@ -545,12 +545,12 @@
       ]
     },
     {
-      "id": "rexa.elm",
+      "id": "elm",
       "name": "Elm",
       "version": "0.1.0",
       "description": "Elm highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/elm",
       "requires": [],
       "offer_for": [],
@@ -598,18 +598,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "95321beea5dd523d9aa448e6d3a0dbc6b2b5fa833fc31391c11f4040f5d44ab0",
-          "size": 782
+          "sha256": "2f5f97720f75c9a386c212eda00019fe53f8fca287c7e93169d176df72b75864",
+          "size": 777
         }
       ]
     },
     {
-      "id": "rexa.emmet",
+      "id": "emmet",
       "name": "Emmet",
       "version": "0.1.0",
       "description": "Emmet abbreviations as completions in HTML, CSS and JSX.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/emmet",
       "requires": [],
       "offer_for": [],
@@ -635,8 +635,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "2ba3f9ea1eafafe43167ca623b280924ad1d11eebbf173100e61fc19a86c501e",
-          "size": 542
+          "sha256": "71ebb6c9e94d4be05b08aff32d2674f3632bd949e414bc0aa5464be095576ce3",
+          "size": 537
         },
         {
           "path": "servers/emmet/deno.lock",
@@ -651,12 +651,12 @@
       ]
     },
     {
-      "id": "rexa.erlang",
+      "id": "erlang",
       "name": "Erlang",
       "version": "0.1.0",
       "description": "Erlang highlighting and outline, with the Erlang Language Platform server.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/erlang",
       "requires": [],
       "offer_for": [],
@@ -712,18 +712,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "5527e9141c7d2932b4af4238c054b92212f491ebd056ece50eb005093300886a",
-          "size": 1700
+          "sha256": "837f749641f2f43efc78ac3dd5cbaaf876b1f71741298715ec9a0b3ba779dd4a",
+          "size": 1695
         }
       ]
     },
     {
-      "id": "rexa.eslint",
+      "id": "eslint",
       "name": "ESLint",
       "version": "0.1.0",
       "description": "The project's own ESLint rules as you type.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/eslint",
       "requires": [],
       "offer_for": [],
@@ -745,8 +745,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "b4e711507c268778d8fd59545b2bc00a1a231f71148fddc2a8e22a7b0c1f0a9f",
-          "size": 1303
+          "sha256": "58e8924b7371e6611dc5be9622aa6d1175f52a04fda7a2d353c9dbfcebf5b554",
+          "size": 1298
         },
         {
           "path": "servers/eslint/deno.lock",
@@ -761,12 +761,12 @@
       ]
     },
     {
-      "id": "rexa.everforest",
+      "id": "everforest",
       "name": "Everforest",
       "version": "0.1.0",
       "description": "Everforest dark and light, medium contrast.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/everforest",
       "requires": [],
       "offer_for": [],
@@ -790,8 +790,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "1bf08f73ba417e4fd38dc05bd0035fe732b272bc3793ee3d00fbb33a1c32af48",
-          "size": 274
+          "sha256": "95e12a28023cb93886a091d79d7d2e6819d62bc1df18fce06f2c4129460ea832",
+          "size": 269
         },
         {
           "path": "themes/dark.json",
@@ -806,12 +806,12 @@
       ]
     },
     {
-      "id": "rexa.fish",
+      "id": "fish",
       "name": "Fish",
       "version": "0.1.0",
       "description": "Fish shell highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/fish",
       "requires": [],
       "offer_for": [],
@@ -854,18 +854,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "f47a1fa5240c56c7e1fd2dc51f48bdf81cb44f244c93791e699d9cf02eeb4e83",
-          "size": 794
+          "sha256": "d17a0859dd6bc3bd306945f0cb980ff8790426a2c3a8d6fb124b277189ff3556",
+          "size": 789
         }
       ]
     },
     {
-      "id": "rexa.gdscript",
+      "id": "gdscript",
       "name": "GDScript",
       "version": "0.1.0",
       "description": "Godot's GDScript highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/gdscript",
       "requires": [],
       "offer_for": [],
@@ -908,18 +908,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "9cf22c071176d6950f0f572e556885bd96a72cd1cc322782813a4e75f175a7d5",
-          "size": 822
+          "sha256": "da195942f52a321a6988f60a8f4016eec829dcd8915b5942855fae010267baaf",
+          "size": 817
         }
       ]
     },
     {
-      "id": "rexa.github",
+      "id": "github",
       "name": "GitHub",
       "version": "0.1.0",
       "description": "GitHub's light, dark, dimmed and high contrast themes.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/github",
       "requires": [],
       "offer_for": [],
@@ -955,8 +955,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "ac3509a6c74206f8fa6919050d09720bd7caadb81f6ceddb6757dc1702265d67",
-          "size": 424
+          "sha256": "f8fdf4da229dbeb0223cbfb0a6815bc33f9d66113430ececb356ff9e5a6d4849",
+          "size": 419
         },
         {
           "path": "themes/dark-dimmed.json",
@@ -986,12 +986,12 @@
       ]
     },
     {
-      "id": "rexa.gleam",
+      "id": "gleam",
       "name": "Gleam",
       "version": "0.1.0",
       "description": "Gleam highlighting and outline, with the language server in the gleam compiler.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/gleam",
       "requires": [],
       "offer_for": [],
@@ -1051,18 +1051,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "b649abd3d626fcf42df991e2a2f6a474bc50b8c2f26442d6f64da13e484190eb",
-          "size": 1159
+          "sha256": "7133b7a01bb5ba329f04962e4e7aed9d0c539a993dab3de692d4954447f9b975",
+          "size": 1154
         }
       ]
     },
     {
-      "id": "rexa.glsl",
+      "id": "glsl",
       "name": "GLSL",
       "version": "0.1.0",
       "description": "GLSL shader highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/glsl",
       "requires": [],
       "offer_for": [],
@@ -1116,18 +1116,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "348db95e97155db971d61af0d9ef62df7794b76f2f63a671732066e637da08f5",
-          "size": 856
+          "sha256": "f7f42201d6d1c62d729367dd1c7df247d53feaf2ec4a93c81ca0e7b304f68ccb",
+          "size": 851
         }
       ]
     },
     {
-      "id": "rexa.graphql",
+      "id": "graphql",
       "name": "GraphQL",
       "version": "0.1.0",
       "description": "GraphQL errors, completion and hover in a project with a GraphQL config.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/graphql",
       "requires": [],
       "offer_for": [
@@ -1148,8 +1148,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "487603c1d484000aa6125afc494820ff57d827de935395cca4891d5b432da4f4",
-          "size": 730
+          "sha256": "abc7491f2b850e55ca12821cb678ff5f3c912236c4de07558f4c0baeadade74b",
+          "size": 725
         },
         {
           "path": "servers/graphql/deno.lock",
@@ -1164,12 +1164,12 @@
       ]
     },
     {
-      "id": "rexa.groovy",
+      "id": "groovy",
       "name": "Groovy",
       "version": "0.1.0",
       "description": "Groovy highlighting and outline, for Gradle and Jenkins files too.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/groovy",
       "requires": [],
       "offer_for": [],
@@ -1216,18 +1216,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "288a7ddfd0a61c399e6bf828e5eb21a511211272345af4edfb74ae60e38ba7e3",
-          "size": 922
+          "sha256": "0c87ed28b187677a8e8f4c1f36d1b2f2343719f7858af313a76d93d2da199f13",
+          "size": 917
         }
       ]
     },
     {
-      "id": "rexa.gruvbox",
+      "id": "gruvbox",
       "name": "Gruvbox",
       "version": "0.1.0",
       "description": "Gruvbox dark and light, in medium, hard and soft contrast.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/gruvbox",
       "requires": [],
       "offer_for": [],
@@ -1267,8 +1267,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "d447a9634ebe51cf94613a157e6344262d3c5fb7fec8ce64c96ce493c4908d6d",
-          "size": 453
+          "sha256": "4c30acd3d8e4827bbc5bcfb89fe91bfc0522a8f3674e4668ae3febfdb349c5f7",
+          "size": 448
         },
         {
           "path": "themes/dark-hard.json",
@@ -1303,12 +1303,12 @@
       ]
     },
     {
-      "id": "rexa.helm",
+      "id": "helm",
       "name": "Go templates",
       "version": "0.1.0",
       "description": "Go template and Helm chart template highlighting, with helm-ls.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/helm",
       "requires": [],
       "offer_for": [],
@@ -1394,18 +1394,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "83bd0b0adc4ecbc525a9bbe09b617fa4451dd7ec3b75a166604a43adfd6c11b2",
-          "size": 2123
+          "sha256": "2ba4b2df5df565fbccd85151e2e8ff7201efe332642bdaf92edbea31ce195593",
+          "size": 2118
         }
       ]
     },
     {
-      "id": "rexa.html",
+      "id": "html",
       "name": "HTML",
       "version": "0.1.0",
       "description": "HTML completion, hover and formatting, with the CSS and JavaScript inside.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/html",
       "requires": [],
       "offer_for": [
@@ -1426,8 +1426,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "e74fbfaac92710018d6cfa1e80a9ecb8cbe2da1a01ac962381fd8ea25cd9f0d0",
-          "size": 725
+          "sha256": "c59958bf5e19b838de2a20c5df6316d05b51ac61ff12f9fa174ce7835e0faced",
+          "size": 720
         },
         {
           "path": "servers/html/deno.lock",
@@ -1442,12 +1442,12 @@
       ]
     },
     {
-      "id": "rexa.ini",
+      "id": "ini",
       "name": "INI",
       "version": "0.1.0",
       "description": "INI highlighting and outline, for .editorconfig and similar files too.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/ini",
       "requires": [],
       "offer_for": [],
@@ -1499,18 +1499,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "a1fc0e4a2b53a2d41dcd6298fd8fd2ee9d4f1d264b0744586bd602cfaeb4fc44",
-          "size": 815
+          "sha256": "3e7648fe09553e596fa368b6fe6228c2bc4fb5b866a504f5cafb8624913af8b8",
+          "size": 810
         }
       ]
     },
     {
-      "id": "rexa.java",
+      "id": "java",
       "name": "Java",
       "version": "0.1.0",
       "description": "Java errors, completion and go to definition for Maven and Gradle projects, with Lombok, by Eclipse JDT LS.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/java",
       "requires": [],
       "offer_for": [
@@ -1546,18 +1546,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "ca9e02723d8e5219056c19c7e891295a7751cb3beee7cd75a477bb025df1a6ed",
-          "size": 6487
+          "sha256": "92f214c6a19e288046b011499d98fe4e7a5dc1e09f1186ea493a388f37a3f213",
+          "size": 6482
         }
       ]
     },
     {
-      "id": "rexa.jinja",
+      "id": "jinja",
       "name": "Jinja",
       "version": "0.1.0",
       "description": "Jinja and Twig template highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/jinja",
       "requires": [],
       "offer_for": [],
@@ -1639,18 +1639,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "0bb16e86f6575c3069f34891a689b43567e13d250f3d715ecb17978643b5f570",
-          "size": 2214
+          "sha256": "60569cf4aeffc74a2d742a0b0ff80f5fcc9d339be85cd0cbbacb7825bde9e4d9",
+          "size": 2209
         }
       ]
     },
     {
-      "id": "rexa.json",
+      "id": "json",
       "name": "JSON",
       "version": "0.1.0",
       "description": "JSON errors, completion and hover from the schema a file names.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/json",
       "requires": [],
       "offer_for": [
@@ -1678,8 +1678,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "6d48122185d2d5664ec827fded917003db61cafd2a3c5883475be7fad3a6968b",
-          "size": 802
+          "sha256": "c62e11c28c80b93865c443723e5b76c950f4b461725f0c8a562120d5f3e65d3d",
+          "size": 797
         },
         {
           "path": "servers/json/deno.lock",
@@ -1694,12 +1694,12 @@
       ]
     },
     {
-      "id": "rexa.json5",
+      "id": "json5",
       "name": "JSON5",
       "version": "0.1.0",
       "description": "JSON5 highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/json5",
       "requires": [],
       "offer_for": [],
@@ -1742,18 +1742,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "d91febd70bc45c86216913ab7f1a1a8f6fae79a22ea73d44a3ab84fa6649e821",
-          "size": 798
+          "sha256": "b6ab1a810666d7a125aa5434c620ffa6f7f12dd0bfed7f00c217e666b527ffd3",
+          "size": 793
         }
       ]
     },
     {
-      "id": "rexa.julia",
+      "id": "julia",
       "name": "Julia",
       "version": "0.1.0",
       "description": "Julia highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/julia",
       "requires": [],
       "offer_for": [],
@@ -1801,18 +1801,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "d92336b92eb1236cd4bb4e4f0e4afd797bd2c9da55790161f7c321cb1cf0aa8d",
-          "size": 839
+          "sha256": "fbcfc7f492e99a19aee93b75bce2f7e3112543b547e38179315ca10de458b697",
+          "size": 834
         }
       ]
     },
     {
-      "id": "rexa.just",
+      "id": "just",
       "name": "Just",
       "version": "0.1.0",
       "description": "justfile highlighting and outline, with just-lsp.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/just",
       "requires": [],
       "offer_for": [],
@@ -1873,18 +1873,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "1bc04fa4878653fa7e03d5927da878bde7c758b301ebfae4e03e68b717a1fdac",
-          "size": 1519
+          "sha256": "ec03c3a573e777595a8eadc4d082329b09c28e090ad94d56262e7c79170c9f93",
+          "size": 1514
         }
       ]
     },
     {
-      "id": "rexa.kanagawa",
+      "id": "kanagawa",
       "name": "Kanagawa",
       "version": "0.1.0",
       "description": "Kanagawa Wave, Dragon and Lotus.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/kanagawa",
       "requires": [],
       "offer_for": [],
@@ -1912,8 +1912,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "ca164775d538c5c716df6ad1f13f37d330e4ee57e31179270e54b5deb225b730",
-          "size": 298
+          "sha256": "c5bbc09ed5514ce0d64f9ff66a1513c5e2bbfaf7fb53175f073b675239493c9f",
+          "size": 293
         },
         {
           "path": "themes/dragon.json",
@@ -1933,12 +1933,12 @@
       ]
     },
     {
-      "id": "rexa.latex",
+      "id": "latex",
       "name": "LaTeX",
       "version": "0.1.0",
       "description": "LaTeX and BibTeX highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/latex",
       "requires": [],
       "offer_for": [],
@@ -2015,18 +2015,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "6a4ca3c622c597a8de6e8b1d59daf3917cdfb390c2712e69e79b5031328c90d3",
-          "size": 1263
+          "sha256": "5c91ac03ca6695a163b83b4ee5396c235e4e021c3fab30d7e2ab7ba60921a5a3",
+          "size": 1258
         }
       ]
     },
     {
-      "id": "rexa.lua",
+      "id": "lua",
       "name": "Lua",
       "version": "0.1.0",
       "description": "Lua warnings, completion and hover.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/lua",
       "requires": [],
       "offer_for": [
@@ -2047,18 +2047,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "7ea76d9f2e2f3ca9928e72bb2f4b65da9223975f8db0c9bde30cf65d3e1dfbc0",
-          "size": 1065
+          "sha256": "f3e9d050a32f980ffa61d3a9bc6970e7f88e4f13ff1188e4968558134891744e",
+          "size": 1060
         }
       ]
     },
     {
-      "id": "rexa.markdown",
+      "id": "markdown",
       "name": "Markdown",
       "version": "0.1.0",
       "description": "Markdown links, headings and references: completion, navigation and broken-link errors with Marksman.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/markdown",
       "requires": [],
       "offer_for": [
@@ -2079,18 +2079,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "d9f1ff17beda5559a9ea5e7989747d7582779f43a52d64faffbae7b515df370f",
-          "size": 998
+          "sha256": "699df6e3afb0c7219607ab772270ed612e3fb21dd876e8cbb5457bc31391a596",
+          "size": 993
         }
       ]
     },
     {
-      "id": "rexa.mermaid",
+      "id": "mermaid",
       "name": "Mermaid",
       "version": "0.1.0",
       "description": "Mermaid diagram highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/mermaid",
       "requires": [],
       "offer_for": [],
@@ -2134,18 +2134,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "39373c0f84674b2518d68fe718fd24b6d2dfadd7bf5c81c2ad2ef2dd34efa38b",
-          "size": 803
+          "sha256": "1c353da25bd7f3bd26111c0e1f24cf75faedcc6514c0a38ff3b016bfcf335d5d",
+          "size": 798
         }
       ]
     },
     {
-      "id": "rexa.meson",
+      "id": "meson",
       "name": "Meson",
       "version": "0.1.0",
       "description": "Meson build file highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/meson",
       "requires": [],
       "offer_for": [],
@@ -2187,18 +2187,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "c0e7a30070107375fd826e0515bd1d8cc027877f7683bce2627125ef0b9bf78c",
-          "size": 858
+          "sha256": "5eb49de3e93de2bb9b9c67ebd68e94e851034237dd648044c74b712c3285aa89",
+          "size": 853
         }
       ]
     },
     {
-      "id": "rexa.nginx",
+      "id": "nginx",
       "name": "nginx",
       "version": "0.1.0",
       "description": "nginx configuration highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/nginx",
       "requires": [],
       "offer_for": [],
@@ -2244,18 +2244,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "20cddae7b1e9d52952c2ce74bbf0661a35917e5115f88798ce30fc5013fd4610",
-          "size": 821
+          "sha256": "fa38b221677a126ed35adebf9fe2c6981880d9d5c99f60ed759959196dfa9ff4",
+          "size": 816
         }
       ]
     },
     {
-      "id": "rexa.night-owl",
+      "id": "night-owl",
       "name": "Night Owl",
       "version": "0.1.0",
       "description": "Night Owl and Light Owl.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/night-owl",
       "requires": [],
       "offer_for": [],
@@ -2279,8 +2279,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "9054c139a86bab5cc7e06790ad29b971d9a3bfe07f6ccd782ca2bad04933c85b",
-          "size": 262
+          "sha256": "55d9dc1ebaabf2e97a88b3ff34715f4532c150325091261fd06c1f9a87ff0dc0",
+          "size": 257
         },
         {
           "path": "themes/light-owl.json",
@@ -2295,12 +2295,12 @@
       ]
     },
     {
-      "id": "rexa.nightfox",
+      "id": "nightfox",
       "name": "Nightfox",
       "version": "0.1.0",
       "description": "The seven fox themes, five dark and two light.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/nightfox",
       "requires": [],
       "offer_for": [],
@@ -2344,8 +2344,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "9aabff149abff7249b429cc7bd472ab88db740661c3bd2cec9a60e2c6b2eee5f",
-          "size": 480
+          "sha256": "256ac5b281f699415de9b1a43851ce9bb722b1583ab3ea108f5546da624951d2",
+          "size": 475
         },
         {
           "path": "themes/carbonfox.json",
@@ -2385,12 +2385,12 @@
       ]
     },
     {
-      "id": "rexa.nord",
+      "id": "nord",
       "name": "Nord",
       "version": "0.1.0",
       "description": "The Nord arctic color theme.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/nord",
       "requires": [],
       "offer_for": [],
@@ -2410,8 +2410,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "816765a4bd7a47d026e40e2adcb38250c9b90ae237e159db09639ccd11d7d34b",
-          "size": 209
+          "sha256": "d2ccad3a5f18150598833f8e43a79be973ca53cbbff0f03f1866e5106079f24b",
+          "size": 204
         },
         {
           "path": "themes/nord.json",
@@ -2421,12 +2421,12 @@
       ]
     },
     {
-      "id": "rexa.nushell",
+      "id": "nushell",
       "name": "Nushell",
       "version": "0.1.0",
       "description": "Nushell highlighting and outline, with the language server built into nu.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/nushell",
       "requires": [],
       "offer_for": [],
@@ -2478,18 +2478,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "b9a4ef3c5cda26265dacabb5e4e0f1b5c43fba0821a2b96e4d3ecc0129f71228",
-          "size": 1053
+          "sha256": "2a480f9eb68942a728faa6dfc30cf6920ba388c7f844e229fb383c0c53196543",
+          "size": 1048
         }
       ]
     },
     {
-      "id": "rexa.odin",
+      "id": "odin",
       "name": "Odin",
       "version": "0.1.0",
       "description": "Odin highlighting and outline, with the Odin Language Server.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/odin",
       "requires": [],
       "offer_for": [],
@@ -2541,18 +2541,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "af482e23538babda955c9031f6ce19fcd4b92106be98263302a1cd5615f99042",
-          "size": 1513
+          "sha256": "9340289b059d26aa47e7a8a238650656665b769ad30e7009583eb881d85736d4",
+          "size": 1508
         }
       ]
     },
     {
-      "id": "rexa.one-dark-pro",
+      "id": "one-dark-pro",
       "name": "One Dark Pro",
       "version": "0.1.0",
       "description": "One Dark Pro, with One Light as its light theme.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/one-dark-pro",
       "requires": [],
       "offer_for": [],
@@ -2581,8 +2581,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "ed619d475a1ef202d0a5f605c434481621ba1239cc240dfb4b10b43e76119f94",
-          "size": 295
+          "sha256": "6c69dd49e2056c1fc8cc416e44cc29c500c115142d5b6c2f9379ba02ed307d57",
+          "size": 290
         },
         {
           "path": "themes/one-dark-pro.json",
@@ -2597,12 +2597,12 @@
       ]
     },
     {
-      "id": "rexa.perl",
+      "id": "perl",
       "name": "Perl",
       "version": "0.1.0",
       "description": "Perl highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/perl",
       "requires": [],
       "offer_for": [],
@@ -2652,18 +2652,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "25f50d298a4ff774cbf6920cfd01083d956df03a187ead55388ef87c6cd8c355",
-          "size": 807
+          "sha256": "7b5158e839c2f7dd66cf9bac1e398d83f5ddbe26a0665495574cc4b6e8ee0db4",
+          "size": 802
         }
       ]
     },
     {
-      "id": "rexa.php",
+      "id": "php",
       "name": "PHP",
       "version": "0.1.0",
       "description": "PHP errors, completion and navigation with Intelephense, which is downloaded from npm under its own license; premium features need the author's key.",
       "license": "LicenseRef-Intelephense",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/php",
       "requires": [],
       "offer_for": [
@@ -2684,8 +2684,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "eec649e58c3b96c0b50a107a6e61a9bc4be931aa9d2bb5897836520935276b63",
-          "size": 807
+          "sha256": "63c49fb2dbd8aad67d665d0ee383eb69d85ed5648016ec266cae9a5ec6575407",
+          "size": 802
         },
         {
           "path": "servers/php/deno.lock",
@@ -2700,12 +2700,12 @@
       ]
     },
     {
-      "id": "rexa.powershell",
+      "id": "powershell",
       "name": "PowerShell",
       "version": "0.1.0",
       "description": "PowerShell highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/powershell",
       "requires": [],
       "offer_for": [],
@@ -2750,18 +2750,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "1c0141302863b8f6ab7ec22a669ff3cd11ed5da57dbc71f638afa4b7d91603af",
-          "size": 891
+          "sha256": "2c5e803cfecf38a2779929387753348865af41d48022f36c2e0a8de273c80134",
+          "size": 886
         }
       ]
     },
     {
-      "id": "rexa.prisma",
+      "id": "prisma",
       "name": "Prisma",
       "version": "0.1.0",
       "description": "Prisma schema errors, completion and formatting.",
       "license": "Apache-2.0",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/prisma",
       "requires": [],
       "offer_for": [
@@ -2782,8 +2782,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "f39c2022de0a14645edb318a56e076ee6f8d8cde3f30ad3e2bc8725acfcbbeb0",
-          "size": 576
+          "sha256": "ccf1792e653bdbab1443c00847f3b3d4a9a3f75aa8fba887a20b1ef05ad14464",
+          "size": 571
         },
         {
           "path": "servers/prisma/deno.lock",
@@ -2798,12 +2798,12 @@
       ]
     },
     {
-      "id": "rexa.proto",
+      "id": "proto",
       "name": "Protocol Buffers",
       "version": "0.1.0",
       "description": "Protocol Buffers errors, completion and navigation with Buf.",
       "license": "Apache-2.0",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/proto",
       "requires": [],
       "offer_for": [
@@ -2824,18 +2824,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "581f918c348745643564f01df8bf899f29b555dce88007406739bde7c47cdba2",
-          "size": 1013
+          "sha256": "706e5b32baea4ce831122ba603268a33a772a536201ab850a4a97de2b147f38f",
+          "size": 1008
         }
       ]
     },
     {
-      "id": "rexa.python",
+      "id": "python",
       "name": "Python",
       "version": "0.1.0",
       "description": "Python type errors, completion and navigation with Pyright.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/python",
       "requires": [],
       "offer_for": [
@@ -2856,8 +2856,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "c025e286adcc10ece8212383dba4705db3fdc5864ea6f0535775b0007b492f6f",
-          "size": 686
+          "sha256": "c90510276f405699501a5457b1f7d2490424febe0d39b85e09ab58d39a64f77d",
+          "size": 681
         },
         {
           "path": "servers/python/deno.lock",
@@ -2872,12 +2872,12 @@
       ]
     },
     {
-      "id": "rexa.r",
+      "id": "r",
       "name": "R",
       "version": "0.1.0",
       "description": "R highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/r",
       "requires": [],
       "offer_for": [],
@@ -2922,18 +2922,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "adb6c88a54e37759cd15374d42d6fa4233ccf92035fae482c10cbcc65d970fe0",
-          "size": 786
+          "sha256": "74c9f3bafceebc131665b5d5c34cdb58e31a9003de91353200147668dfca65ec",
+          "size": 781
         }
       ]
     },
     {
-      "id": "rexa.rose-pine",
+      "id": "rose-pine",
       "name": "Rosé Pine",
       "version": "0.1.0",
       "description": "Rosé Pine, Moon and Dawn.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/rose-pine",
       "requires": [],
       "offer_for": [],
@@ -2961,8 +2961,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "573639f322c55f04265fd47e0490f6744c3cd752f8300701cb031ef48452ba12",
-          "size": 292
+          "sha256": "d24acf401d93feb954141dff297da7da7a9c058fe3bd0ced47af9635d683e8f4",
+          "size": 287
         },
         {
           "path": "themes/dawn.json",
@@ -2982,12 +2982,12 @@
       ]
     },
     {
-      "id": "rexa.ruff",
+      "id": "ruff",
       "name": "Ruff",
       "version": "0.1.0",
       "description": "Python lint warnings and formatting with Ruff.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/ruff",
       "requires": [],
       "offer_for": [],
@@ -3006,18 +3006,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "ff770e30da6cfb70535467ddd48b6d757a63dabce3d4e73750d11989412482e9",
-          "size": 1024
+          "sha256": "585836391f0c365b3ba5bfd76a0545c24153f959901b1f6ac5d56cb07a6f291b",
+          "size": 1019
         }
       ]
     },
     {
-      "id": "rexa.rust",
+      "id": "rust",
       "name": "Rust",
       "version": "0.1.0",
       "description": "rust-analyzer in a sandbox: a project's build scripts and macros cannot open the rest of your files, and can reach only crates.io.",
       "license": "Apache-2.0",
-      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/rust",
       "requires": [],
       "offer_for": [],
@@ -3052,18 +3052,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "c4ad86b9510c24c0fe96111311601b546136a4d82d9dd1d99c10544b60235286",
-          "size": 1106
+          "sha256": "e4fb9aacf4214c3185eab8ff8770e12d2fd4524fad61e290404be2e3203d8427",
+          "size": 1101
         }
       ]
     },
     {
-      "id": "rexa.scss",
+      "id": "scss",
       "name": "SCSS",
       "version": "0.1.0",
       "description": "SCSS highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/scss",
       "requires": [],
       "offer_for": [],
@@ -3106,18 +3106,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "ad4861a3e4527e4aea1c2fddd8861efc4e2f8f1a872098f95fe2ddce1870394b",
-          "size": 790
+          "sha256": "6f75c2a34df61d0518de68bb3b3bdb573fff55738d3b927ddbd9f0eafb1aa2eb",
+          "size": 785
         }
       ]
     },
     {
-      "id": "rexa.snazzy",
+      "id": "snazzy",
       "name": "Snazzy",
       "version": "0.1.0",
       "description": "The elegant Snazzy theme with bright colors.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/snazzy",
       "requires": [],
       "offer_for": [],
@@ -3137,8 +3137,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "6660acb04960e3bb73b46b3b9291e0d79fb4bd93a07776a7253e3613cb598ef7",
-          "size": 231
+          "sha256": "b2807b54d9c32c44511036716b2fb4507f725c0d7a48c2b823b53664c4278f35",
+          "size": 226
         },
         {
           "path": "themes/snazzy.json",
@@ -3148,12 +3148,12 @@
       ]
     },
     {
-      "id": "rexa.solarized",
+      "id": "solarized",
       "name": "Solarized",
       "version": "0.1.0",
       "description": "Solarized dark and light.",
       "license": "MIT",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/solarized",
       "requires": [],
       "offer_for": [],
@@ -3177,8 +3177,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "21f90f10248266d9dac0883655c9ea01684c3d664981907e5b0e368d8eb0b81d",
-          "size": 254
+          "sha256": "d8df0819585ebd280d1e8d9c7bd0eafe7039532906aad87226307a7715aaca49",
+          "size": 249
         },
         {
           "path": "themes/dark.json",
@@ -3193,12 +3193,12 @@
       ]
     },
     {
-      "id": "rexa.solidity",
+      "id": "solidity",
       "name": "Solidity",
       "version": "0.1.0",
       "description": "Solidity highlighting and outline.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/solidity",
       "requires": [],
       "offer_for": [],
@@ -3241,21 +3241,21 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "d90995b1e865089b36f0e36d784cb9bfba01dc63936fdcf715d7e2fcb7e44246",
-          "size": 826
+          "sha256": "6ec664337e74c7f631956d57faf6fad56e4a8eb33fb07c932bcca90fd148d788",
+          "size": 821
         }
       ]
     },
     {
-      "id": "rexa.svelte",
+      "id": "svelte",
       "name": "Svelte",
       "version": "0.1.0",
       "description": "Svelte components: errors, completion and hover, and .svelte imports in TypeScript.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/svelte",
       "requires": [
-        "rexa.typescript"
+        "typescript"
       ],
       "offer_for": [
         "svelte"
@@ -3275,8 +3275,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "33fa5ad384363c32ec606e8a4153e8f0637f0ef264b13ed41e38e5c248231438",
-          "size": 814
+          "sha256": "9226a211fe6c229a661205c4c6d1a9c2137e14fbf9d3e02a48d589366195962f",
+          "size": 804
         },
         {
           "path": "servers/svelte/deno.lock",
@@ -3291,12 +3291,12 @@
       ]
     },
     {
-      "id": "rexa.systemd",
+      "id": "systemd",
       "name": "Desktop and systemd units",
       "version": "0.1.0",
       "description": "Highlighting and outline for .desktop files and systemd units, with systemd-lsp.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/systemd",
       "requires": [],
       "offer_for": [],
@@ -3379,18 +3379,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "2cbc3cade713f57ed3b0f8bc84676d031865c56ca5b1e4f6281ec8899778c473",
-          "size": 1763
+          "sha256": "b299082f148119c70171dacc4a4961ef99c45e607781208c7b8952a425f4b81d",
+          "size": 1758
         }
       ]
     },
     {
-      "id": "rexa.tailwind",
+      "id": "tailwind",
       "name": "Tailwind CSS",
       "version": "0.1.0",
       "description": "Tailwind CSS class completion, hover and warnings.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/tailwind",
       "requires": [],
       "offer_for": [],
@@ -3418,8 +3418,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "9a8d2df941f7861a10a72bf29fcab479d47f20e4550ced0a57c85b5f36994432",
-          "size": 879
+          "sha256": "355e7abde59ae65d0448290d72a013df4a4cbe9d2eef18e3efc110ad0bada620",
+          "size": 874
         },
         {
           "path": "servers/tailwind/deno.lock",
@@ -3434,12 +3434,12 @@
       ]
     },
     {
-      "id": "rexa.terraform",
+      "id": "terraform",
       "name": "Terraform",
       "version": "0.1.0",
       "description": "Terraform errors, completion and hover.",
       "license": "MPL-2.0",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/terraform",
       "requires": [],
       "offer_for": [
@@ -3460,18 +3460,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "f49f3c7a114b5bdfa48f17ec948426930cdea9e5e9677c174be843f8a5a9120b",
-          "size": 991
+          "sha256": "9dc084201c1daa00a51dfd2c08c42e755b9c350fa378af4e6f4b55669541cde0",
+          "size": 986
         }
       ]
     },
     {
-      "id": "rexa.tokyo-night",
+      "id": "tokyo-night",
       "name": "Tokyo Night",
       "version": "0.1.0",
       "description": "Tokyo Night in its night, storm, moon and day styles.",
       "license": "Apache-2.0",
-      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/tokyo-night",
       "requires": [],
       "offer_for": [],
@@ -3503,8 +3503,8 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "03ee4b551aba9a8e6e9d5cfeb5bd7f8e481bb0f5c4ff50e0a42e5c415b10ca43",
-          "size": 367
+          "sha256": "f0ed3a204da38378f8f0c9cd89602991ae21c779235e774ead51fbff75f1fb43",
+          "size": 362
         },
         {
           "path": "themes/day.json",
@@ -3529,12 +3529,12 @@
       ]
     },
     {
-      "id": "rexa.toml",
+      "id": "toml",
       "name": "TOML",
       "version": "0.1.0",
       "description": "TOML errors, completion and formatting with Tombi, using the schemas it carries and those a file names beside it.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/toml",
       "requires": [],
       "offer_for": [
@@ -3555,18 +3555,18 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "1cfbe004d794f1d4f64b3bb5fc1eb1073cb5bceca63fa30fa0e33cb1fb58a52a",
-          "size": 1237
+          "sha256": "02de0e1d6015f90c57baff6c592cb92066fa787502cac8315440ea96a81cb161",
+          "size": 1232
         }
       ]
     },
     {
-      "id": "rexa.typescript",
+      "id": "typescript",
       "name": "TypeScript",
       "version": "0.1.0",
       "description": "TypeScript and JavaScript errors, completion and navigation, with the project's own TypeScript when it has one.",
       "license": "Apache-2.0",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/typescript",
       "requires": [],
       "offer_for": [
@@ -3593,8 +3593,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "2df4fc9f514276b384b2e8dd702049507ed9e67e6f50748c18b22668ca1de103",
-          "size": 813
+          "sha256": "53168fc7cf084e8bcbe0d8ced8b9fa9943218db9dd2aca4bcb5adf56397f4c8d",
+          "size": 808
         },
         {
           "path": "servers/typescript/deno.lock",
@@ -3609,12 +3609,12 @@
       ]
     },
     {
-      "id": "rexa.typst",
+      "id": "typst",
       "name": "Typst",
       "version": "0.1.0",
       "description": "Typst highlighting, outline and the Tinymist language server.",
       "license": "MIT",
-      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/typst",
       "requires": [],
       "offer_for": [],
@@ -3673,21 +3673,21 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "66f3b2e8f4f703b287236160db91d0171f0ebd596a31353e09089c59be67825e",
-          "size": 1805
+          "sha256": "e27ed548a1612dbd658df25dbe7209fb8e1752fc21393e40dd5a20a75994da37",
+          "size": 1800
         }
       ]
     },
     {
-      "id": "rexa.vue",
+      "id": "vue",
       "name": "Vue",
       "version": "0.1.0",
       "description": "Vue single-file components: template, style and TypeScript checks.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/vue",
       "requires": [
-        "rexa.typescript"
+        "typescript"
       ],
       "offer_for": [
         "vue"
@@ -3707,8 +3707,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "7f9c7da1379e4e19fb2f7fbbb8ef19f772056d679a0522c7492ec0ed7e02ad82",
-          "size": 1189
+          "sha256": "b07b122ec81be722a109ac6136815f4b8de5cb71b9e35b2aacf368b407a4a315",
+          "size": 1179
         },
         {
           "path": "servers/vue/deno.lock",
@@ -3723,12 +3723,12 @@
       ]
     },
     {
-      "id": "rexa.wgsl",
+      "id": "wgsl",
       "name": "WGSL",
       "version": "0.1.0",
       "description": "WGSL shader highlighting and outline, with wgsl-analyzer.",
       "license": "Apache-2.0",
-      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/wgsl",
       "requires": [],
       "offer_for": [],
@@ -3780,18 +3780,18 @@
         },
         {
           "path": "plugin.toml",
-          "sha256": "64c975bdefeed816fd86196154157df185c3803faa582541d2054b1525d64b4a",
-          "size": 1290
+          "sha256": "e09570ba3cfd2c7cd056b543777e005a77f101b7abc1e1118fcbc7b5e62f8048",
+          "size": 1285
         }
       ]
     },
     {
-      "id": "rexa.yaml",
+      "id": "yaml",
       "name": "YAML",
       "version": "0.1.0",
       "description": "YAML errors, completion and hover, checked against SchemaStore schemas.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/yaml",
       "requires": [],
       "offer_for": [
@@ -3817,8 +3817,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "11ea672078bed4b544d1abca8dc4e97fca1850fd8abcdc4fabaa69b65eaf3779",
-          "size": 744
+          "sha256": "0a40f316dd3cbeea43574b6b92f1575e0b8e2429bea237778112350de25b042a",
+          "size": 739
         },
         {
           "path": "servers/yaml/deno.lock",
@@ -3833,12 +3833,12 @@
       ]
     },
     {
-      "id": "rexa.zig",
+      "id": "zig",
       "name": "Zig",
       "version": "0.1.0",
       "description": "Zig errors, completion and navigation with ZLS; the standard library needs Zig on PATH.",
       "license": "MIT",
-      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "rev": "379457959275bb9e9689299bbae706d945640f32",
       "path": "plugins/zig",
       "requires": [],
       "offer_for": [
@@ -3859,8 +3859,8 @@
       "files": [
         {
           "path": "plugin.toml",
-          "sha256": "a098f9c7a58172dd75e36566938ef3cfc187816ee0e44203596853aa3af34a71",
-          "size": 948
+          "sha256": "b24340d36e1652f53f1622011999b38f97f84aeaf5dc69290bff1f26548a571f",
+          "size": 943
         }
       ]
     }

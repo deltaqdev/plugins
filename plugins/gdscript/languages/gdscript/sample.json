@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "# Emitted": "comment",
+    "class_name": "keyword",
+    "SPEED": "constant",
+    "200.0": "number",
+    "func": "keyword",
+    "_physics_process": "function",
+    "if": "keyword",
+    "left": "string",
+    "float": "type"
+  },
+  "outline": [
+    "died",
+    "State",
+    "_physics_process",
+    "hurt",
+    "Bag"
+  ]
+}

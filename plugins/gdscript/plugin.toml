@@ -1,0 +1,31 @@
+id = "rexa.gdscript"
+name = "GDScript"
+version = "0.1.0"
+api = "1"
+description = "Godot's GDScript highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "gdscript"
+extensions = ["gd"]
+line_comments = ["# "]
+tab_size = 4
+hard_tabs = true
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "gdscript"
+queries = "languages/gdscript"
+
+[[grammar]]
+name = "gdscript"
+path = "grammars/gdscript.wasm"
+sha256 = "fac2ba44a20a9855ce8c6675a1f6226d5158a03d76ea49c8acad419d99f53e30"
+repository = "https://github.com/PrestonKnopp/tree-sitter-gdscript"
+rev = "9686853b696db07118ad110e440d6de0ca6498b4"

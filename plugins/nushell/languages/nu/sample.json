@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "# Summarize": "comment",
+    "const": "keyword",
+    "def": "keyword",
+    "largest [": "function",
+    "10": "number",
+    "if": "keyword",
+    "for": "keyword"
+  },
+  "outline": [
+    "largest",
+    "report",
+    "title",
+    "main"
+  ]
+}

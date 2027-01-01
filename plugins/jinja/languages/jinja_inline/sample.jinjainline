@@ -1,0 +1,4 @@
+# for item in order.lines
+# set total = total + item.cents | int
+# endfor
+# include "footer.html"

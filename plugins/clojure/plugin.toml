@@ -1,0 +1,55 @@
+id = "rexa.clojure"
+name = "Clojure"
+version = "0.1.0"
+api = "1"
+description = "Clojure highlighting and outline, with clojure-lsp."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "clojure"
+extensions = ["clj", "cljs", "cljc", "edn", "bb"]
+first_line = "^#!.*\\bbb\\b"
+line_comments = ["; "]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "clojure"
+queries = "languages/clojure"
+
+[[grammar]]
+name = "clojure"
+path = "grammars/clojure.wasm"
+sha256 = "055b17e42d00a180a5408390e80dfcd7b0d8b9857783f79ca4373feab15899af"
+repository = "https://github.com/clj-commons/tree-sitter-clojure"
+rev = "56a4c9de7940d18bad086cce0815544e0ac2b7f6"
+
+# github.com/clojure-lsp/clojure-lsp 2026.10.15-11.42.38
+[[language_server]]
+name = "clojure-lsp"
+label = "clojure-lsp"
+languages = ["clojure"]
+command = "clojure-lsp"
+args = ["-Djava.io.tmpdir=${project_cache}"]
+root_markers = ["deps.edn", "project.clj", "bb.edn", "shadow-cljs.edn"]
+
+[language_server.env]
+XDG_CACHE_HOME = "${cache}"
+
+[language_server.sandbox]
+write = ["${project}/.lsp", "${project}/.clj-kondo"]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-macos-aarch64.zip"
+sha256 = "84df57e51e27f4ecf20d0cd65aab3296e2ebf28dbaacca4fe216b6cf20485716"
+binary = "clojure-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-macos-amd64.zip"
+sha256 = "468c261b48a7276c79cb92a82ddfce5474bc563ba6673df30cabf17a7f239ef3"
+binary = "clojure-lsp"

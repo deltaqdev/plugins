@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "# Static": "comment",
+    "worker_processes": "keyword",
+    "listen": "keyword",
+    "443": "number",
+    "$uri": "variable"
+  },
+  "outline": [
+    "http",
+    "server"
+  ]
+}

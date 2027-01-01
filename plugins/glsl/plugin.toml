@@ -1,0 +1,31 @@
+id = "rexa.glsl"
+name = "GLSL"
+version = "0.1.0"
+api = "1"
+description = "GLSL shader highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "glsl"
+extensions = ["glsl", "vert", "frag", "geom", "comp", "tesc", "tese"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "glsl"
+queries = "languages/glsl"
+
+[[grammar]]
+name = "glsl"
+path = "grammars/glsl.wasm"
+sha256 = "fae1996ecca7e592970cbf1f66049520f1b2874d504005af08e55df76def86e7"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-glsl"
+rev = "efcc73be71fbe9aca568b6d0caf78c1db5c2404b"

@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "# Commands": "comment",
+    "set": "keyword",
+    "default": "function",
+    "build": "function",
+    "test": "function"
+  },
+  "outline": [
+    "default",
+    "build",
+    "test",
+    "clean",
+    "release"
+  ]
+}

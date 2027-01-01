@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "; Editor": "comment",
+    "server": "markup.heading",
+    "charset": "property",
+    "utf-8": "string"
+  },
+  "outline": [
+    "*",
+    "*.md",
+    "Makefile",
+    "*.{yml,yaml}",
+    "server"
+  ]
+}

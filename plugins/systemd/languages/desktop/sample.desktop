@@ -1,0 +1,16 @@
+# Launcher for the viewer.
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Photo Viewer
+Name[fr]=Visionneuse de photos
+Exec=viewer --open %F
+Icon=viewer
+Terminal=false
+MimeType=image/png;image/jpeg;
+Categories=Graphics;Viewer;
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=viewer --new-window

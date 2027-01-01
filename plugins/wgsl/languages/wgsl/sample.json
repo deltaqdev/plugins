@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "// Draws": "comment",
+    "struct": "keyword",
+    "Uniforms": "type",
+    "vs_main": "function",
+    "3u": "number",
+    "return": "keyword",
+    "fn": "keyword",
+    "if true": "keyword",
+    "true {": "boolean"
+  },
+  "outline": [
+    "Uniforms",
+    "VertexOut",
+    "vs_main",
+    "fs_main"
+  ]
+}

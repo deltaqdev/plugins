@@ -1,0 +1,79 @@
+id = "rexa.jinja"
+name = "Jinja"
+version = "0.1.0"
+api = "1"
+description = "Jinja and Twig template highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "jinja"
+extensions = ["jinja", "jinja2", "j2", "twig"]
+block_comment = ["{#", "#}"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "jinja"
+queries = "languages/jinja"
+
+[[language]]
+name = "jinja_inline"
+extensions = ["jinjainline"]
+block_comment = ["{#", "#}"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "jinja_inline"
+queries = "languages/jinja_inline"
+
+[[grammar]]
+name = "jinja"
+path = "grammars/jinja.wasm"
+sha256 = "230137f478ad3801150161fc00f75ccfcaf6dc991b13af91ad5769d0a78313cf"
+repository = "https://github.com/cathaysia/tree-sitter-jinja"
+rev = "f46e979278123e3b6949381896f3917f378af068"
+
+[[grammar]]
+name = "jinja_inline"
+path = "grammars/jinja_inline.wasm"
+sha256 = "05dea2711343fce6791bc8821c01115e8d18ee57b0d5948c45add2811beccad1"
+repository = "https://github.com/cathaysia/tree-sitter-jinja"
+rev = "f46e979278123e3b6949381896f3917f378af068"
+
+# github.com/uros-5/jinja-lsp v0.2.3
+[[language_server]]
+name = "jinja-lsp"
+label = "Jinja"
+languages = ["jinja"]
+command = "jinja-lsp"
+
+[language_server.initialization_options]
+templates = "templates"
+backend = []
+lang = "rust"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/uros-5/jinja-lsp/releases/download/v0.2.3/jinja-lsp-aarch64-apple-darwin"
+sha256 = "c2ab977b5acac688955ea3c260fe444d049a695357c56b385c0806715360cd62"
+kind = "file"
+binary = "jinja-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/uros-5/jinja-lsp/releases/download/v0.2.3/jinja-lsp-x86_64-apple-darwin"
+sha256 = "f5b9dfa2ad431a12bfe4cc3cec63ac4cd4a66324ca018244d5ab43c3eba10632"
+kind = "file"
+binary = "jinja-lsp"

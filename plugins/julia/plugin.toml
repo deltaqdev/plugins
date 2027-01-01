@@ -1,0 +1,32 @@
+id = "rexa.julia"
+name = "Julia"
+version = "0.1.0"
+api = "1"
+description = "Julia highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "julia"
+extensions = ["jl"]
+first_line = "^#!.*\\bjulia\\b"
+line_comments = ["# "]
+block_comment = ["#=", "=#"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "julia"
+queries = "languages/julia"
+
+[[grammar]]
+name = "julia"
+path = "grammars/julia.wasm"
+sha256 = "81e4d192ef835a635492eb2e809afcb88963a57a1d7e2abc3cbe56a758262e40"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-julia"
+rev = "8417f730c0604d6ddf6e7fb90fb76d1c54453a37"

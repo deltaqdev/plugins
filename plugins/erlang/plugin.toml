@@ -1,0 +1,53 @@
+id = "rexa.erlang"
+name = "Erlang"
+version = "0.1.0"
+api = "1"
+description = "Erlang highlighting and outline, with the Erlang Language Platform server."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "erlang"
+extensions = ["erl", "hrl", "escript"]
+filenames = ["rebar.config"]
+first_line = "^#!.*\\bescript\\b"
+line_comments = ["% "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "erlang"
+queries = "languages/erlang"
+
+[[grammar]]
+name = "erlang"
+path = "grammars/erlang.wasm"
+sha256 = "ad9daa4612b59567e80e42b343ffd4933f7d5c7d48a21ae3c5a151f6df785cea"
+repository = "https://github.com/WhatsApp/tree-sitter-erlang"
+rev = "050f27b277519c217b370b25e1977f1fa5da3027"
+
+# github.com/WhatsApp/erlang-language-platform 2026-12-14, built for OTP 27.3
+[[language_server]]
+name = "elp"
+label = "Erlang LP"
+languages = ["erlang"]
+command = "elp"
+args = ["server"]
+root_markers = ["rebar.config", "erlang.mk"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-12-14/elp-macos-aarch64-apple-darwin-otp-27.3.tar.gz"
+sha256 = "f3540d21d093b7f9d9bf5f1bfaacb460ea816e8d38153df674645fc30e5e2064"
+binary = "elp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-12-14/elp-macos-x86_64-apple-darwin-otp-27.3.tar.gz"
+sha256 = "b8423734ffd81100ee3b823aacd23a9289b0b2909796c1b3f2d19b2c19ca726e"
+binary = "elp"

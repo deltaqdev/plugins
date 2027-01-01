@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "# Rotates": "comment",
+    "function": "keyword",
+    "Remove-OldLogs": "function",
+    "$Folder": "variable.parameter",
+    "7": "number",
+    "if": "keyword",
+    "Write-Host": "function.builtin"
+  },
+  "outline": [
+    "Remove-OldLogs",
+    "Summary",
+    "Describe"
+  ]
+}

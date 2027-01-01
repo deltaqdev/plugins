@@ -1,0 +1,32 @@
+id = "rexa.r"
+name = "R"
+version = "0.1.0"
+api = "1"
+description = "R highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "r"
+extensions = ["r"]
+filenames = [".Rprofile"]
+first_line = "^#!.*\\bRscript\\b"
+line_comments = ["# "]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "r"
+queries = "languages/r"
+
+[[grammar]]
+name = "r"
+path = "grammars/r.wasm"
+sha256 = "3292def70de210bc26651898be15d497fdbca5f4ed3f329b90614eeea135a6a7"
+repository = "https://github.com/r-lib/tree-sitter-r"
+rev = "346d3707b8c9301f1051e8f6e32666e67529f7d2"

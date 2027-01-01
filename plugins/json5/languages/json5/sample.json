@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "// Settings": "comment",
+    "name:": "property",
+    "localhost": "string",
+    "8080": "number",
+    "false": "boolean",
+    "null": "constant.builtin"
+  },
+  "outline": [
+    "static",
+    "headers"
+  ]
+}

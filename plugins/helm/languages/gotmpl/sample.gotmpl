@@ -1,0 +1,20 @@
+{{/* Mail sent after a build. */}}
+{{ define "summary" -}}
+Build {{ .Number }} of {{ .Project | printf "%q" }}
+{{- end }}
+
+{{ $failed := 0 }}
+{{ range $index, $test := .Tests }}
+  {{ if not $test.Passed }}
+    {{ $failed := add $failed 1 }}
+    - {{ $test.Name }}: {{ $test.Reason | default "unknown" }}
+  {{ end }}
+{{ else }}
+  No tests ran.
+{{ end }}
+
+{{ with .Author }}
+  Thanks, {{ .Name }}.
+{{ else }}
+  All good: {{ template "summary" . }}
+{{ end }}

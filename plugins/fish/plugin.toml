@@ -1,0 +1,31 @@
+id = "rexa.fish"
+name = "Fish"
+version = "0.1.0"
+api = "1"
+description = "Fish shell highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "fish"
+extensions = ["fish"]
+first_line = "^#!.*\\bfish\\b"
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "fish"
+queries = "languages/fish"
+
+[[grammar]]
+name = "fish"
+path = "grammars/fish.wasm"
+sha256 = "7577088038d4b4472c67c9c6278a18f43ccc60ee2d6d5c39ddb7822779bd32ad"
+repository = "https://github.com/ram02z/tree-sitter-fish"
+rev = "b7f1d682941e0c62dfcd6bf9ef481638351bab16"

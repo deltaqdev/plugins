@@ -1,0 +1,49 @@
+id = "rexa.latex"
+name = "LaTeX"
+version = "0.1.0"
+api = "1"
+description = "LaTeX and BibTeX highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "latex"
+extensions = ["tex", "sty", "cls"]
+line_comments = ["% "]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "$", close = "$" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "latex"
+queries = "languages/latex"
+
+[[language]]
+name = "bibtex"
+extensions = ["bib"]
+tab_size = 2
+brackets = [
+  { open = "{", close = "}" },
+  { open = "(", close = ")" },
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "bibtex"
+queries = "languages/bibtex"
+
+[[grammar]]
+name = "latex"
+path = "grammars/latex.wasm"
+sha256 = "7d4f111c1fbf0b4a19052ad4cd7ff76826a1f1f54f8dc61f74f4f98b2d3151b2"
+repository = "https://github.com/latex-lsp/tree-sitter-latex"
+rev = "1d8222213289185a99ca1098c4cd67742e4d71e6"
+
+[[grammar]]
+name = "bibtex"
+path = "grammars/bibtex.wasm"
+sha256 = "f350ab557cdcb5eecf920e8a1ad560a24e4df6d7ed7c123800244d53f73e606b"
+repository = "https://github.com/NvimTeX/tree-sitter-bibtex"
+rev = "cd1821a85065d19c8511a19792ba7de034747fe7"

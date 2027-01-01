@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "// Lambert": "comment",
+    "struct": "keyword",
+    "Light": "type",
+    "vec3": "type",
+    "lambert": "function",
+    "4": "number",
+    "return": "keyword",
+    "for": "keyword",
+    "uniform": "keyword"
+  },
+  "outline": [
+    "Light",
+    "lambert",
+    "main"
+  ]
+}

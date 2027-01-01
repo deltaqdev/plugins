@@ -1,0 +1,31 @@
+id = "rexa.meson"
+name = "Meson"
+version = "0.1.0"
+api = "1"
+description = "Meson build file highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "meson"
+extensions = ["meson"]
+filenames = ["meson.build", "meson.options", "meson_options.txt"]
+line_comments = ["# "]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "meson"
+queries = "languages/meson"
+
+[[grammar]]
+name = "meson"
+path = "grammars/meson.wasm"
+sha256 = "da34572efd97ee9a6e0e0f71449e6a4132d1c78f0ccf7c336a017bd247e610d9"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-meson"
+rev = "6142ade1993c5ba4f4eaea28a58d08056177063c"

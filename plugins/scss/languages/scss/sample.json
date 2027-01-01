@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "// Spacing": "comment",
+    "@use": "keyword",
+    "sass:math": "string",
+    "$gap": "variable",
+    "8px": "number",
+    "@mixin": "keyword",
+    "focus-ring": "function",
+    "@return": "keyword",
+    "padding": "property",
+    "3b82f6": "number"
+  },
+  "outline": [
+    "focus-ring",
+    "space",
+    ".panel",
+    "&:hover",
+    ".panel__title",
+    ".panel"
+  ]
+}

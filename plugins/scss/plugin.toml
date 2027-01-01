@@ -1,0 +1,31 @@
+id = "rexa.scss"
+name = "SCSS"
+version = "0.1.0"
+api = "1"
+description = "SCSS highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "scss"
+extensions = ["scss"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "scss"
+queries = "languages/scss"
+
+[[grammar]]
+name = "scss"
+path = "grammars/scss.wasm"
+sha256 = "3bab5d474a88da41416a430b9163ed2ab4ec07d22380ca696933bcea2e2ac0c9"
+repository = "https://github.com/simeonoff/tree-sitter-scss"
+rev = "db0072fc9af1a2b488b646b4e6360e96541f495d"

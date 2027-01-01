@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "Mail sent": "comment",
+    "define": "keyword",
+    "if": "keyword",
+    "range": "keyword",
+    "end": "keyword",
+    "unknown": "string",
+    "add": "function"
+  },
+  "outline": [
+    "\"summary\""
+  ]
+}

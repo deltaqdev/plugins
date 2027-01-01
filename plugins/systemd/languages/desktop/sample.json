@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "# Launcher": "comment",
+    "Desktop Entry": "markup.heading",
+    "Type": "property",
+    "Application": "type",
+    "false": "boolean"
+  },
+  "outline": [
+    "Desktop Entry",
+    "Desktop Action new-window"
+  ]
+}

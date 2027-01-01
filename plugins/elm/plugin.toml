@@ -1,0 +1,31 @@
+id = "rexa.elm"
+name = "Elm"
+version = "0.1.0"
+api = "1"
+description = "Elm highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "elm"
+extensions = ["elm"]
+line_comments = ["-- "]
+block_comment = ["{-", "-}"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "elm"
+queries = "languages/elm"
+
+[[grammar]]
+name = "elm"
+path = "grammars/elm.wasm"
+sha256 = "b2d4a0180708ce445e18c0055a9b3bc305292a8dd1a83cae1c39ce53380185d8"
+repository = "https://github.com/elm-tooling/tree-sitter-elm"
+rev = "e1e8fea161a1e66f3997855d316be2a43e4e956f"

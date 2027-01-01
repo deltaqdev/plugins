@@ -1,0 +1,44 @@
+id = "rexa.csv"
+name = "CSV"
+version = "0.1.0"
+api = "1"
+description = "CSV and TSV highlighting, a color for each column."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "csv"
+extensions = ["csv"]
+tab_size = 4
+brackets = [
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "csv"
+queries = "languages/csv"
+
+[[language]]
+name = "tsv"
+extensions = ["tsv"]
+tab_size = 4
+hard_tabs = true
+brackets = [
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "tsv"
+queries = "languages/tsv"
+
+[[grammar]]
+name = "csv"
+path = "grammars/csv.wasm"
+sha256 = "f44fdf07c6b1d20b92d78327ad38ab77c8bc50e694a2281b134d4bbfbb50d573"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-csv"
+rev = "8a3fa76c436c7774b65318ab3471678637169398"
+
+[[grammar]]
+name = "tsv"
+path = "grammars/tsv.wasm"
+sha256 = "1018e3ee21983f890cbaf550e226667505befb5759028b370526763ff56c4f3b"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-csv"
+rev = "8a3fa76c436c7774b65318ab3471678637169398"

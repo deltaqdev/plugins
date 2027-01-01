@@ -1,0 +1,28 @@
+id = "rexa.ini"
+name = "INI"
+version = "0.1.0"
+api = "1"
+description = "INI highlighting and outline, for .editorconfig and similar files too."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "ini"
+extensions = ["ini", "cfg"]
+filenames = [".editorconfig", ".gitconfig", ".gitmodules", ".npmrc", ".flake8", ".pylintrc", "pip.conf"]
+line_comments = ["; ", "# "]
+tab_size = 4
+brackets = [
+  { open = "[", close = "]" },
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "ini"
+queries = "languages/ini"
+
+[[grammar]]
+name = "ini"
+path = "grammars/ini.wasm"
+sha256 = "f397f04169d69b3d1e6a8fbc2c92f35264605b13d00ea67257896a7abd417143"
+repository = "https://github.com/justinmk/tree-sitter-ini"
+rev = "e4018b5176132b4f3c5d6e61cea383f42288d0f5"

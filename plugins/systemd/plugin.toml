@@ -1,0 +1,61 @@
+id = "rexa.systemd"
+name = "Desktop and systemd units"
+version = "0.1.0"
+api = "1"
+description = "Highlighting and outline for .desktop files and systemd units, with systemd-lsp."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "desktop"
+extensions = ["desktop"]
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "[", close = "]" },
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "desktop"
+queries = "languages/desktop"
+
+[[language]]
+name = "systemd"
+extensions = ["service", "socket", "timer", "target", "mount"]
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "[", close = "]" },
+  { open = "\"", close = "\"" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "desktop"
+queries = "languages/systemd"
+
+[[grammar]]
+name = "desktop"
+path = "grammars/desktop.wasm"
+sha256 = "c72cb0c424a09809270bd2881b39392954457337e58c41283274cd8a408d668f"
+repository = "https://github.com/ValdezFOmar/tree-sitter-desktop"
+rev = "b539d279ad9d88c27708794d3a798395f1080233"
+
+# github.com/JFryy/systemd-lsp v2026.12.03
+[[language_server]]
+name = "systemd-lsp"
+label = "systemd"
+languages = ["systemd"]
+command = "systemd-lsp"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/JFryy/systemd-lsp/releases/download/v2026.12.03/systemd-lsp-aarch64-apple-darwin"
+sha256 = "eb8da91d4599b7ac46f2bd279fa773c4a316803b39650e106b023456dfc9fd9b"
+kind = "file"
+binary = "systemd-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/JFryy/systemd-lsp/releases/download/v2026.12.03/systemd-lsp-x86_64-apple-darwin"
+sha256 = "af9e0ff768de9dc7b5fbc3396889fc1663b5132db9d59a145f925d2e6727d2a7"
+kind = "file"
+binary = "systemd-lsp"

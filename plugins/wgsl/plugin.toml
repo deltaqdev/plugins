@@ -1,0 +1,46 @@
+id = "rexa.wgsl"
+name = "WGSL"
+version = "0.1.0"
+api = "1"
+description = "WGSL shader highlighting and outline, with wgsl-analyzer."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "wgsl"
+extensions = ["wgsl"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "wgsl"
+queries = "languages/wgsl"
+
+[[grammar]]
+name = "wgsl"
+path = "grammars/wgsl.wasm"
+sha256 = "c305e736826101cbec1922cc35e614b81bf684c09ebd4a5a7b76823a8fde5ae1"
+repository = "https://github.com/szebniok/tree-sitter-wgsl"
+rev = "40259f3c77ea856841a4e0c4c807705f3e4a2b65"
+
+# github.com/wgsl-analyzer/wgsl-analyzer 2026-11-02
+[[language_server]]
+name = "wgsl-analyzer"
+label = "wgsl-analyzer"
+languages = ["wgsl"]
+command = "wgsl-analyzer"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/wgsl-analyzer/wgsl-analyzer/releases/download/2026-11-02/wgsl-analyzer-aarch64-apple-darwin.gz"
+sha256 = "75ffe8d338677ff92094d4f0f1817aaea16c1460dc93dd093ca348214039113c"
+kind = "gzip"
+binary = "wgsl-analyzer"

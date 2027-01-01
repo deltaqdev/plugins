@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "for": "keyword",
+    "item": "variable",
+    "include": "keyword",
+    "footer": "string",
+    "int": "function"
+  },
+  "outline": []
+}

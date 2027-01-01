@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "{#": "comment",
+    "extends": "keyword",
+    "macro": "keyword",
+    "for item": "keyword",
+    "if": "keyword",
+    "endfor": "keyword",
+    "price": "function",
+    "upper": "function"
+  },
+  "outline": [
+    "price",
+    "content"
+  ]
+}

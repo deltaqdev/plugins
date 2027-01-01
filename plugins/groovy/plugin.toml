@@ -1,0 +1,33 @@
+id = "rexa.groovy"
+name = "Groovy"
+version = "0.1.0"
+api = "1"
+description = "Groovy highlighting and outline, for Gradle and Jenkins files too."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "groovy"
+extensions = ["groovy", "gvy", "gradle"]
+filenames = ["Jenkinsfile"]
+first_line = "^#!.*\\bgroovy\\b"
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "groovy"
+queries = "languages/groovy"
+
+[[grammar]]
+name = "groovy"
+path = "grammars/groovy.wasm"
+sha256 = "dc6d5474b5cacb194c72b2e86df3f1625cd0c16d537e6d0097a98ae780d1a98b"
+repository = "https://github.com/murtaza64/tree-sitter-groovy"
+rev = "2a6ddd558b6aa39c5b77d8db9fe9baf817486b2c"

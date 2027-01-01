@@ -1,0 +1,12 @@
+{
+  "colors": {
+    "@string": "keyword",
+    "@book": "keyword",
+    "author": "property",
+    "1997": "number"
+  },
+  "outline": [
+    "knuth",
+    "gauss"
+  ]
+}

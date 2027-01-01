@@ -1,0 +1,21 @@
+{
+  "colors": {
+    "-- How": "comment",
+    "module": "keyword",
+    "type": "keyword",
+    "Msg": "type",
+    "update": "function",
+    "10": "number",
+    "case": "keyword",
+    "add": "string",
+    "import": "keyword"
+  },
+  "outline": [
+    "limit",
+    "Msg",
+    "Model",
+    "update",
+    "view",
+    "main"
+  ]
+}

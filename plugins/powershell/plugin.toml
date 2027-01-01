@@ -1,0 +1,32 @@
+id = "rexa.powershell"
+name = "PowerShell"
+version = "0.1.0"
+api = "1"
+description = "PowerShell highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "powershell"
+extensions = ["ps1", "psm1", "psd1"]
+first_line = "^#!.*\\bpwsh\\b"
+line_comments = ["# "]
+block_comment = ["<#", "#>"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "powershell"
+queries = "languages/powershell"
+
+[[grammar]]
+name = "powershell"
+path = "grammars/powershell.wasm"
+sha256 = "f97106f7c6d9d96d3c6de6c57cbf025f4efba30ec7ab02f632fb9cdc2dfe0506"
+repository = "https://github.com/airbus-cert/tree-sitter-powershell"
+rev = "65ea6919e816a7ac142acec7ee72757f89db8439"

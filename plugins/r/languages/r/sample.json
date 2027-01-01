@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "# Summaries": "comment",
+    "library": "function.call",
+    "function": "keyword",
+    "summarize_group": "function",
+    "0.05": "number",
+    "for (": "keyword",
+    "if": "keyword",
+    "TRUE": "boolean"
+  },
+  "outline": [
+    "summarize_group",
+    "report"
+  ]
+}

@@ -1,0 +1,10 @@
+%% How an order moves.
+flowchart TD
+    start([Start]) --> check{In stock?}
+    check -->|yes| pack[Pack the order]
+    check -->|no| wait[Wait for supply]
+    wait --> check
+    subgraph delivery
+        pack --> ship[Ship]
+        ship --> finish((Done))
+    end

@@ -1,0 +1,9 @@
+id,name,city,score,active
+1,Ada,London,91.5,true
+2,Grace,New York,88,false
+3,Linus,"Helsinki, FI",79,true
+4,Barbara,Boston,95,true
+5,Alan,Manchester,83,false
+6,Radia,Portland,90,true
+7,Donald,Stanford,87,false
+8,Frances,Albany,93,true

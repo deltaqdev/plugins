@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "%% A": "comment",
+    "start": "function",
+    "5000": "number",
+    "spawn": "function",
+    "receive": "keyword",
+    "ok": "constant"
+  },
+  "outline": [
+    "state",
+    "reply",
+    "start",
+    "bump",
+    "value",
+    "loop"
+  ]
+}

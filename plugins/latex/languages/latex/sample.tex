@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+
+% A short note on sums.
+\title{Sums}
+\author{A. Writer}
+
+\newcommand{\nat}{\mathbb{N}}
+
+\begin{document}
+\maketitle
+
+\section{The first sum}
+\label{sec:first}
+
+For every $n \in \nat$ we have
+\begin{equation}
+  \sum_{k=1}^{n} k = \frac{n(n+1)}{2}.
+\end{equation}
+
+\subsection{A proof}
+Pair the terms, as shown in Section~\ref{sec:first} and \cite{gauss}.
+
+\begin{itemize}
+  \item Add the list to its reverse.
+  \item Halve the \textbf{result}.
+\end{itemize}
+
+\bibliography{refs}
+\end{document}

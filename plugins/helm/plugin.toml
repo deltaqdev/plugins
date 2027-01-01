@@ -1,0 +1,76 @@
+id = "rexa.helm"
+name = "Go templates"
+version = "0.1.0"
+api = "1"
+description = "Go template and Helm chart template highlighting, with helm-ls."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "gotmpl"
+extensions = ["gotmpl", "gohtml", "tmpl"]
+block_comment = ["{{/*", "*/}}"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "gotmpl"
+queries = "languages/gotmpl"
+
+[[language]]
+name = "helm"
+extensions = ["tpl"]
+block_comment = ["{{/*", "*/}}"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "helm"
+queries = "languages/helm"
+
+[[grammar]]
+name = "gotmpl"
+path = "grammars/gotmpl.wasm"
+sha256 = "0b6e60c9d9739be92c8c9d72595be76cac90bfc9cd32c4e6b67e070f79baddf8"
+repository = "https://github.com/ngalaiko/tree-sitter-go-template"
+rev = "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+
+[[grammar]]
+name = "helm"
+path = "grammars/helm.wasm"
+sha256 = "10f52bad8fcf528e57bb0d835e556c8c51940fdcc8515e434afb12c175ab9df4"
+repository = "https://github.com/ngalaiko/tree-sitter-go-template"
+rev = "06b2fd2ac32a7be71cdcf925eeeb868a68e2acde"
+
+# github.com/mrjosh/helm-ls v0.5.5
+[[language_server]]
+name = "helm-ls"
+label = "Helm"
+languages = ["helm"]
+command = "helm_ls"
+args = ["serve"]
+root_markers = ["Chart.yaml"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/mrjosh/helm-ls/releases/download/v0.5.5/helm_ls_darwin_arm64"
+sha256 = "eff31a57f802f1c6ad1b25eb48ffd7c387cee50dca3f21beb17330878318d158"
+kind = "file"
+binary = "helm_ls"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/mrjosh/helm-ls/releases/download/v0.5.5/helm_ls_darwin_amd64"
+sha256 = "6c38c4796089f81f01112965bec3da06b33fb2002e9941df5e0d93778007cebb"
+kind = "file"
+binary = "helm_ls"

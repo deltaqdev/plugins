@@ -1,0 +1,31 @@
+id = "rexa.solidity"
+name = "Solidity"
+version = "0.1.0"
+api = "1"
+description = "Solidity highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "solidity"
+extensions = ["sol"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "solidity"
+queries = "languages/solidity"
+
+[[grammar]]
+name = "solidity"
+path = "grammars/solidity.wasm"
+sha256 = "e779f004ae5348c4a4a1fd774e03f911b62b466f5493691079196fc5980da481"
+repository = "https://github.com/JoranHonig/tree-sitter-solidity"
+rev = "048fe686cb1fde267243739b8bdbec8fc3a55272"

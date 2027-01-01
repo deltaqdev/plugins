@@ -1,0 +1,52 @@
+id = "rexa.odin"
+name = "Odin"
+version = "0.1.0"
+api = "1"
+description = "Odin highlighting and outline, with the Odin Language Server."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "odin"
+extensions = ["odin"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 4
+hard_tabs = true
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "odin"
+queries = "languages/odin"
+
+[[grammar]]
+name = "odin"
+path = "grammars/odin.wasm"
+sha256 = "872f76dc6c93cb1547c98c3ef0f8019393d767fce24739a448fef5f556d2e38e"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-odin"
+rev = "5137c097d4817df3117165d8691eef81ad7b4bcd"
+
+# github.com/DanielGavin/ols dev-2026-12
+[[language_server]]
+name = "ols"
+label = "OLS"
+languages = ["odin"]
+command = "ols"
+root_markers = ["ols.json"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-arm64-darwin.zip"
+sha256 = "f975e785841efdddc99a4c536c3553ee11eac02a387a17b73c18af1f38ebee3e"
+binary = "ols-arm64-darwin"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-x86_64-darwin.zip"
+sha256 = "28be76060a2c60551b8badec36c364cbcf3ac78276f15a5f181014a7c99ce7d2"
+binary = "ols-x86_64-darwin"

@@ -1,0 +1,31 @@
+id = "rexa.perl"
+name = "Perl"
+version = "0.1.0"
+api = "1"
+description = "Perl highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "perl"
+extensions = ["pl", "pm", "t"]
+first_line = "^#!.*\\bperl\\b"
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "perl"
+queries = "languages/perl"
+
+[[grammar]]
+name = "perl"
+path = "grammars/perl.wasm"
+sha256 = "39ef6784fea9aba4560beaedfa3581d8cd5ba50410153dfcc21e2f8a48695ff2"
+repository = "https://github.com/tree-sitter-perl/tree-sitter-perl"
+rev = "3a6b22bc7882eac642be12e6ec92a2e7e79f50df"

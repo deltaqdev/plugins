@@ -1,0 +1,33 @@
+@use "sass:math";
+
+// Spacing scale shared by every panel.
+$gap: 8px;
+$accent: #3b82f6;
+
+@mixin focus-ring($color) {
+  outline: 2px solid $color;
+}
+
+@function space($step) {
+  @return $gap * $step;
+}
+
+.panel {
+  padding: space(2);
+  border: 1px solid darken($accent, 10%);
+
+  &:hover {
+    @include focus-ring($accent);
+  }
+
+  .panel__title {
+    font-weight: 600;
+    content: "open";
+  }
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: $gap;
+  }
+}

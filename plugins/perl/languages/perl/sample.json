@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "# Count": "comment",
+    "use": "keyword",
+    "my": "keyword",
+    "sub": "keyword",
+    "add_line": "function",
+    "10": "number",
+    "for": "keyword",
+    "return": "keyword",
+    "while": "keyword"
+  },
+  "outline": [
+    "Counter",
+    "add_line",
+    "report",
+    "main"
+  ]
+}

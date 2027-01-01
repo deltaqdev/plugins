@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "# Sync": "comment",
+    "Unit": "markup.heading",
+    "Description": "property",
+    "oneshot": "string",
+    "true": "boolean"
+  },
+  "outline": [
+    "Unit",
+    "Service",
+    "Install"
+  ]
+}

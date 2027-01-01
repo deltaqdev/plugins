@@ -1,0 +1,44 @@
+id = "rexa.gleam"
+name = "Gleam"
+version = "0.1.0"
+api = "1"
+description = "Gleam highlighting and outline, with the language server in the gleam compiler."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "gleam"
+extensions = ["gleam"]
+line_comments = ["// "]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "gleam"
+queries = "languages/gleam"
+
+[[grammar]]
+name = "gleam"
+path = "grammars/gleam.wasm"
+sha256 = "f75733fd146fea5eccadf8a1e696ce7740086a4f035f10335795576c99084ca0"
+repository = "https://github.com/gleam-lang/tree-sitter-gleam"
+rev = "fa6d0d94804f1b342e175865a3dbeb316ee5115e"
+
+# The language server is part of the gleam compiler on PATH.
+[[language_server]]
+name = "gleam"
+label = "Gleam"
+languages = ["gleam"]
+command = "gleam"
+args = ["lsp"]
+root_markers = ["gleam.toml"]
+install = "brew install gleam"
+
+[language_server.sandbox]
+write = ["${project}/build", "${project}/manifest.toml"]
+network = ["repo.hex.pm"]

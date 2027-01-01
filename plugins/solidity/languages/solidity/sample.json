@@ -1,0 +1,21 @@
+{
+  "colors": {
+    "/// @title": "comment",
+    "contract": "keyword",
+    "Bank": "type",
+    "function": "keyword",
+    "deposit": "function",
+    "require": "function",
+    "uint256": "type",
+    "emit": "keyword"
+  },
+  "outline": [
+    "Bank",
+    "Deposit",
+    "NotEnough",
+    "Entry",
+    "onlyOwner",
+    "deposit",
+    "withdraw"
+  ]
+}

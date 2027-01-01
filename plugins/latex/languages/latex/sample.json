@@ -1,0 +1,12 @@
+{
+  "colors": {
+    "% A short": "comment",
+    "documentclass": "keyword",
+    "The first sum": "markup.heading",
+    "newcommand": "function.macro"
+  },
+  "outline": [
+    "The first sum",
+    "A proof"
+  ]
+}

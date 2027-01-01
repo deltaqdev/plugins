@@ -1,0 +1,31 @@
+id = "rexa.json5"
+name = "JSON5"
+version = "0.1.0"
+api = "1"
+description = "JSON5 highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "json5"
+extensions = ["json5"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "json5"
+queries = "languages/json5"
+
+[[grammar]]
+name = "json5"
+path = "grammars/json5.wasm"
+sha256 = "b322c003f33d1c06aa21f0b8ba19e07a743433efa8bcf8f19f50871a4a493c15"
+repository = "https://github.com/Joakker/tree-sitter-json5"
+rev = "248b8564567087d7866be76569b182f6dd7e14e9"

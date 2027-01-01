@@ -1,0 +1,20 @@
+// Settings for the preview server.
+{
+  name: 'preview',
+  port: 8080,
+  "host": "localhost",
+  secure: false,
+  timeout: +30.5,
+  retries: Infinity,
+  proxy: null,
+  /* Paths served as they are. */
+  static: [
+    'public',
+    'assets',
+  ],
+  headers: {
+    "Cache-Control": 'no-store',
+  },
+  banner: "line one \
+line two",
+}

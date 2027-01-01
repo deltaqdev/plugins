@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "%% How": "comment",
+    "flowchart": "keyword",
+    "subgraph": "keyword",
+    "end": "keyword",
+    "start": "property"
+  },
+  "outline": []
+}

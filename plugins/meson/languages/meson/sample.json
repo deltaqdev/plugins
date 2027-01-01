@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "# Optional": "comment",
+    "project": "function",
+    "greeter": "string",
+    "if": "keyword",
+    "endif": "keyword",
+    "foreach": "keyword",
+    "true": "boolean",
+    "get_option": "function"
+  },
+  "outline": []
+}

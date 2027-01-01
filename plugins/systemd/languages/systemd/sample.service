@@ -1,0 +1,21 @@
+# Sync the mirror every night.
+[Unit]
+Description=Mirror sync
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=mirror
+Environment="TARGET=/srv/mirror"
+ExecStartPre=/usr/bin/test -d /srv/mirror
+ExecStart=/usr/local/bin/sync --target ${TARGET}
+Nice=10
+PrivateTmp=true
+TimeoutStartSec=900
+
+# Retry once on failure.
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

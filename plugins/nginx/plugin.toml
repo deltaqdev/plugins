@@ -1,0 +1,31 @@
+id = "rexa.nginx"
+name = "nginx"
+version = "0.1.0"
+api = "1"
+description = "nginx configuration highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "nginx"
+extensions = ["nginx", "nginxconf"]
+filenames = ["nginx.conf"]
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "nginx"
+queries = "languages/nginx"
+
+[[grammar]]
+name = "nginx"
+path = "grammars/nginx.wasm"
+sha256 = "3e4917680c8fd2a26771dac6ef2a905aa30aa34c9392e80d5702b92aea3f48b8"
+repository = "https://github.com/opa-oz/tree-sitter-nginx"
+rev = "7cdf006ed1addef698fc680ae31721950f85e5e9"

@@ -1,0 +1,51 @@
+id = "rexa.just"
+name = "Just"
+version = "0.1.0"
+api = "1"
+description = "justfile highlighting and outline, with just-lsp."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "just"
+extensions = ["just"]
+filenames = ["justfile", "Justfile", ".justfile"]
+first_line = "^#!.*\\bjust\\b"
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "just"
+queries = "languages/just"
+
+[[grammar]]
+name = "just"
+path = "grammars/just.wasm"
+sha256 = "b30a10f49eb0fc195d1ce85be0a2839060fe8e02ae0f9cf7e46c8e6fb4cb00cd"
+repository = "https://github.com/casey/tree-sitter-just"
+rev = "5685543a6e64f66335e25518c9ae8ffa1dae3d01"
+
+# github.com/terror/just-lsp 0.13.1
+[[language_server]]
+name = "just-lsp"
+label = "just-lsp"
+languages = ["just"]
+command = "just-lsp"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/terror/just-lsp/releases/download/0.13.1/just-lsp-0.13.1-aarch64-apple-darwin.tar.gz"
+sha256 = "c66e9fdf127aa25c44eb878ba8185388e9ef981ec7040d3ba73e699caeb11848"
+binary = "just-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/terror/just-lsp/releases/download/0.13.1/just-lsp-0.13.1-x86_64-apple-darwin.tar.gz"
+sha256 = "2eff1aa49bfe2f670821ed7f1611bbc8d04a30d267f73b4936e9ec99d6297a51"
+binary = "just-lsp"

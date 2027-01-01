@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "Names shared": "comment",
+    "define": "keyword",
+    "if": "keyword",
+    "default": "function.builtin",
+    "63": "number",
+    "shop.name": "string"
+  },
+  "outline": [
+    "\"shop.name\"",
+    "\"shop.labels\"",
+    "\"shop.replicas\""
+  ]
+}

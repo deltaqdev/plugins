@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "// Release": "comment",
+    "class": "keyword",
+    "Version": "type",
+    "toString": "function",
+    "def": "keyword",
+    "return": "keyword",
+    "if": "keyword",
+    "staging": "string",
+    "major": "variable"
+  },
+  "outline": [
+    "Version",
+    "toString",
+    "bump",
+    "publish"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "// The": "comment",
+    "package": "keyword",
+    "Kind": "type",
+    "total": "function",
+    "16": "number",
+    "for": "keyword",
+    "if": "keyword",
+    "return": "keyword",
+    "saw": "string"
+  },
+  "outline": [
+    "CAPACITY",
+    "Kind",
+    "Item",
+    "total",
+    "main"
+  ]
+}

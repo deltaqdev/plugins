@@ -1,0 +1,42 @@
+id = "rexa.nushell"
+name = "Nushell"
+version = "0.1.0"
+api = "1"
+description = "Nushell highlighting and outline, with the language server built into nu."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "nu"
+extensions = ["nu"]
+first_line = "^#!.*\\bnu\\b"
+line_comments = ["# "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "nu"
+queries = "languages/nu"
+
+[[grammar]]
+name = "nu"
+path = "grammars/nu.wasm"
+sha256 = "266ae74a6210a5a38429258298384d9fac45a80836505762b121abcce04de926"
+repository = "https://github.com/nushell/tree-sitter-nu"
+rev = "99817023fe9be1c56d1723112b757a9aa6217f3c"
+
+# The language server is part of nu on PATH.
+[[language_server]]
+name = "nu-lsp"
+label = "Nushell"
+languages = ["nu"]
+command = "nu"
+args = ["--no-config-file", "--lsp"]
+install = "brew install nushell"
+
+[language_server.sandbox]

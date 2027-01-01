@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "# Activate": "comment",
+    "function": "keyword",
+    "find_venv": "function",
+    "while": "keyword",
+    "return": "keyword",
+    "echo": "function.builtin",
+    "PWD": "variable.builtin"
+  },
+  "outline": [
+    "find_venv",
+    "activate"
+  ]
+}

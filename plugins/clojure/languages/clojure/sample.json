@@ -1,0 +1,21 @@
+{
+  "colors": {
+    ";; Prices": "comment",
+    "defn": "keyword",
+    "0.08": "number",
+    "subtotal": "function",
+    "reduce": "function.builtin",
+    "true": "boolean",
+    "nil": "constant.builtin"
+  },
+  "outline": [
+    "tax-rate",
+    "Item",
+    "Printable",
+    "subtotal",
+    "total",
+    "unless",
+    "label",
+    "-main"
+  ]
+}

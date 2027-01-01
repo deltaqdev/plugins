@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "# Points": "comment",
+    "module": "keyword",
+    "struct": "keyword",
+    "Point{": "type",
+    "distance(a": "function",
+    "path_length": "function",
+    "return": "keyword",
+    "0.0": "number",
+    "for": "keyword",
+    "macro": "keyword"
+  },
+  "outline": [
+    "Geometry",
+    "Point",
+    "Shape",
+    "distance",
+    "path_length",
+    "shout"
+  ]
+}

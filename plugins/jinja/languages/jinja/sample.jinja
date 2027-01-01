@@ -1,0 +1,23 @@
+{# Order summary mail. #}
+{% extends "base.html" %}
+
+{% macro price(cents, currency="EUR") %}
+  {{ "%.2f"|format(cents / 100) }} {{ currency }}
+{% endmacro %}
+
+{% block content %}
+  <h1>{{ order.title | upper }}</h1>
+  <ul>
+  {% for item in order.lines if item.count > 0 %}
+    <li>{{ item.name }}: {{ price(item.cents) }}</li>
+  {% else %}
+    <li>Nothing ordered.</li>
+  {% endfor %}
+  </ul>
+  {% if order.paid and not order.shipped %}
+    <p>Shipping soon.</p>
+  {% elif order.shipped %}
+    <p>Sent on {{ order.date }}.</p>
+  {% endif %}
+  {% set total = order.total %}
+{% endblock %}

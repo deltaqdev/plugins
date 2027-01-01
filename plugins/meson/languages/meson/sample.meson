@@ -1,0 +1,22 @@
+project('greeter', 'c',
+  version: '1.2.0',
+  default_options: ['warning_level=3'])
+
+# Optional feature switch.
+use_color = get_option('color')
+
+deps = [dependency('glib-2.0', version: '>= 2.60')]
+sources = files('src/main.c', 'src/greet.c')
+
+conf = configuration_data()
+conf.set_quoted('VERSION', meson.project_version())
+
+if use_color
+  add_project_arguments('-DUSE_COLOR', language: 'c')
+endif
+
+foreach name : ['one', 'two']
+  test(name, executable(name, 'tests' / name + '.c', dependencies: deps))
+endforeach
+
+executable('greeter', sources, dependencies: deps, install: true)

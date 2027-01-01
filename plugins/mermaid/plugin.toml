@@ -1,0 +1,30 @@
+id = "rexa.mermaid"
+name = "Mermaid"
+version = "0.1.0"
+api = "1"
+description = "Mermaid diagram highlighting and outline."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language]]
+name = "mermaid"
+extensions = ["mmd", "mermaid"]
+line_comments = ["%% "]
+tab_size = 4
+brackets = [
+  { open = "(", close = ")" },
+  { open = "[", close = "]" },
+  { open = "{", close = "}" },
+  { open = "\"", close = "\"" },
+  { open = "'", close = "'" },
+]
+autoclose_before = ";:.,=}])> \n\t"
+grammar = "mermaid"
+queries = "languages/mermaid"
+
+[[grammar]]
+name = "mermaid"
+path = "grammars/mermaid.wasm"
+sha256 = "d4559377a33c795e609ac6b1e556aeae3e1d45cb623a2aa2f7b571d86142326b"
+repository = "https://github.com/monaqa/tree-sitter-mermaid"
+rev = "90ae195b31933ceb9d079abfa8a3ad0a36fee4cc"

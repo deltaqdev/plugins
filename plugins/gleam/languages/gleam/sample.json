@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "/// A thing": "comment",
+    "pub": "keyword",
+    "type": "keyword",
+    "Item": "type",
+    "fn": "keyword",
+    "total": "function",
+    "100": "number",
+    "case": "keyword",
+    "large": "string"
+  },
+  "outline": [
+    "Item",
+    "limit",
+    "total",
+    "describe",
+    "main"
+  ]
+}

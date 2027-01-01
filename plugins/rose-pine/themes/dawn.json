@@ -1,0 +1,110 @@
+{
+  "name": "Rosé Pine Dawn",
+  "appearance": "light",
+  "colors": {
+    "background": "#faf4ed",
+    "background_elevated": "#fffaf3",
+    "background_selected": "#f2e9e1",
+    "comment_mark": "#907aa940",
+    "hunk_line": "#56949f26",
+    "hunk_gutter_hover": "#56949f",
+    "hunk_gutter_hover_glyph": "#faf4ed",
+    "drive_accent": "#d7827e",
+    "text": {
+      "primary": "#464261",
+      "secondary": "#797593",
+      "subtle": "#797593",
+      "muted": "#9893a5"
+    },
+    "accent": {
+      "green": "#286983",
+      "red": "#b4637a",
+      "yellow": "#ea9d34",
+      "blue": "#56949f"
+    },
+    "border": {
+      "default": "#dfdad9"
+    },
+    "editor": {
+      "cursor": "#464261",
+      "selection": "#907aa926",
+      "line_number": "#9893a5",
+      "line_number_active": "#464261",
+      "indent_guide": "#dfdad9"
+    },
+    "terminal": {
+      "cursor": "#464261",
+      "ansi": [
+        "#f2e9e1",
+        "#b4637a",
+        "#286983",
+        "#ea9d34",
+        "#56949f",
+        "#907aa9",
+        "#d7827e",
+        "#464261",
+        "#797593",
+        "#b4637a",
+        "#286983",
+        "#ea9d34",
+        "#56949f",
+        "#907aa9",
+        "#d7827e",
+        "#464261"
+      ]
+    },
+    "swimlane": {
+      "local": "#56949f",
+      "remote": "#907aa9",
+      "base": "#d7827e",
+      "branch_1": "#ea9d34",
+      "branch_2": "#d7827e",
+      "branch_3": "#b4637a",
+      "branch_4": "#286983",
+      "branch_5": "#56949f",
+      "dim": "#9893a5"
+    },
+    "syntax": {
+      "keyword": "#286983",
+      "function": "#d7827e",
+      "type": "#56949f",
+      "string": "#ea9d34",
+      "escape": "#286983",
+      "string.special": "#ea9d34",
+      "comment": "#797593",
+      "number": "#ea9d34",
+      "constant": "#ea9d34",
+      "boolean": "#d7827e",
+      "property": "#56949f",
+      "operator": "#797593",
+      "variable": "#464261",
+      "variable.builtin": "#b4637a",
+      "parameter": "#907aa9",
+      "punctuation": "#797593",
+      "attribute": "#907aa9",
+      "constructor": "#56949f",
+      "module": "#464261",
+      "label": "#56949f",
+      "tag": "#56949f",
+      "markup.heading": "#907aa9",
+      "markup.link": "#907aa9",
+      "markup.raw": "#ea9d34",
+      "markup.list": "#286983",
+      "markup.quote": "#797593",
+      "diff.plus": "#56949f",
+      "diff.minus": "#b4637a",
+      "type.builtin": "#56949f",
+      "constant.builtin": "#ea9d34",
+      "function.builtin": "#d7827e",
+      "variable.parameter": "#907aa9",
+      "namespace": "#464261",
+      "embedded": "#464261",
+      "markup": "#464261",
+      "text": "#464261",
+      "text.title": "#907aa9",
+      "text.literal": "#ea9d34",
+      "text.uri": "#907aa9",
+      "text.reference": "#907aa9"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Tokyo Night",
+  "appearance": "dark",
+  "colors": {
+    "background": "#1a1b26",
+    "background_elevated": "#16161e",
+    "background_selected": "#292e42",
+    "panel": {
+      "background": "#16161e"
+    },
+    "status_bar": {
+      "background": "#16161e"
+    },
+    "tab_bar": {
+      "background": "#16161e"
+    },
+    "comment_mark": "#bb9af740",
+    "hunk_line": "#7aa2f726",
+    "hunk_gutter_hover": "#7aa2f7",
+    "hunk_gutter_hover_glyph": "#1a1b26",
+    "drive_accent": "#ff9e64",
+    "text": {
+      "primary": "#c0caf5",
+      "secondary": "#a9b1d6",
+      "subtle": "#737aa2",
+      "muted": "#545c7e"
+    },
+    "accent": {
+      "green": "#9ece6a",
+      "red": "#f7768e",
+      "yellow": "#e0af68",
+      "blue": "#7aa2f7"
+    },
+    "border": {
+      "default": "#15161e"
+    },
+    "editor": {
+      "cursor": "#c0caf5",
+      "selection": "#283457",
+      "line_number": "#3b4261",
+      "line_number_active": "#ff9e64",
+      "indent_guide": "#3b4261"
+    },
+    "terminal": {
+      "cursor": "#c0caf5",
+      "ansi": [
+        "#15161e",
+        "#f7768e",
+        "#9ece6a",
+        "#e0af68",
+        "#7aa2f7",
+        "#bb9af7",
+        "#7dcfff",
+        "#a9b1d6",
+        "#414868",
+        "#ff899d",
+        "#9fe044",
+        "#faba4a",
+        "#8db0ff",
+        "#c7a9ff",
+        "#a4daff",
+        "#c0caf5"
+      ]
+    },
+    "swimlane": {
+      "local": "#7aa2f7",
+      "remote": "#bb9af7",
+      "base": "#ff9e64",
+      "branch_1": "#e0af68",
+      "branch_2": "#ff007c",
+      "branch_3": "#f7768e",
+      "branch_4": "#1abc9c",
+      "branch_5": "#7dcfff",
+      "dim": "#545c7e"
+    },
+    "syntax": {
+      "keyword": "#9d7cd8",
+      "function": "#7aa2f7",
+      "function.builtin": "#2ac3de",
+      "type": "#2ac3de",
+      "string": "#9ece6a",
+      "escape": "#bb9af7",
+      "string.special": "#2ac3de",
+      "comment": "#565f89",
+      "number": "#ff9e64",
+      "constant": "#ff9e64",
+      "constant.builtin": "#2ac3de",
+      "property": "#73daca",
+      "operator": "#89ddff",
+      "variable": "#c0caf5",
+      "variable.builtin": "#f7768e",
+      "parameter": "#e0af68",
+      "punctuation": "#a9b1d6",
+      "attribute": "#7dcfff",
+      "constructor": "#bb9af7",
+      "module": "#7dcfff",
+      "label": "#7aa2f7",
+      "tag": "#bb9af7",
+      "markup.heading": "#7aa2f7",
+      "markup.link": "#1abc9c",
+      "markup.raw": "#9ece6a",
+      "markup.list": "#89ddff",
+      "markup.quote": "#c0caf5",
+      "diff.plus": "#449dab",
+      "diff.minus": "#914c54",
+      "type.builtin": "#2ac3de",
+      "boolean": "#ff9e64",
+      "variable.parameter": "#e0af68",
+      "namespace": "#7dcfff",
+      "embedded": "#c0caf5",
+      "markup": "#c0caf5",
+      "text": "#c0caf5",
+      "text.title": "#7aa2f7",
+      "text.literal": "#9ece6a",
+      "text.uri": "#1abc9c",
+      "text.reference": "#1abc9c"
+    }
+  }
+}

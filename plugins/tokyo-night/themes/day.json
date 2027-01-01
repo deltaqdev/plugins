@@ -1,0 +1,119 @@
+{
+  "name": "Tokyo Night Day",
+  "appearance": "light",
+  "colors": {
+    "background": "#e1e2e7",
+    "background_elevated": "#d0d5e3",
+    "background_selected": "#c4c8da",
+    "panel": {
+      "background": "#d0d5e3"
+    },
+    "status_bar": {
+      "background": "#d0d5e3"
+    },
+    "tab_bar": {
+      "background": "#d0d5e3"
+    },
+    "comment_mark": "#9854f140",
+    "hunk_line": "#2e7de926",
+    "hunk_gutter_hover": "#2e7de9",
+    "hunk_gutter_hover_glyph": "#e1e2e7",
+    "drive_accent": "#b15c00",
+    "text": {
+      "primary": "#3760bf",
+      "secondary": "#6172b0",
+      "subtle": "#68709a",
+      "muted": "#8990b3"
+    },
+    "accent": {
+      "green": "#587539",
+      "red": "#f52a65",
+      "yellow": "#8c6c3e",
+      "blue": "#2e7de9"
+    },
+    "border": {
+      "default": "#b4b5b9"
+    },
+    "editor": {
+      "cursor": "#3760bf",
+      "selection": "#b7c1e3",
+      "line_number": "#a8aecb",
+      "line_number_active": "#b15c00",
+      "indent_guide": "#a8aecb"
+    },
+    "terminal": {
+      "cursor": "#3760bf",
+      "ansi": [
+        "#b4b5b9",
+        "#f52a65",
+        "#587539",
+        "#8c6c3e",
+        "#2e7de9",
+        "#9854f1",
+        "#007197",
+        "#6172b0",
+        "#a1a6c5",
+        "#ff4774",
+        "#5c8524",
+        "#a27629",
+        "#358aff",
+        "#a463ff",
+        "#007ea8",
+        "#3760bf"
+      ]
+    },
+    "swimlane": {
+      "local": "#2e7de9",
+      "remote": "#9854f1",
+      "base": "#b15c00",
+      "branch_1": "#8c6c3e",
+      "branch_2": "#d20065",
+      "branch_3": "#f52a65",
+      "branch_4": "#118c74",
+      "branch_5": "#007197",
+      "dim": "#8990b3"
+    },
+    "syntax": {
+      "keyword": "#7847bd",
+      "function": "#2e7de9",
+      "function.builtin": "#188092",
+      "type": "#188092",
+      "string": "#587539",
+      "escape": "#9854f1",
+      "string.special": "#188092",
+      "comment": "#848cb5",
+      "number": "#b15c00",
+      "constant": "#b15c00",
+      "constant.builtin": "#188092",
+      "property": "#387068",
+      "operator": "#006a83",
+      "variable": "#3760bf",
+      "variable.builtin": "#f52a65",
+      "parameter": "#8c6c3e",
+      "punctuation": "#6172b0",
+      "attribute": "#007197",
+      "constructor": "#9854f1",
+      "module": "#007197",
+      "label": "#2e7de9",
+      "tag": "#9854f1",
+      "markup.heading": "#2e7de9",
+      "markup.link": "#118c74",
+      "markup.raw": "#587539",
+      "markup.list": "#006a83",
+      "markup.quote": "#3760bf",
+      "diff.plus": "#4197a4",
+      "diff.minus": "#c47981",
+      "type.builtin": "#188092",
+      "boolean": "#b15c00",
+      "variable.parameter": "#8c6c3e",
+      "namespace": "#007197",
+      "embedded": "#3760bf",
+      "markup": "#3760bf",
+      "text": "#3760bf",
+      "text.title": "#2e7de9",
+      "text.literal": "#587539",
+      "text.uri": "#118c74",
+      "text.reference": "#118c74"
+    }
+  }
+}

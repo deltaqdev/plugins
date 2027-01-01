@@ -1,0 +1,25 @@
+id = "rexa.gruvbox"
+name = "Gruvbox"
+version = "0.1.0"
+api = "1"
+description = "Gruvbox dark and light, in medium, hard and soft contrast."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/dark.json"
+
+[[theme]]
+path = "themes/light.json"
+
+[[theme]]
+path = "themes/dark-hard.json"
+
+[[theme]]
+path = "themes/dark-soft.json"
+
+[[theme]]
+path = "themes/light-hard.json"
+
+[[theme]]
+path = "themes/light-soft.json"

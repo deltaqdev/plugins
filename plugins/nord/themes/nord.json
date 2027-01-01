@@ -1,0 +1,110 @@
+{
+  "name": "Nord",
+  "appearance": "dark",
+  "colors": {
+    "background": "#2e3440",
+    "background_elevated": "#2e3440",
+    "background_selected": "#434c5e",
+    "comment_mark": "#b48ead40",
+    "hunk_line": "#81a1c126",
+    "hunk_gutter_hover": "#81a1c1",
+    "hunk_gutter_hover_glyph": "#2e3440",
+    "drive_accent": "#b48ead",
+    "text": {
+      "primary": "#d8dee9",
+      "secondary": "#d8dee9",
+      "subtle": "#616e88",
+      "muted": "#4c566a"
+    },
+    "accent": {
+      "green": "#a3be8c",
+      "red": "#bf616a",
+      "yellow": "#ebcb8b",
+      "blue": "#81a1c1"
+    },
+    "border": {
+      "default": "#3b4252"
+    },
+    "editor": {
+      "cursor": "#d8dee9",
+      "selection": "#434c5ecc",
+      "line_number": "#4c566a",
+      "line_number_active": "#d8dee9",
+      "indent_guide": "#434c5eb3"
+    },
+    "terminal": {
+      "cursor": "#d8dee9",
+      "ansi": [
+        "#3b4252",
+        "#bf616a",
+        "#a3be8c",
+        "#ebcb8b",
+        "#81a1c1",
+        "#b48ead",
+        "#88c0d0",
+        "#e5e9f0",
+        "#4c566a",
+        "#bf616a",
+        "#a3be8c",
+        "#ebcb8b",
+        "#81a1c1",
+        "#b48ead",
+        "#8fbcbb",
+        "#eceff4"
+      ]
+    },
+    "swimlane": {
+      "local": "#81a1c1",
+      "remote": "#b48ead",
+      "base": "#b48ead",
+      "branch_1": "#ebcb8b",
+      "branch_2": "#b48ead",
+      "branch_3": "#bf616a",
+      "branch_4": "#88c0d0",
+      "branch_5": "#88c0d0",
+      "dim": "#4c566a"
+    },
+    "syntax": {
+      "keyword": "#81a1c1",
+      "function": "#88c0d0",
+      "function.builtin": "#88c0d0",
+      "type": "#d8dee9",
+      "type.builtin": "#8fbcbb",
+      "string": "#a3be8c",
+      "string.special": "#ebcb8b",
+      "escape": "#ebcb8b",
+      "comment": "#616e88",
+      "number": "#b48ead",
+      "constant": "#d8dee9",
+      "constant.builtin": "#81a1c1",
+      "boolean": "#81a1c1",
+      "property": "#d8dee9",
+      "operator": "#81a1c1",
+      "variable": "#d8dee9",
+      "variable.builtin": "#81a1c1",
+      "parameter": "#d8dee9",
+      "punctuation": "#eceff4",
+      "attribute": "#8fbcbb",
+      "constructor": "#8fbcbb",
+      "module": "#d8dee9",
+      "label": "#d8dee9",
+      "tag": "#81a1c1",
+      "markup.heading": "#88c0d0",
+      "markup.link": "#d8dee9",
+      "markup.raw": "#d8dee9",
+      "markup.list": "#eceff4",
+      "markup.quote": "#d8dee9",
+      "diff.plus": "#a3be8c",
+      "diff.minus": "#bf616a",
+      "variable.parameter": "#d8dee9",
+      "namespace": "#d8dee9",
+      "embedded": "#d8dee9",
+      "markup": "#d8dee9",
+      "text": "#d8dee9",
+      "text.title": "#88c0d0",
+      "text.literal": "#d8dee9",
+      "text.uri": "#d8dee9",
+      "text.reference": "#d8dee9"
+    }
+  }
+}

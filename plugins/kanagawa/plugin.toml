@@ -1,0 +1,16 @@
+id = "rexa.kanagawa"
+name = "Kanagawa"
+version = "0.1.0"
+api = "1"
+description = "Kanagawa Wave, Dragon and Lotus."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/wave.json"
+
+[[theme]]
+path = "themes/dragon.json"
+
+[[theme]]
+path = "themes/lotus.json"

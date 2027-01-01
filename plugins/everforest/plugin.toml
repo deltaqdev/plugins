@@ -1,0 +1,13 @@
+id = "rexa.everforest"
+name = "Everforest"
+version = "0.1.0"
+api = "1"
+description = "Everforest dark and light, medium contrast."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/dark.json"
+
+[[theme]]
+path = "themes/light.json"

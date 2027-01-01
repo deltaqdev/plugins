@@ -1,0 +1,10 @@
+id = "rexa.nord"
+name = "Nord"
+version = "0.1.0"
+api = "1"
+description = "The Nord arctic color theme."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/nord.json"

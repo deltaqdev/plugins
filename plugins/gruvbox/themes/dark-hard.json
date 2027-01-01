@@ -1,0 +1,110 @@
+{
+  "name": "Gruvbox Dark Hard",
+  "appearance": "dark",
+  "colors": {
+    "background": "#1d2021",
+    "background_elevated": "#32302f",
+    "background_selected": "#3c3836",
+    "comment_mark": "#d3869b40",
+    "hunk_line": "#83a59826",
+    "hunk_gutter_hover": "#83a598",
+    "hunk_gutter_hover_glyph": "#1d2021",
+    "drive_accent": "#fe8019",
+    "text": {
+      "primary": "#ebdbb2",
+      "secondary": "#bdae93",
+      "subtle": "#928374",
+      "muted": "#7c6f64"
+    },
+    "accent": {
+      "green": "#b8bb26",
+      "red": "#fb4934",
+      "yellow": "#fabd2f",
+      "blue": "#83a598"
+    },
+    "border": {
+      "default": "#504945"
+    },
+    "editor": {
+      "cursor": "#ebdbb2",
+      "selection": "#504945",
+      "line_number": "#7c6f64",
+      "line_number_active": "#fabd2f",
+      "indent_guide": "#504945"
+    },
+    "terminal": {
+      "cursor": "#ebdbb2",
+      "ansi": [
+        "#1d2021",
+        "#cc241d",
+        "#98971a",
+        "#d79921",
+        "#458588",
+        "#b16286",
+        "#689d6a",
+        "#a89984",
+        "#928374",
+        "#fb4934",
+        "#b8bb26",
+        "#fabd2f",
+        "#83a598",
+        "#d3869b",
+        "#8ec07c",
+        "#ebdbb2"
+      ]
+    },
+    "swimlane": {
+      "local": "#83a598",
+      "remote": "#d3869b",
+      "base": "#fe8019",
+      "branch_1": "#fabd2f",
+      "branch_2": "#d3869b",
+      "branch_3": "#fb4934",
+      "branch_4": "#8ec07c",
+      "branch_5": "#8ec07c",
+      "dim": "#7c6f64"
+    },
+    "syntax": {
+      "keyword": "#fb4934",
+      "function": "#b8bb26",
+      "type": "#fabd2f",
+      "string": "#b8bb26",
+      "escape": "#fe8019",
+      "string.special": "#fe8019",
+      "comment": "#928374",
+      "number": "#d3869b",
+      "constant": "#d3869b",
+      "property": "#83a598",
+      "operator": "#ebdbb2",
+      "variable": "#ebdbb2",
+      "variable.builtin": "#fe8019",
+      "parameter": "#83a598",
+      "punctuation": "#bdae93",
+      "attribute": "#8ec07c",
+      "constructor": "#fabd2f",
+      "module": "#8ec07c",
+      "label": "#fb4934",
+      "tag": "#8ec07c",
+      "markup.heading": "#b8bb26",
+      "markup.link": "#83a598",
+      "markup.raw": "#b8bb26",
+      "markup.list": "#ebdbb2",
+      "markup.quote": "#928374",
+      "diff.plus": "#b8bb26",
+      "diff.minus": "#fb4934",
+      "type.builtin": "#fabd2f",
+      "constant.builtin": "#d3869b",
+      "boolean": "#d3869b",
+      "function.builtin": "#b8bb26",
+      "variable.parameter": "#83a598",
+      "namespace": "#8ec07c",
+      "embedded": "#ebdbb2",
+      "markup": "#ebdbb2",
+      "text": "#ebdbb2",
+      "text.title": "#b8bb26",
+      "text.literal": "#b8bb26",
+      "text.uri": "#83a598",
+      "text.reference": "#83a598"
+    }
+  }
+}

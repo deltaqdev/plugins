@@ -1,0 +1,119 @@
+{
+  "name": "Tokyo Night Moon",
+  "appearance": "dark",
+  "colors": {
+    "background": "#222436",
+    "background_elevated": "#1e2030",
+    "background_selected": "#2f334d",
+    "panel": {
+      "background": "#1e2030"
+    },
+    "status_bar": {
+      "background": "#1e2030"
+    },
+    "tab_bar": {
+      "background": "#1e2030"
+    },
+    "comment_mark": "#c099ff40",
+    "hunk_line": "#82aaff26",
+    "hunk_gutter_hover": "#82aaff",
+    "hunk_gutter_hover_glyph": "#222436",
+    "drive_accent": "#ff966c",
+    "text": {
+      "primary": "#c8d3f5",
+      "secondary": "#828bb8",
+      "subtle": "#737aa2",
+      "muted": "#545c7e"
+    },
+    "accent": {
+      "green": "#c3e88d",
+      "red": "#ff757f",
+      "yellow": "#ffc777",
+      "blue": "#82aaff"
+    },
+    "border": {
+      "default": "#1b1d2b"
+    },
+    "editor": {
+      "cursor": "#c8d3f5",
+      "selection": "#2d3f76",
+      "line_number": "#3b4261",
+      "line_number_active": "#ff966c",
+      "indent_guide": "#3b4261"
+    },
+    "terminal": {
+      "cursor": "#c8d3f5",
+      "ansi": [
+        "#1b1d2b",
+        "#ff757f",
+        "#c3e88d",
+        "#ffc777",
+        "#82aaff",
+        "#c099ff",
+        "#86e1fc",
+        "#828bb8",
+        "#444a73",
+        "#ff8d94",
+        "#c7fb6d",
+        "#ffd8ab",
+        "#9ab8ff",
+        "#caabff",
+        "#b2ebff",
+        "#c8d3f5"
+      ]
+    },
+    "swimlane": {
+      "local": "#82aaff",
+      "remote": "#c099ff",
+      "base": "#ff966c",
+      "branch_1": "#ffc777",
+      "branch_2": "#ff007c",
+      "branch_3": "#ff757f",
+      "branch_4": "#4fd6be",
+      "branch_5": "#86e1fc",
+      "dim": "#545c7e"
+    },
+    "syntax": {
+      "keyword": "#fca7ea",
+      "function": "#82aaff",
+      "function.builtin": "#65bcff",
+      "type": "#65bcff",
+      "string": "#c3e88d",
+      "escape": "#c099ff",
+      "string.special": "#65bcff",
+      "comment": "#636da6",
+      "number": "#ff966c",
+      "constant": "#ff966c",
+      "constant.builtin": "#65bcff",
+      "property": "#4fd6be",
+      "operator": "#89ddff",
+      "variable": "#c8d3f5",
+      "variable.builtin": "#ff757f",
+      "parameter": "#ffc777",
+      "punctuation": "#828bb8",
+      "attribute": "#86e1fc",
+      "constructor": "#c099ff",
+      "module": "#86e1fc",
+      "label": "#82aaff",
+      "tag": "#c099ff",
+      "markup.heading": "#82aaff",
+      "markup.link": "#4fd6be",
+      "markup.raw": "#c3e88d",
+      "markup.list": "#89ddff",
+      "markup.quote": "#c8d3f5",
+      "diff.plus": "#b8db87",
+      "diff.minus": "#e26a75",
+      "type.builtin": "#65bcff",
+      "boolean": "#ff966c",
+      "variable.parameter": "#ffc777",
+      "namespace": "#86e1fc",
+      "embedded": "#c8d3f5",
+      "markup": "#c8d3f5",
+      "text": "#c8d3f5",
+      "text.title": "#82aaff",
+      "text.literal": "#c3e88d",
+      "text.uri": "#4fd6be",
+      "text.reference": "#4fd6be"
+    }
+  }
+}

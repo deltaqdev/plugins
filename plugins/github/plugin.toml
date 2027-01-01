@@ -1,0 +1,22 @@
+id = "rexa.github"
+name = "GitHub"
+version = "0.1.0"
+api = "1"
+description = "GitHub's light, dark, dimmed and high contrast themes."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/light.json"
+
+[[theme]]
+path = "themes/dark.json"
+
+[[theme]]
+path = "themes/dark-dimmed.json"
+
+[[theme]]
+path = "themes/light-high-contrast.json"
+
+[[theme]]
+path = "themes/dark-high-contrast.json"

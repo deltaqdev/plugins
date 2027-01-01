@@ -1,0 +1,16 @@
+id = "rexa.ayu"
+name = "Ayu"
+version = "0.1.0"
+api = "1"
+description = "Ayu dark, mirage and light."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/dark.json"
+
+[[theme]]
+path = "themes/mirage.json"
+
+[[theme]]
+path = "themes/light.json"

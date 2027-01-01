@@ -1,0 +1,110 @@
+{
+  "name": "Rosé Pine",
+  "appearance": "dark",
+  "colors": {
+    "background": "#191724",
+    "background_elevated": "#1f1d2e",
+    "background_selected": "#26233a",
+    "comment_mark": "#c4a7e740",
+    "hunk_line": "#9ccfd826",
+    "hunk_gutter_hover": "#9ccfd8",
+    "hunk_gutter_hover_glyph": "#191724",
+    "drive_accent": "#ebbcba",
+    "text": {
+      "primary": "#e0def4",
+      "secondary": "#908caa",
+      "subtle": "#908caa",
+      "muted": "#6e6a86"
+    },
+    "accent": {
+      "green": "#31748f",
+      "red": "#eb6f92",
+      "yellow": "#f6c177",
+      "blue": "#9ccfd8"
+    },
+    "border": {
+      "default": "#403d52"
+    },
+    "editor": {
+      "cursor": "#e0def4",
+      "selection": "#c4a7e726",
+      "line_number": "#6e6a86",
+      "line_number_active": "#e0def4",
+      "indent_guide": "#403d52"
+    },
+    "terminal": {
+      "cursor": "#e0def4",
+      "ansi": [
+        "#26233a",
+        "#eb6f92",
+        "#31748f",
+        "#f6c177",
+        "#9ccfd8",
+        "#c4a7e7",
+        "#ebbcba",
+        "#e0def4",
+        "#908caa",
+        "#eb6f92",
+        "#31748f",
+        "#f6c177",
+        "#9ccfd8",
+        "#c4a7e7",
+        "#ebbcba",
+        "#e0def4"
+      ]
+    },
+    "swimlane": {
+      "local": "#9ccfd8",
+      "remote": "#c4a7e7",
+      "base": "#ebbcba",
+      "branch_1": "#f6c177",
+      "branch_2": "#ebbcba",
+      "branch_3": "#eb6f92",
+      "branch_4": "#31748f",
+      "branch_5": "#9ccfd8",
+      "dim": "#6e6a86"
+    },
+    "syntax": {
+      "keyword": "#31748f",
+      "function": "#ebbcba",
+      "type": "#9ccfd8",
+      "string": "#f6c177",
+      "escape": "#31748f",
+      "string.special": "#f6c177",
+      "comment": "#908caa",
+      "number": "#f6c177",
+      "constant": "#f6c177",
+      "boolean": "#ebbcba",
+      "property": "#9ccfd8",
+      "operator": "#908caa",
+      "variable": "#e0def4",
+      "variable.builtin": "#eb6f92",
+      "parameter": "#c4a7e7",
+      "punctuation": "#908caa",
+      "attribute": "#c4a7e7",
+      "constructor": "#9ccfd8",
+      "module": "#e0def4",
+      "label": "#9ccfd8",
+      "tag": "#9ccfd8",
+      "markup.heading": "#c4a7e7",
+      "markup.link": "#c4a7e7",
+      "markup.raw": "#f6c177",
+      "markup.list": "#31748f",
+      "markup.quote": "#908caa",
+      "diff.plus": "#9ccfd8",
+      "diff.minus": "#eb6f92",
+      "type.builtin": "#9ccfd8",
+      "constant.builtin": "#f6c177",
+      "function.builtin": "#ebbcba",
+      "variable.parameter": "#c4a7e7",
+      "namespace": "#e0def4",
+      "embedded": "#e0def4",
+      "markup": "#e0def4",
+      "text": "#e0def4",
+      "text.title": "#c4a7e7",
+      "text.literal": "#f6c177",
+      "text.uri": "#c4a7e7",
+      "text.reference": "#c4a7e7"
+    }
+  }
+}

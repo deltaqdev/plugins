@@ -1,0 +1,119 @@
+{
+  "name": "Kanagawa Lotus",
+  "appearance": "light",
+  "colors": {
+    "background": "#f2ecbc",
+    "background_elevated": "#e5ddb0",
+    "background_selected": "#c9cbd1",
+    "panel": {
+      "background": "#dcd5ac"
+    },
+    "status_bar": {
+      "background": "#dcd5ac"
+    },
+    "tab_bar": {
+      "background": "#dcd5ac"
+    },
+    "comment_mark": "#624c8340",
+    "hunk_line": "#4d699b26",
+    "hunk_gutter_hover": "#4d699b",
+    "hunk_gutter_hover_glyph": "#f2ecbc",
+    "drive_accent": "#cc6d00",
+    "text": {
+      "primary": "#545464",
+      "secondary": "#43436c",
+      "subtle": "#8a8980",
+      "muted": "#a09cac"
+    },
+    "accent": {
+      "green": "#6f894e",
+      "red": "#c84053",
+      "yellow": "#77713f",
+      "blue": "#4d699b"
+    },
+    "border": {
+      "default": "#e7dba0"
+    },
+    "editor": {
+      "cursor": "#545464",
+      "selection": "#c9cbd1",
+      "line_number": "#a09cac",
+      "line_number_active": "#e98a00",
+      "indent_guide": "#e4d794"
+    },
+    "terminal": {
+      "cursor": "#545464",
+      "ansi": [
+        "#1f1f28",
+        "#c84053",
+        "#6f894e",
+        "#77713f",
+        "#4d699b",
+        "#b35b79",
+        "#597b75",
+        "#545464",
+        "#8a8980",
+        "#d7474b",
+        "#6e915f",
+        "#836f4a",
+        "#6693bf",
+        "#624c83",
+        "#5e857a",
+        "#43436c"
+      ]
+    },
+    "swimlane": {
+      "local": "#4d699b",
+      "remote": "#624c83",
+      "base": "#cc6d00",
+      "branch_1": "#77713f",
+      "branch_2": "#b35b79",
+      "branch_3": "#c84053",
+      "branch_4": "#597b75",
+      "branch_5": "#6693bf",
+      "dim": "#a09cac"
+    },
+    "syntax": {
+      "keyword": "#624c83",
+      "function": "#4d699b",
+      "type": "#597b75",
+      "string": "#6f894e",
+      "escape": "#836f4a",
+      "string.special": "#6693bf",
+      "comment": "#8a8980",
+      "number": "#b35b79",
+      "constant": "#cc6d00",
+      "property": "#77713f",
+      "operator": "#836f4a",
+      "variable": "#545464",
+      "variable.builtin": "#c84053",
+      "parameter": "#5d57a3",
+      "punctuation": "#4e8ca2",
+      "attribute": "#cc6d00",
+      "constructor": "#6693bf",
+      "module": "#597b75",
+      "label": "#624c83",
+      "tag": "#6693bf",
+      "markup.heading": "#4d699b",
+      "markup.link": "#6693bf",
+      "markup.raw": "#6f894e",
+      "markup.list": "#4e8ca2",
+      "markup.quote": "#5d57a3",
+      "diff.plus": "#6e915f",
+      "diff.minus": "#d7474b",
+      "type.builtin": "#597b75",
+      "constant.builtin": "#cc6d00",
+      "boolean": "#cc6d00",
+      "function.builtin": "#4d699b",
+      "variable.parameter": "#5d57a3",
+      "namespace": "#597b75",
+      "embedded": "#545464",
+      "markup": "#545464",
+      "text": "#545464",
+      "text.title": "#4d699b",
+      "text.literal": "#6f894e",
+      "text.uri": "#6693bf",
+      "text.reference": "#6693bf"
+    }
+  }
+}

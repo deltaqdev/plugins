@@ -1,0 +1,110 @@
+{
+  "name": "Solarized Dark",
+  "appearance": "dark",
+  "colors": {
+    "background": "#002b36",
+    "background_elevated": "#002b36",
+    "background_selected": "#073642",
+    "comment_mark": "#6c71c440",
+    "hunk_line": "#268bd226",
+    "hunk_gutter_hover": "#268bd2",
+    "hunk_gutter_hover_glyph": "#002b36",
+    "drive_accent": "#cb4b16",
+    "text": {
+      "primary": "#839496",
+      "secondary": "#657b83",
+      "subtle": "#586e75",
+      "muted": "#586e75"
+    },
+    "accent": {
+      "green": "#859900",
+      "red": "#dc322f",
+      "yellow": "#b58900",
+      "blue": "#268bd2"
+    },
+    "border": {
+      "default": "#073642"
+    },
+    "editor": {
+      "cursor": "#839496",
+      "selection": "#073642",
+      "line_number": "#586e75",
+      "line_number_active": "#839496",
+      "indent_guide": "#073642"
+    },
+    "terminal": {
+      "cursor": "#839496",
+      "ansi": [
+        "#073642",
+        "#dc322f",
+        "#859900",
+        "#b58900",
+        "#268bd2",
+        "#d33682",
+        "#2aa198",
+        "#eee8d5",
+        "#002b36",
+        "#cb4b16",
+        "#586e75",
+        "#657b83",
+        "#839496",
+        "#6c71c4",
+        "#93a1a1",
+        "#fdf6e3"
+      ]
+    },
+    "swimlane": {
+      "local": "#268bd2",
+      "remote": "#6c71c4",
+      "base": "#cb4b16",
+      "branch_1": "#b58900",
+      "branch_2": "#d33682",
+      "branch_3": "#dc322f",
+      "branch_4": "#2aa198",
+      "branch_5": "#2aa198",
+      "dim": "#586e75"
+    },
+    "syntax": {
+      "keyword": "#859900",
+      "function": "#268bd2",
+      "type": "#b58900",
+      "string": "#2aa198",
+      "escape": "#dc322f",
+      "string.special": "#dc322f",
+      "number": "#2aa198",
+      "constant": "#2aa198",
+      "operator": "#859900",
+      "variable.builtin": "#268bd2",
+      "attribute": "#b58900",
+      "constructor": "#b58900",
+      "module": "#b58900",
+      "label": "#859900",
+      "tag": "#268bd2",
+      "markup.heading": "#cb4b16",
+      "markup.link": "#6c71c4",
+      "markup.raw": "#2aa198",
+      "markup.list": "#268bd2",
+      "markup.quote": "#268bd2",
+      "diff.plus": "#859900",
+      "diff.minus": "#dc322f",
+      "comment": "#586e75",
+      "variable": "#839496",
+      "parameter": "#839496",
+      "property": "#839496",
+      "punctuation": "#839496",
+      "type.builtin": "#b58900",
+      "constant.builtin": "#2aa198",
+      "boolean": "#2aa198",
+      "function.builtin": "#268bd2",
+      "variable.parameter": "#839496",
+      "namespace": "#b58900",
+      "embedded": "#839496",
+      "markup": "#839496",
+      "text": "#839496",
+      "text.title": "#cb4b16",
+      "text.literal": "#2aa198",
+      "text.uri": "#6c71c4",
+      "text.reference": "#6c71c4"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+id = "rexa.one-dark-pro"
+name = "One Dark Pro"
+version = "0.1.0"
+api = "1"
+description = "One Dark Pro, with One Light as its light theme."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/one-dark-pro.json"
+
+[[theme]]
+path = "themes/one-light.json"

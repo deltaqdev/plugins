@@ -1,0 +1,119 @@
+{
+  "name": "GitHub Light High Contrast",
+  "appearance": "light",
+  "colors": {
+    "background": "#ffffff",
+    "background_elevated": "#ffffff",
+    "background_selected": "#d1d9e0",
+    "panel": {
+      "background": "#eff2f5"
+    },
+    "status_bar": {
+      "background": "#eff2f5"
+    },
+    "tab_bar": {
+      "background": "#eff2f5"
+    },
+    "comment_mark": "#622cbc40",
+    "hunk_line": "#0349b426",
+    "hunk_gutter_hover": "#0349b4",
+    "hunk_gutter_hover_glyph": "#ffffff",
+    "drive_accent": "#023b95",
+    "text": {
+      "primary": "#010409",
+      "secondary": "#010409",
+      "subtle": "#59636e",
+      "muted": "#454c54"
+    },
+    "accent": {
+      "green": "#024c1a",
+      "red": "#a0111f",
+      "yellow": "#3f2200",
+      "blue": "#0349b4"
+    },
+    "border": {
+      "default": "#454c54"
+    },
+    "editor": {
+      "cursor": "#023b95",
+      "selection": "#25292e33",
+      "line_number": "#454c54",
+      "line_number_active": "#010409",
+      "indent_guide": "#0104091f"
+    },
+    "terminal": {
+      "cursor": "#023b95",
+      "ansi": [
+        "#010409",
+        "#a0111f",
+        "#024c1a",
+        "#3f2200",
+        "#0349b4",
+        "#622cbc",
+        "#1b7c83",
+        "#59636e",
+        "#393f46",
+        "#86061d",
+        "#055d20",
+        "#4e2c00",
+        "#1168e3",
+        "#844ae7",
+        "#3192aa",
+        "#818b98"
+      ]
+    },
+    "swimlane": {
+      "local": "#0349b4",
+      "remote": "#622cbc",
+      "base": "#023b95",
+      "branch_1": "#3f2200",
+      "branch_2": "#622cbc",
+      "branch_3": "#a0111f",
+      "branch_4": "#1b7c83",
+      "branch_5": "#1b7c83",
+      "dim": "#454c54"
+    },
+    "syntax": {
+      "keyword": "#a0111f",
+      "function": "#512598",
+      "function.builtin": "#512598",
+      "type": "#702c00",
+      "type.builtin": "#023b95",
+      "string": "#032563",
+      "string.special": "#032563",
+      "escape": "#a0111f",
+      "comment": "#59636e",
+      "number": "#023b95",
+      "constant": "#023b95",
+      "constant.builtin": "#023b95",
+      "boolean": "#023b95",
+      "property": "#010409",
+      "operator": "#a0111f",
+      "variable": "#010409",
+      "variable.builtin": "#023b95",
+      "parameter": "#702c00",
+      "punctuation": "#010409",
+      "attribute": "#023b95",
+      "constructor": "#702c00",
+      "module": "#702c00",
+      "label": "#702c00",
+      "tag": "#023b95",
+      "markup.heading": "#023b95",
+      "markup.link": "#010409",
+      "markup.raw": "#023b95",
+      "markup.list": "#2e1800",
+      "markup.quote": "#023b95",
+      "diff.plus": "#024c1a",
+      "diff.minus": "#6e011a",
+      "variable.parameter": "#702c00",
+      "namespace": "#702c00",
+      "embedded": "#010409",
+      "markup": "#010409",
+      "text": "#010409",
+      "text.title": "#023b95",
+      "text.literal": "#023b95",
+      "text.uri": "#010409",
+      "text.reference": "#010409"
+    }
+  }
+}

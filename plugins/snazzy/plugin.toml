@@ -1,0 +1,10 @@
+id = "rexa.snazzy"
+name = "Snazzy"
+version = "0.1.0"
+api = "1"
+description = "The elegant Snazzy theme with bright colors."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/snazzy.json"

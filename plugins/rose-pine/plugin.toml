@@ -1,0 +1,16 @@
+id = "rexa.rose-pine"
+name = "Rosé Pine"
+version = "0.1.0"
+api = "1"
+description = "Rosé Pine, Moon and Dawn."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/main.json"
+
+[[theme]]
+path = "themes/moon.json"
+
+[[theme]]
+path = "themes/dawn.json"

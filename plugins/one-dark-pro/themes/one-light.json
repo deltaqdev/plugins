@@ -1,0 +1,101 @@
+{
+  "name": "One Light",
+  "appearance": "light",
+  "colors": {
+    "background": "#fafafa",
+    "background_elevated": "#ffffff",
+    "background_selected": "#dbdbdc",
+    "panel": {
+      "background": "#eaeaeb"
+    },
+    "status_bar": {
+      "background": "#eaeaeb"
+    },
+    "tab_bar": {
+      "background": "#eaeaeb"
+    },
+    "comment_mark": "#a626a440",
+    "hunk_line": "#4078f226",
+    "hunk_gutter_hover": "#4078f2",
+    "hunk_gutter_hover_glyph": "#fafafa",
+    "drive_accent": "#986801",
+    "text": {
+      "primary": "#383a42",
+      "secondary": "#383a42",
+      "subtle": "#a0a1a7",
+      "muted": "#9d9d9f"
+    },
+    "accent": {
+      "green": "#50a14f",
+      "red": "#e45649",
+      "yellow": "#c18401",
+      "blue": "#4078f2"
+    },
+    "border": {
+      "default": "#dbdbdc"
+    },
+    "editor": {
+      "cursor": "#526fff",
+      "selection": "#e5e5e6",
+      "line_number": "#9d9d9f",
+      "line_number_active": "#383a42",
+      "indent_guide": "#383a4233"
+    },
+    "terminal": {
+      "cursor": "#526fff"
+    },
+    "swimlane": {
+      "local": "#4078f2",
+      "remote": "#a626a4",
+      "base": "#986801",
+      "branch_1": "#c18401",
+      "branch_2": "#a626a4",
+      "branch_3": "#e45649",
+      "branch_4": "#0184bc",
+      "branch_5": "#0184bc",
+      "dim": "#9d9d9f"
+    },
+    "syntax": {
+      "keyword": "#a626a4",
+      "function": "#4078f2",
+      "function.builtin": "#0184bc",
+      "type": "#c18401",
+      "type.builtin": "#0184bc",
+      "string": "#50a14f",
+      "string.special": "#0184bc",
+      "escape": "#0184bc",
+      "comment": "#a0a1a7",
+      "number": "#986801",
+      "constant": "#986801",
+      "constant.builtin": "#986801",
+      "boolean": "#986801",
+      "property": "#e45649",
+      "operator": "#383a42",
+      "variable": "#e45649",
+      "variable.builtin": "#e45649",
+      "parameter": "#383a42",
+      "punctuation": "#383a42",
+      "attribute": "#986801",
+      "constructor": "#c18401",
+      "module": "#383a42",
+      "label": "#383a42",
+      "tag": "#e45649",
+      "markup.heading": "#e45649",
+      "markup.link": "#383a42",
+      "markup.raw": "#383a42",
+      "markup.list": "#383a42",
+      "markup.quote": "#986801",
+      "diff.plus": "#50a14f",
+      "diff.minus": "#e45649",
+      "variable.parameter": "#383a42",
+      "namespace": "#383a42",
+      "embedded": "#e45649",
+      "markup": "#e45649",
+      "text": "#e45649",
+      "text.title": "#e45649",
+      "text.literal": "#383a42",
+      "text.uri": "#383a42",
+      "text.reference": "#383a42"
+    }
+  }
+}

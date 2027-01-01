@@ -1,0 +1,13 @@
+id = "rexa.night-owl"
+name = "Night Owl"
+version = "0.1.0"
+api = "1"
+description = "Night Owl and Light Owl."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/night-owl.json"
+
+[[theme]]
+path = "themes/light-owl.json"

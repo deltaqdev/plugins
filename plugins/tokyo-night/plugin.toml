@@ -1,0 +1,19 @@
+id = "rexa.tokyo-night"
+name = "Tokyo Night"
+version = "0.1.0"
+api = "1"
+description = "Tokyo Night in its night, storm, moon and day styles."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/night.json"
+
+[[theme]]
+path = "themes/storm.json"
+
+[[theme]]
+path = "themes/moon.json"
+
+[[theme]]
+path = "themes/day.json"

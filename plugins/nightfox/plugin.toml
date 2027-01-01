@@ -1,0 +1,28 @@
+id = "rexa.nightfox"
+name = "Nightfox"
+version = "0.1.0"
+api = "1"
+description = "The seven fox themes, five dark and two light."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[theme]]
+path = "themes/nightfox.json"
+
+[[theme]]
+path = "themes/duskfox.json"
+
+[[theme]]
+path = "themes/nordfox.json"
+
+[[theme]]
+path = "themes/terafox.json"
+
+[[theme]]
+path = "themes/carbonfox.json"
+
+[[theme]]
+path = "themes/dayfox.json"
+
+[[theme]]
+path = "themes/dawnfox.json"

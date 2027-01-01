@@ -1,0 +1,156 @@
+id = "rexa.java"
+name = "Java"
+version = "0.1.0"
+api = "1"
+description = "Java errors, completion and go to definition for Maven and Gradle projects, with Lombok, by Eclipse JDT LS."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["java"]
+
+[[language_server]]
+name = "jdtls"
+label = "Java"
+languages = ["java"]
+command = "jdtls"
+args = ["-configuration", "${project_cache}/config", "-data", "${project_cache}/data"]
+root_markers = ["settings.gradle", "settings.gradle.kts", "pom.xml", "build.gradle", "build.gradle.kts"]
+gradle_home = "${cache}/gradle"
+
+[language_server.jvm]
+jar = "plugins/org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar"
+options = [
+  "-Declipse.application=org.eclipse.jdt.ls.core.id1",
+  "-Declipse.product=org.eclipse.jdt.ls.core.product",
+  "-Dosgi.bundles.defaultStartLevel=4",
+  "-Dosgi.checkConfiguration=true",
+  "-Dosgi.configuration.cascaded=true",
+  "-Dosgi.sharedConfiguration.area.readOnly=true",
+  "-Xmx1G",
+  "--add-modules=ALL-SYSTEM",
+  "--add-opens", "java.base/java.util=ALL-UNNAMED",
+  "--add-opens", "java.base/java.lang=ALL-UNNAMED",
+  "-javaagent:${files}/lombok.jar",
+  "-Djava.import.generatesMetadataFilesAtProjectRoot=false",
+  "-Djava.net.preferIPv4Stack=true",
+  "-Duser.home=${cache}/home",
+  "-Djava.io.tmpdir=${project_cache}/tmp",
+  "-Dhttps.proxyHost=127.0.0.1",
+  "-Dhttps.proxyPort=${proxy_port}",
+  "-Dhttp.proxyHost=127.0.0.1",
+  "-Dhttp.proxyPort=${proxy_port}",
+]
+
+[language_server.jvm.runtime.darwin-aarch64]
+url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_aarch64_mac_hotspot_25.0.5.1_2.tar.gz"
+sha256 = "70adbb3ce5cf924c8b60dd84272fdd5fba6d021014aa0c1f5cf66a198bd270c5"
+binary = "jdk-25.0.5.1+2-jre/Contents/Home/bin/java"
+options = ["-Dosgi.sharedConfiguration.area=${server}/config_mac_arm"]
+
+[language_server.jvm.runtime.darwin-x86_64]
+url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_x64_mac_hotspot_25.0.5.1_2.tar.gz"
+sha256 = "fac7e81bba96b45cfc3381dbc8bbca6ffd129e3e30aed70493245b61dde7d639"
+binary = "jdk-25.0.5.1+2-jre/Contents/Home/bin/java"
+options = ["-Dosgi.sharedConfiguration.area=${server}/config_mac"]
+
+[language_server.download.darwin-aarch64]
+url = "https://download.eclipse.org/jdtls/milestones/1.64.0/jdt-language-server-1.64.0-202612071418.tar.gz"
+sha256 = "3621cbc4649c676873676bfde8bcf07bf3ed08da19e04bd98ab8aff5debdf6fd"
+binary = "bin/jdtls"
+
+[language_server.download.darwin-x86_64]
+url = "https://download.eclipse.org/jdtls/milestones/1.64.0/jdt-language-server-1.64.0-202612071418.tar.gz"
+sha256 = "3621cbc4649c676873676bfde8bcf07bf3ed08da19e04bd98ab8aff5debdf6fd"
+binary = "bin/jdtls"
+
+[[language_server.file]]
+name = "lombok.jar"
+url = "https://repo.maven.apache.org/maven2/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar"
+sha256 = "85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b"
+
+# One for each project: the proxy's port is this start's.
+[[language_server.write]]
+path = "${project_cache}/maven/settings.xml"
+text = """
+<settings>
+  <localRepository>${cache}/home/.m2/repository</localRepository>
+  <proxies>
+    <proxy><id>rexa-http</id><protocol>http</protocol><host>127.0.0.1</host><port>${proxy_port}</port></proxy>
+    <proxy><id>rexa-https</id><protocol>https</protocol><host>127.0.0.1</host><port>${proxy_port}</port></proxy>
+  </proxies>
+</settings>
+"""
+
+# Projects share this file, so its proxy is the last started one. Each project's
+# own proxy is in `java.import.gradle.arguments`, which wins; this one serves the
+# builds jdtls starts without them.
+[[language_server.write]]
+path = "${cache}/gradle/gradle.properties"
+text = """
+systemProp.http.proxyHost=127.0.0.1
+systemProp.http.proxyPort=${proxy_port}
+systemProp.https.proxyHost=127.0.0.1
+systemProp.https.proxyPort=${proxy_port}
+org.gradle.java.installations.auto-download=false
+org.gradle.daemon.idletimeout=120000
+"""
+
+# Eclipse's compiler writes to `bin/` in the project, which the sandbox keeps
+# closed. This puts its output under the build folder.
+[[language_server.write]]
+path = "${project_cache}/gradle-init/rexa.gradle"
+text = """
+allprojects { p ->
+    p.pluginManager.withPlugin('java') {
+        p.pluginManager.apply('eclipse')
+        def out = p.relativePath(p.layout.buildDirectory.get().asFile) + '/ide'
+        p.eclipse.classpath.defaultOutputDir = p.file(out + '/default')
+        p.eclipse.classpath.file.whenMerged { classpath ->
+            classpath.entries.each { entry ->
+                if (entry.kind == 'src' && entry.hasProperty('output') && entry.output?.startsWith('bin/')) {
+                    entry.output = out + entry.output.substring(3)
+                }
+            }
+        }
+    }
+}
+"""
+
+[language_server.contents]
+scheme = "jdt"
+request = "java/classFileContents"
+
+# A Gradle daemon keeps the sandbox it started in, so each project has its own.
+[language_server.env]
+JAVA_TOOL_OPTIONS = '-Djava.net.preferIPv4Stack=true -Duser.home="${cache}/home" -Djava.io.tmpdir="${project_cache}/tmp" -Dorg.gradle.daemon.registry.base="${project_cache}/gradle-daemons"'
+GRADLE_USER_HOME = "${cache}/gradle"
+
+[language_server.initialization_options.extendedClientCapabilities]
+classFileContentsSupport = true
+
+[language_server.initialization_options.settings.java.configuration.maven]
+userSettings = "${project_cache}/maven/settings.xml"
+
+[language_server.settings.java.configuration.maven]
+userSettings = "${project_cache}/maven/settings.xml"
+
+[language_server.initialization_options.settings.java.import.gradle]
+arguments = [
+  "-Dhttp.proxyHost=127.0.0.1", "-Dhttp.proxyPort=${proxy_port}",
+  "-Dhttps.proxyHost=127.0.0.1", "-Dhttps.proxyPort=${proxy_port}",
+  "--init-script", "${project_cache}/gradle-init/rexa.gradle",
+]
+
+[language_server.settings.java.import.gradle]
+arguments = [
+  "-Dhttp.proxyHost=127.0.0.1", "-Dhttp.proxyPort=${proxy_port}",
+  "-Dhttps.proxyHost=127.0.0.1", "-Dhttps.proxyPort=${proxy_port}",
+  "--init-script", "${project_cache}/gradle-init/rexa.gradle",
+]
+
+[language_server.sandbox]
+network = ["repo.maven.apache.org", "repo1.maven.org", "plugins.gradle.org", "plugins-artifacts.gradle.org", "services.gradle.org"]
+# Gradle talks to its daemon over it. Without this line Gradle projects do not open.
+loopback = true
+write_in_modules = ["build", "target", ".gradle"]
+# A Gradle daemon outlives the server, so Rexa stops the ones listed there.
+gradle_daemons = "${project_cache}/gradle-daemons"

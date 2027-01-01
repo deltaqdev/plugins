@@ -1,0 +1,19 @@
+{
+  "version": "5",
+  "specifiers": {
+    "npm:@tailwindcss/language-server@0.16.0": "0.16.0"
+  },
+  "npm": {
+    "@tailwindcss/language-server@0.16.0": {
+      "integrity": "sha512-ko2xr4nlFIkqwJFnnw7hfdpjbsnK0DOk+QEEI51tvKOCF97OG0RU59iGfadoaOoY6I9xkSMbTW+AAwgnGnLH3w==",
+      "bin": true
+    }
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@tailwindcss/language-server@0.16.0"
+      ]
+    }
+  }
+}

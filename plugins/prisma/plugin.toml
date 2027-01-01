@@ -1,0 +1,24 @@
+id = "rexa.prisma"
+name = "Prisma"
+version = "0.1.0"
+api = "1"
+description = "Prisma schema errors, completion and formatting."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["prisma"]
+
+[[language_server]]
+name = "prisma-language-server"
+label = "Prisma"
+languages = ["prisma"]
+command = "prisma-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/prisma"
+entry = "node_modules/@prisma/language-server/dist/bin.js"
+
+[language_server.settings]
+prisma = { enableDiagnostics = true }
+
+[language_server.sandbox]

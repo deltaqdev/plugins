@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "dependencies": {
+    "@astrojs/language-server": "2.17.5",
+    "@astrojs/ts-plugin": "1.11.1",
+    "typescript": "6.0.3"
+  }
+}

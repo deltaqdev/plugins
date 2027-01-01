@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "dependencies": {
+    "svelte-language-server": "0.19.3",
+    "typescript-svelte-plugin": "0.3.56",
+    "svelte": "5.64.0",
+    "typescript": "6.0.3"
+  }
+}

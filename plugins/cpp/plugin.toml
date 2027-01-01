@@ -1,0 +1,31 @@
+id = "rexa.cpp"
+name = "C and C++"
+version = "0.1.0"
+api = "1"
+description = "C and C++ errors, completion and navigation with clangd."
+license = "Apache-2.0 WITH LLVM-exception"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["c", "cpp"]
+
+[[language_server]]
+name = "clangd"
+label = "clangd"
+languages = ["c", "cpp"]
+command = "clangd"
+root_markers = [".clangd", "compile_commands.json", "compile_flags.txt"]
+
+[language_server.env]
+XDG_CACHE_HOME = "${cache}"
+
+[language_server.sandbox]
+
+# github.com/clangd/clangd 23.1.0
+[language_server.download.darwin-aarch64]
+url = "https://github.com/clangd/clangd/releases/download/23.1.0/clangd-mac-23.1.0.zip"
+sha256 = "1082e6638223b785ca2daf0939f13afcd0bb95c84ee9a4bbaff4745365159253"
+binary = "clangd_23.1.0/bin/clangd"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/clangd/clangd/releases/download/23.1.0/clangd-mac-23.1.0.zip"
+sha256 = "1082e6638223b785ca2daf0939f13afcd0bb95c84ee9a4bbaff4745365159253"
+binary = "clangd_23.1.0/bin/clangd"

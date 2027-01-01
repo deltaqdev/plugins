@@ -1,0 +1,26 @@
+id = "rexa.yaml"
+name = "YAML"
+version = "0.1.0"
+api = "1"
+description = "YAML errors, completion and hover, checked against SchemaStore schemas."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["yaml"]
+
+[[language_server]]
+name = "yaml-language-server"
+label = "YAML"
+languages = ["yaml"]
+command = "yaml-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/yaml"
+entry = "node_modules/yaml-language-server/bin/yaml-language-server"
+
+[language_server.settings]
+yaml = { validate = true, hover = true, completion = true, schemaStore = { enable = true } }
+redhat = { telemetry = { enabled = false } }
+
+[language_server.sandbox]
+network = ["www.schemastore.org", "json.schemastore.org"]

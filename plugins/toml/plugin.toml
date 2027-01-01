@@ -1,0 +1,33 @@
+id = "rexa.toml"
+name = "TOML"
+version = "0.1.0"
+api = "1"
+description = "TOML errors, completion and formatting with Tombi, using the schemas it carries and those a file names beside it."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["toml"]
+
+# Offline: under the sandbox it cannot check a server's certificate, so it fetches no schema.
+[[language_server]]
+name = "tombi"
+label = "Tombi"
+languages = ["toml"]
+command = "tombi"
+args = ["lsp", "--offline"]
+root_markers = ["tombi.toml", "pyproject.toml"]
+
+[language_server.env]
+XDG_CACHE_HOME = "${cache}"
+
+[language_server.sandbox]
+
+# github.com/tombi-toml/tombi v1.12.11
+[language_server.download.darwin-aarch64]
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-apple-darwin.tar.gz"
+sha256 = "c18679afac44e373d49ba75b9d1cff0878f4b615866809ca9441a4314d59b654"
+binary = "tombi-cli-1.12.11-aarch64-apple-darwin/tombi"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-apple-darwin.tar.gz"
+sha256 = "97cf0940c801c399e3419bae54c405037dac15c3d58f324e12c3796965fda986"
+binary = "tombi-cli-1.12.11-x86_64-apple-darwin/tombi"

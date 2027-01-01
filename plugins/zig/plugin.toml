@@ -1,0 +1,31 @@
+id = "rexa.zig"
+name = "Zig"
+version = "0.1.0"
+api = "1"
+description = "Zig errors, completion and navigation with ZLS; the standard library needs Zig on PATH."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["zig"]
+
+[[language_server]]
+name = "zls"
+label = "Zig"
+languages = ["zig"]
+command = "zls"
+root_markers = ["zls.json", "build.zig", "build.zig.zon"]
+
+[language_server.env]
+XDG_CACHE_HOME = "${cache}"
+
+[language_server.sandbox]
+
+# github.com/zigtools/zls 0.17.1
+[language_server.download.darwin-aarch64]
+url = "https://github.com/zigtools/zls/releases/download/0.17.1/zls-aarch64-macos.tar.xz"
+sha256 = "0ffc17bb6192f510f44d0b3a9422928fce3845cf9160f9a4030bf1ddcc8fb459"
+binary = "zls"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/zigtools/zls/releases/download/0.17.1/zls-x86_64-macos.tar.xz"
+sha256 = "66e6112111b96595c99798560afae25850eaaa0a8537535446c568e6303940ff"
+binary = "zls"

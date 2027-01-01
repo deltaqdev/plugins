@@ -1,0 +1,29 @@
+id = "rexa.php"
+name = "PHP"
+version = "0.1.0"
+api = "1"
+description = "PHP errors, completion and navigation with Intelephense, which is downloaded from npm under its own license; premium features need the author's key."
+license = "LicenseRef-Intelephense"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["php"]
+
+[[language_server]]
+name = "intelephense"
+label = "PHP"
+languages = ["php"]
+command = "intelephense"
+args = ["--stdio"]
+root_markers = ["composer.json"]
+
+[language_server.npm]
+packages = "servers/php"
+entry = "node_modules/intelephense/lib/intelephense.js"
+
+[language_server.initialization_options]
+storagePath = "${cache}/storage"
+globalStoragePath = "${cache}/global"
+
+[language_server.settings]
+intelephense = { telemetry = { enabled = false } }
+
+[language_server.sandbox]

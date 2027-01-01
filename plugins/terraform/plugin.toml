@@ -1,0 +1,30 @@
+id = "rexa.terraform"
+name = "Terraform"
+version = "0.1.0"
+api = "1"
+description = "Terraform errors, completion and hover."
+license = "MPL-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["hcl"]
+
+[[language_server]]
+name = "terraform-ls"
+label = "Terraform"
+languages = ["hcl"]
+command = "terraform-ls"
+args = ["serve"]
+root_markers = [".terraform", ".terraform.lock.hcl"]
+language_ids = { hcl = "terraform" }
+
+[language_server.sandbox]
+
+# releases.hashicorp.com/terraform-ls 0.39.1 (MPL-2.0)
+[language_server.download.darwin-aarch64]
+url = "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_darwin_arm64.zip"
+sha256 = "07748aa989fc3b9f6e4538ff83bc2e607ebc20c7587ce6556ae555d631e70b1b"
+binary = "terraform-ls"
+
+[language_server.download.darwin-x86_64]
+url = "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_darwin_amd64.zip"
+sha256 = "25814afdbec9163de4ad8db58960195b9fc65ddc5405a5df7163bbdbd08b5325"
+binary = "terraform-ls"

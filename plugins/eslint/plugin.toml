@@ -1,0 +1,40 @@
+id = "rexa.eslint"
+name = "ESLint"
+version = "0.1.0"
+api = "1"
+description = "The project's own ESLint rules as you type."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language_server]]
+name = "eslint"
+label = "ESLint"
+languages = ["javascript", "jsx", "typescript", "tsx"]
+command = "eslint"
+args = ["--stdio"]
+root_markers = ["eslint.config.js", "eslint.config.mjs", "eslint.config.cjs", "eslint.config.ts", ".eslintrc", ".eslintrc.js", ".eslintrc.cjs", ".eslintrc.json", ".eslintrc.yml", ".eslintrc.yaml", "package.json"]
+
+[language_server.npm]
+packages = "servers/eslint"
+entry = "node_modules/vscode-langservers-extracted/bin/vscode-eslint-language-server"
+
+[language_server.settings]
+validate = "on"
+run = "onType"
+nodePath = ""
+experimental = { useFlatConfig = false }
+packageManager = "npm"
+useESLintClass = false
+codeActionOnSave = { enable = false, mode = "all" }
+format = false
+quiet = false
+onIgnoredFiles = "off"
+options = {}
+rulesCustomizations = []
+problems = { shortenToSingleLine = false }
+workspaceFolder = { uri = "${project}", name = "project" }
+workingDirectory = { mode = "location" }
+useRealpaths = false
+codeAction = { disableRuleComment = { enable = true, location = "separateLine" }, showDocumentation = { enable = true } }
+
+[language_server.sandbox]

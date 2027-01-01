@@ -1,0 +1,31 @@
+id = "rexa.markdown"
+name = "Markdown"
+version = "0.1.0"
+api = "1"
+description = "Markdown links, headings and references: completion, navigation and broken-link errors with Marksman."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["markdown"]
+
+[[language_server]]
+name = "marksman"
+label = "Marksman"
+languages = ["markdown"]
+command = "marksman"
+args = ["server"]
+root_markers = [".marksman.toml"]
+
+[language_server.sandbox]
+
+# github.com/artempyanykh/marksman 2026-12-18
+[language_server.download.darwin-aarch64]
+url = "https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-macos"
+sha256 = "d4ac666180fa1489ac2a9018e0a767cea07805c0ffcb45890477abb4db66b7ab"
+kind = "file"
+binary = "marksman"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-macos"
+sha256 = "d4ac666180fa1489ac2a9018e0a767cea07805c0ffcb45890477abb4db66b7ab"
+kind = "file"
+binary = "marksman"

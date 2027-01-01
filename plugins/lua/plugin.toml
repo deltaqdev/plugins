@@ -1,0 +1,29 @@
+id = "rexa.lua"
+name = "Lua"
+version = "0.1.0"
+api = "1"
+description = "Lua warnings, completion and hover."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["lua"]
+
+[[language_server]]
+name = "lua-language-server"
+label = "Lua"
+languages = ["lua"]
+command = "lua-language-server"
+args = ["--logpath=${cache}/log", "--metapath=${cache}/meta"]
+root_markers = [".luarc.json", ".luarc.jsonc", "stylua.toml"]
+
+[language_server.sandbox]
+
+# github.com/LuaLS/lua-language-server 3.19.4
+[language_server.download.darwin-aarch64]
+url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-darwin-arm64.tar.gz"
+sha256 = "989887857042ee424e0685f2c75cf0081e4e939a56ffcbac4b4a393988066993"
+binary = "bin/lua-language-server"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-darwin-x64.tar.gz"
+sha256 = "3072a274b6b912a3b5c683d908f54d25be24b09df89a2f4eef39376766087bd4"
+binary = "bin/lua-language-server"

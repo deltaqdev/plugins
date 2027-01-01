@@ -1,0 +1,26 @@
+id = "rexa.html"
+name = "HTML"
+version = "0.1.0"
+api = "1"
+description = "HTML completion, hover and formatting, with the CSS and JavaScript inside."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["html"]
+
+[[language_server]]
+name = "vscode-html-language-server"
+label = "HTML"
+languages = ["html"]
+command = "vscode-html-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/html"
+entry = "node_modules/vscode-langservers-extracted/bin/vscode-html-language-server"
+
+[language_server.initialization_options]
+provideFormatter = true
+embeddedLanguages = { css = true, javascript = true }
+configurationSection = ["html", "css", "javascript"]
+
+[language_server.sandbox]

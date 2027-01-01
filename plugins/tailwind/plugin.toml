@@ -1,0 +1,24 @@
+id = "rexa.tailwind"
+name = "Tailwind CSS"
+version = "0.1.0"
+api = "1"
+description = "Tailwind CSS class completion, hover and warnings."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language_server]]
+name = "tailwindcss-language-server"
+label = "Tailwind CSS"
+languages = ["html", "css", "scss", "javascript", "jsx", "typescript", "tsx", "vue", "svelte", "astro"]
+command = "tailwindcss-language-server"
+args = ["--stdio"]
+root_markers = ["tailwind.config.js", "tailwind.config.cjs", "tailwind.config.mjs", "tailwind.config.ts", "postcss.config.js", "package.json"]
+
+[language_server.npm]
+packages = "servers/tailwind"
+entry = "node_modules/@tailwindcss/language-server/bin/tailwindcss-language-server"
+
+[language_server.settings]
+tailwindCSS = { validate = true, lint = { cssConflict = "warning", invalidApply = "error" } }
+
+[language_server.sandbox]

@@ -1,0 +1,35 @@
+id = "rexa.proto"
+name = "Protocol Buffers"
+version = "0.1.0"
+api = "1"
+description = "Protocol Buffers errors, completion and navigation with Buf."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["proto"]
+
+[[language_server]]
+name = "buf"
+label = "Buf"
+languages = ["proto"]
+command = "buf"
+args = ["lsp", "serve"]
+root_markers = ["buf.yaml", "buf.work.yaml"]
+language_ids = { proto = "proto" }
+
+[language_server.env]
+BUF_CACHE_DIR = "${cache}/buf"
+
+[language_server.sandbox]
+
+# github.com/bufbuild/buf v1.76.0
+[language_server.download.darwin-aarch64]
+url = "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-arm64"
+sha256 = "e911a56bc976944429e4435e754a7bcd2431354e797be622eeed891611f2664c"
+kind = "file"
+binary = "buf"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-x86_64"
+sha256 = "53ebb24b13a1d9073c1b0880d4becf506409188d5a7292c1b093c5fc51e2c4a6"
+kind = "file"
+binary = "buf"

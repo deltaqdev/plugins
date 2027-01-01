@@ -1,0 +1,28 @@
+id = "rexa.css"
+name = "CSS"
+version = "0.1.0"
+api = "1"
+description = "CSS and SCSS errors, completion and hover."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["css", "scss"]
+
+[[language_server]]
+name = "vscode-css-language-server"
+label = "CSS"
+languages = ["css", "scss"]
+command = "vscode-css-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/css"
+entry = "node_modules/vscode-langservers-extracted/bin/vscode-css-language-server"
+
+[language_server.initialization_options]
+provideFormatter = true
+
+[language_server.settings]
+css = { validate = true }
+scss = { validate = true }
+
+[language_server.sandbox]

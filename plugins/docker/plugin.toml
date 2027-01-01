@@ -1,0 +1,21 @@
+id = "rexa.docker"
+name = "Docker"
+version = "0.1.0"
+api = "1"
+description = "Dockerfile errors, completion and hover."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["dockerfile"]
+
+[[language_server]]
+name = "docker-langserver"
+label = "Docker"
+languages = ["dockerfile"]
+command = "docker-langserver"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/docker"
+entry = "node_modules/dockerfile-language-server-nodejs/bin/docker-langserver"
+
+[language_server.sandbox]

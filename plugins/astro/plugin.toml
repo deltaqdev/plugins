@@ -1,0 +1,31 @@
+id = "rexa.astro"
+name = "Astro"
+version = "0.1.0"
+api = "1"
+description = "Astro components: errors, completion and hover, and .astro imports in TypeScript."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+requires = ["rexa.typescript"]
+offer_for = ["astro"]
+
+[[language_server]]
+name = "astro-ls"
+label = "Astro"
+languages = ["astro"]
+command = "astro-ls"
+args = ["--stdio"]
+root_markers = ["astro.config.mjs", "astro.config.js", "astro.config.ts", "package.json"]
+
+[language_server.npm]
+packages = "servers/astro"
+entry = "node_modules/@astrojs/language-server/bin/nodeServer.js"
+
+[language_server.initialization_options]
+typescript = { tsdk = "${packages}/node_modules/typescript/lib" }
+
+[language_server.sandbox]
+
+[[language_server.extends]]
+server = "typescript-language-server"
+[language_server.extends.initialization_options]
+plugins = [{ name = "@astrojs/ts-plugin", location = "${packages}" }]

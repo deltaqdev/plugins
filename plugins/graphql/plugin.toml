@@ -1,0 +1,22 @@
+id = "rexa.graphql"
+name = "GraphQL"
+version = "0.1.0"
+api = "1"
+description = "GraphQL errors, completion and hover in a project with a GraphQL config."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["graphql"]
+
+[[language_server]]
+name = "graphql-lsp"
+label = "GraphQL"
+languages = ["graphql"]
+command = "graphql-lsp"
+args = ["server", "-m", "stream"]
+root_markers = [".graphqlrc", ".graphqlrc.json", ".graphqlrc.yaml", ".graphqlrc.yml", "graphql.config.json", "graphql.config.yaml", "graphql.config.yml", "graphql.config.js", "graphql.config.ts"]
+
+[language_server.npm]
+packages = "servers/graphql"
+entry = "node_modules/graphql-language-service-cli/bin/graphql.js"
+
+[language_server.sandbox]

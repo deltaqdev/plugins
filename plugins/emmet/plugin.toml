@@ -1,0 +1,20 @@
+id = "rexa.emmet"
+name = "Emmet"
+version = "0.1.0"
+api = "1"
+description = "Emmet abbreviations as completions in HTML, CSS and JSX."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+
+[[language_server]]
+name = "emmet-language-server"
+label = "Emmet"
+languages = ["html", "css", "scss", "jsx", "tsx", "vue", "svelte", "astro"]
+command = "emmet-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/emmet"
+entry = "node_modules/@olrtg/emmet-language-server/dist/index.js"
+
+[language_server.sandbox]

@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "graphql-language-service-cli": "5.0.0",
+    "graphql": "17.2.0"
+  }
+}

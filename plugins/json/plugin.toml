@@ -1,0 +1,29 @@
+id = "rexa.json"
+name = "JSON"
+version = "0.1.0"
+api = "1"
+description = "JSON errors, completion and hover from the schema a file names."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["json", "jsonc"]
+
+[[language_server]]
+name = "vscode-json-language-server"
+label = "JSON"
+languages = ["json", "jsonc"]
+command = "vscode-json-language-server"
+args = ["--stdio"]
+
+[language_server.npm]
+packages = "servers/json"
+entry = "node_modules/vscode-langservers-extracted/bin/vscode-json-language-server"
+
+[language_server.initialization_options]
+provideFormatter = true
+handledSchemaProtocols = ["file", "http", "https"]
+
+[language_server.settings]
+json = { validate = { enable = true } }
+
+[language_server.sandbox]
+network = ["www.schemastore.org", "json.schemastore.org"]

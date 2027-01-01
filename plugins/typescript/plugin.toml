@@ -1,0 +1,25 @@
+id = "rexa.typescript"
+name = "TypeScript"
+version = "0.1.0"
+api = "1"
+description = "TypeScript and JavaScript errors, completion and navigation, with the project's own TypeScript when it has one."
+license = "Apache-2.0"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["typescript", "tsx", "javascript", "jsx"]
+
+[[language_server]]
+name = "typescript-language-server"
+label = "TypeScript"
+languages = ["typescript", "tsx", "javascript", "jsx"]
+command = "typescript-language-server"
+args = ["--stdio"]
+root_markers = ["tsconfig.json", "jsconfig.json", "package.json"]
+
+[language_server.npm]
+packages = "servers/typescript"
+entry = "node_modules/typescript-language-server/lib/cli.mjs"
+
+[language_server.initialization_options]
+disableAutomaticTypingAcquisition = true
+
+[language_server.sandbox]

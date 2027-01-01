@@ -1,0 +1,24 @@
+id = "rexa.bash"
+name = "Bash"
+version = "0.1.0"
+api = "1"
+description = "Shell script completion, hover and go to definition; ShellCheck's warnings when it is on PATH."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+offer_for = ["bash"]
+
+[[language_server]]
+name = "bash-language-server"
+label = "Bash"
+languages = ["bash"]
+command = "bash-language-server"
+args = ["start"]
+
+[language_server.npm]
+packages = "servers/bash"
+entry = "node_modules/bash-language-server/out/cli.js"
+
+[language_server.settings]
+bashIde = { globPattern = "*@(.sh|.inc|.bash|.command)" }
+
+[language_server.sandbox]

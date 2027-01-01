@@ -1,0 +1,28 @@
+id = "rexa.svelte"
+name = "Svelte"
+version = "0.1.0"
+api = "1"
+description = "Svelte components: errors, completion and hover, and .svelte imports in TypeScript."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+requires = ["rexa.typescript"]
+offer_for = ["svelte"]
+
+[[language_server]]
+name = "svelte-language-server"
+label = "Svelte"
+languages = ["svelte"]
+command = "svelte-language-server"
+args = ["--stdio"]
+root_markers = ["svelte.config.js", "package.json"]
+
+[language_server.npm]
+packages = "servers/svelte"
+entry = "node_modules/svelte-language-server/bin/server.js"
+
+[language_server.sandbox]
+
+[[language_server.extends]]
+server = "typescript-language-server"
+[language_server.extends.initialization_options]
+plugins = [{ name = "typescript-svelte-plugin", location = "${packages}" }]

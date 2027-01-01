@@ -1,0 +1,37 @@
+id = "rexa.vue"
+name = "Vue"
+version = "0.1.0"
+api = "1"
+description = "Vue single-file components: template, style and TypeScript checks."
+license = "MIT"
+repository = "https://github.com/deltaqdev/plugins"
+requires = ["rexa.typescript"]
+offer_for = ["vue"]
+
+# Vue's TypeScript half runs in the TypeScript server, which asks nothing of this one;
+# this one asks it for types through `relay`.
+[[language_server]]
+name = "vue-language-server"
+label = "Vue"
+languages = ["vue"]
+command = "vue-language-server"
+args = ["--stdio"]
+root_markers = ["package.json", "vite.config.ts", "vite.config.js", "nuxt.config.ts"]
+
+[language_server.npm]
+packages = "servers/vue"
+entry = "node_modules/@vue/language-server/bin/vue-language-server.js"
+
+[language_server.sandbox]
+
+[[language_server.extends]]
+server = "typescript-language-server"
+languages = ["vue"]
+[language_server.extends.initialization_options]
+plugins = [{ name = "@vue/typescript-plugin", location = "${packages}", languages = ["vue"], configNamespace = "typescript" }]
+
+[language_server.relay]
+server = "typescript-language-server"
+notification = "tsserver/request"
+command = "typescript.tsserverRequest"
+response = "tsserver/response"

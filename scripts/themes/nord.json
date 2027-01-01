@@ -1,0 +1,208 @@
+{
+  "name": "Nord",
+  "description": "The Nord arctic color theme.",
+  "license": "MIT",
+  "source": "https://github.com/nordtheme/visual-studio-code (themes/nord-color-theme.json)",
+  "commit": "8ead09822c02d0d49d0f764104505e5a34d3689f",
+  "roles": {
+    "page": "editor.background",
+    "panel": [
+      "sideBar.background",
+      "editor.background"
+    ],
+    "raised": [
+      "editorWidget.background",
+      "dropdown.background",
+      "sideBar.background"
+    ],
+    "selected": [
+      "list.inactiveSelectionBackground",
+      "list.activeSelectionBackground"
+    ],
+    "border": [
+      "sideBar.border"
+    ],
+    "primary": "editor.foreground",
+    "secondary": [
+      "sideBar.foreground",
+      "foreground",
+      "editor.foreground"
+    ],
+    "subtle": "scope:comment",
+    "muted": "editorLineNumber.foreground",
+    "cursor": [
+      "editorCursor.foreground",
+      "editor.foreground"
+    ],
+    "selection": "editor.selectionBackground",
+    "line_number": "editorLineNumber.foreground",
+    "line_number_active": [
+      "editorLineNumber.activeForeground",
+      "editor.foreground"
+    ],
+    "indent_guide": [
+      "editorIndentGuide.background1",
+      "editorIndentGuide.background"
+    ],
+    "green": [
+      "terminal.ansiGreen",
+      "scope:string.quoted"
+    ],
+    "red": [
+      "terminal.ansiRed",
+      "scope:entity.name.tag"
+    ],
+    "yellow": [
+      "terminal.ansiYellow",
+      "scope:entity.name.type"
+    ],
+    "blue": [
+      "terminal.ansiBlue",
+      "scope:entity.name.function"
+    ],
+    "purple": [
+      "terminal.ansiMagenta",
+      "scope:keyword.control"
+    ],
+    "pink": [
+      "terminal.ansiMagenta",
+      "scope:keyword.control"
+    ],
+    "cyan": [
+      "terminal.ansiCyan",
+      "scope:support.function"
+    ],
+    "teal": [
+      "terminal.ansiCyan",
+      "scope:support.function"
+    ],
+    "orange": "scope:constant.numeric",
+    "term_bg": "terminal.background",
+    "term_fg": "terminal.foreground",
+    "term_cursor": "terminalCursor.foreground",
+    "ansi": [
+      "terminal.ansiBlack",
+      "terminal.ansiRed",
+      "terminal.ansiGreen",
+      "terminal.ansiYellow",
+      "terminal.ansiBlue",
+      "terminal.ansiMagenta",
+      "terminal.ansiCyan",
+      "terminal.ansiWhite",
+      "terminal.ansiBrightBlack",
+      "terminal.ansiBrightRed",
+      "terminal.ansiBrightGreen",
+      "terminal.ansiBrightYellow",
+      "terminal.ansiBrightBlue",
+      "terminal.ansiBrightMagenta",
+      "terminal.ansiBrightCyan",
+      "terminal.ansiBrightWhite"
+    ]
+  },
+  "syntax": {
+    "keyword": "scope:keyword.control",
+    "function": "scope:entity.name.function",
+    "function.builtin": "scope:support.function",
+    "type": "scope:entity.name.type",
+    "type.builtin": "scope:support.type",
+    "string": "scope:string.quoted",
+    "string.special": "scope:string.regexp",
+    "escape": "scope:constant.character.escape",
+    "comment": "scope:comment",
+    "number": "scope:constant.numeric",
+    "constant": "scope:constant.other",
+    "constant.builtin": "scope:constant.language",
+    "boolean": "scope:constant.language.boolean",
+    "property": "scope:variable.other.property",
+    "operator": "scope:keyword.operator",
+    "variable": "scope:variable.other.readwrite",
+    "variable.builtin": "scope:variable.language",
+    "parameter": "scope:variable.parameter",
+    "punctuation": "scope:punctuation.separator",
+    "attribute": "scope:entity.other.attribute-name",
+    "constructor": "scope:entity.name.type.class",
+    "module": "scope:entity.name.namespace",
+    "label": "scope:entity.name.label",
+    "tag": "scope:entity.name.tag",
+    "markup.heading": "scope:markup.heading",
+    "markup.link": "scope:markup.underline.link",
+    "markup.raw": "scope:markup.inline.raw",
+    "markup.list": "scope:punctuation.definition.list.begin.markdown",
+    "markup.quote": "scope:markup.quote",
+    "diff.plus": "scope:markup.inserted",
+    "diff.minus": "scope:markup.deleted"
+  },
+  "themes": [
+    {
+      "file": "nord",
+      "name": "Nord",
+      "appearance": "dark",
+      "palette": {
+        "foreground": "#d8dee9",
+        "dropdown.background": "#3b4252",
+        "editorCursor.foreground": "#d8dee9",
+        "editorIndentGuide.background": "#434c5eb3",
+        "editorLineNumber.foreground": "#4c566a",
+        "editorLineNumber.activeForeground": "#d8dee9",
+        "editorWidget.background": "#2e3440",
+        "editor.background": "#2e3440",
+        "editor.foreground": "#d8dee9",
+        "editor.selectionBackground": "#434c5ecc",
+        "list.activeSelectionBackground": "#88c0d0",
+        "list.inactiveSelectionBackground": "#434c5e",
+        "sideBar.background": "#2e3440",
+        "sideBar.foreground": "#d8dee9",
+        "sideBar.border": "#3b4252",
+        "terminal.background": "#2e3440",
+        "terminal.foreground": "#d8dee9",
+        "terminal.ansiBlack": "#3b4252",
+        "terminal.ansiRed": "#bf616a",
+        "terminal.ansiGreen": "#a3be8c",
+        "terminal.ansiYellow": "#ebcb8b",
+        "terminal.ansiBlue": "#81a1c1",
+        "terminal.ansiMagenta": "#b48ead",
+        "terminal.ansiCyan": "#88c0d0",
+        "terminal.ansiWhite": "#e5e9f0",
+        "terminal.ansiBrightBlack": "#4c566a",
+        "terminal.ansiBrightRed": "#bf616a",
+        "terminal.ansiBrightGreen": "#a3be8c",
+        "terminal.ansiBrightYellow": "#ebcb8b",
+        "terminal.ansiBrightBlue": "#81a1c1",
+        "terminal.ansiBrightMagenta": "#b48ead",
+        "terminal.ansiBrightCyan": "#8fbcbb",
+        "terminal.ansiBrightWhite": "#eceff4",
+        "scope:keyword.control": "#81a1c1",
+        "scope:entity.name.function": "#88c0d0",
+        "scope:support.function": "#88c0d0",
+        "scope:entity.name.type": "#d8dee9",
+        "scope:support.type": "#8fbcbb",
+        "scope:string.quoted": "#a3be8c",
+        "scope:string.regexp": "#ebcb8b",
+        "scope:constant.character.escape": "#ebcb8b",
+        "scope:comment": "#616e88",
+        "scope:constant.numeric": "#b48ead",
+        "scope:constant.other": "#d8dee9",
+        "scope:constant.language": "#81a1c1",
+        "scope:constant.language.boolean": "#81a1c1",
+        "scope:variable.other.property": "#d8dee9",
+        "scope:keyword.operator": "#81a1c1",
+        "scope:variable.other.readwrite": "#d8dee9",
+        "scope:variable.language": "#81a1c1",
+        "scope:variable.parameter": "#d8dee9",
+        "scope:punctuation.separator": "#eceff4",
+        "scope:entity.other.attribute-name": "#8fbcbb",
+        "scope:entity.name.type.class": "#8fbcbb",
+        "scope:entity.name.namespace": "#d8dee9",
+        "scope:entity.name.label": "#d8dee9",
+        "scope:entity.name.tag": "#81a1c1",
+        "scope:markup.heading": "#88c0d0",
+        "scope:markup.underline.link": "#d8dee9",
+        "scope:markup.inline.raw": "#d8dee9",
+        "scope:punctuation.definition.list.begin.markdown": "#eceff4",
+        "scope:markup.quote": "#d8dee9",
+        "scope:markup.inserted": "#a3be8c",
+        "scope:markup.deleted": "#bf616a"
+      }
+    }
+  ]
+}

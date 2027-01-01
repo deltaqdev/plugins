@@ -7,6 +7,15 @@ set -euo pipefail
 # language version 13 to 15.
 TREE_SITTER_CLI="tree-sitter-cli@0.26.13"
 
+# TREE_SITTER names a CLI of that version already on disk.
+cli() {
+  if [ -n "${TREE_SITTER:-}" ]; then
+    "$TREE_SITTER" "$@"
+  else
+    npx --yes "$TREE_SITTER_CLI" "$@"
+  fi
+}
+
 die() {
   echo "build-grammar: $*" >&2
   exit 1
@@ -53,11 +62,21 @@ pinned | while read -r name path repository rev; do
   source="$work/$name"
   mkdir -p "$source"
   curl -fsSL "$repository/archive/$rev.tar.gz" | tar xz --strip-components 1 -C "$source"
+  # A repository with several grammars holds each in a folder of its name.
+  for folder in "$source/dialects/$name" "$source/$name" "$source/tree-sitter-$name"; do
+    if [ -f "$folder/grammar.js" ]; then
+      source="$folder"
+      break
+    fi
+  done
   # The CLI refuses a grammar whose tree-sitter.json lists none.
   printf '{"grammars":[{"name":"%s","scope":"source.%s","path":"."}],"metadata":{"version":"0.0.0","license":"see repository","description":"%s","links":{"repository":"%s"}}}' \
     "$name" "$name" "$name" "$repository" > "$source/tree-sitter.json"
   mkdir -p "$(dirname "$plugin/$path")"
-  npx --yes "$TREE_SITTER_CLI" build --wasm -o "$PWD/$plugin/$path" "$source" < /dev/null
+  if [ ! -f "$source/src/parser.c" ]; then
+    (cd "$source" && cli generate --js-runtime native < /dev/null)
+  fi
+  cli build --wasm -o "$PWD/$plugin/$path" "$source" < /dev/null
   sha256="$(shasum -a 256 "$plugin/$path" | cut -d' ' -f1)"
   write_hash "$name" "$sha256"
   echo "    $path $sha256"

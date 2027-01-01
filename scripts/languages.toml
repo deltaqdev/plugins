@@ -1,0 +1,561 @@
+# What nvim-treesitter does not say about a language. `grammar` is nvim-treesitter's name.
+# `brackets`: "c" (the default), "lisp", or pairs.
+
+[[plugin]]
+name = "scss"
+label = "SCSS"
+description = "SCSS highlighting and outline."
+[[plugin.language]]
+grammar = "scss"
+name = "scss"
+extensions = ["scss"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+
+[[plugin]]
+name = "ini"
+label = "INI"
+description = "INI highlighting and outline, for .editorconfig and similar files too."
+[[plugin.language]]
+grammar = "ini"
+name = "ini"
+extensions = ["ini", "cfg"]
+filenames = [".editorconfig", ".gitconfig", ".gitmodules", ".npmrc", ".flake8", ".pylintrc", "pip.conf"]
+line_comments = ["; ", "# "]
+brackets = ["[]", "\"\""]
+
+[[plugin]]
+name = "csv"
+label = "CSV"
+description = "CSV and TSV highlighting, a color for each column."
+[[plugin.language]]
+grammar = "csv"
+name = "csv"
+extensions = ["csv"]
+brackets = ["\"\""]
+[[plugin.language]]
+grammar = "tsv"
+name = "tsv"
+extensions = ["tsv"]
+hard_tabs = true
+brackets = ["\"\""]
+
+[[plugin]]
+name = "nginx"
+label = "nginx"
+description = "nginx configuration highlighting and outline."
+[[plugin.language]]
+grammar = "nginx"
+name = "nginx"
+extensions = ["nginx", "nginxconf"]
+filenames = ["nginx.conf"]
+line_comments = ["# "]
+
+[[plugin]]
+name = "glsl"
+label = "GLSL"
+description = "GLSL shader highlighting and outline."
+[[plugin.language]]
+grammar = "glsl"
+name = "glsl"
+extensions = ["glsl", "vert", "frag", "geom", "comp", "tesc", "tese"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+[[plugin]]
+name = "wgsl"
+label = "WGSL"
+description = "WGSL shader highlighting and outline, with wgsl-analyzer."
+server = '''
+# github.com/wgsl-analyzer/wgsl-analyzer 2026-11-02
+[[language_server]]
+name = "wgsl-analyzer"
+label = "wgsl-analyzer"
+languages = ["wgsl"]
+command = "wgsl-analyzer"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/wgsl-analyzer/wgsl-analyzer/releases/download/2026-11-02/wgsl-analyzer-aarch64-apple-darwin.gz"
+sha256 = "75ffe8d338677ff92094d4f0f1817aaea16c1460dc93dd093ca348214039113c"
+kind = "gzip"
+binary = "wgsl-analyzer"
+'''
+[[plugin.language]]
+grammar = "wgsl"
+name = "wgsl"
+extensions = ["wgsl"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+[[plugin]]
+name = "fish"
+label = "Fish"
+description = "Fish shell highlighting and outline."
+[[plugin.language]]
+grammar = "fish"
+name = "fish"
+extensions = ["fish"]
+first_line = "^#!.*\\bfish\\b"
+line_comments = ["# "]
+
+[[plugin]]
+name = "nushell"
+label = "Nushell"
+description = "Nushell highlighting and outline, with the language server built into nu."
+server = '''
+# The language server is part of nu on PATH.
+[[language_server]]
+name = "nu-lsp"
+label = "Nushell"
+languages = ["nu"]
+command = "nu"
+args = ["--no-config-file", "--lsp"]
+install = "brew install nushell"
+
+[language_server.sandbox]
+'''
+[[plugin.language]]
+grammar = "nu"
+name = "nu"
+extensions = ["nu"]
+first_line = "^#!.*\\bnu\\b"
+line_comments = ["# "]
+
+[[plugin]]
+name = "powershell"
+label = "PowerShell"
+description = "PowerShell highlighting and outline."
+[[plugin.language]]
+grammar = "powershell"
+name = "powershell"
+extensions = ["ps1", "psm1", "psd1"]
+first_line = "^#!.*\\bpwsh\\b"
+line_comments = ["# "]
+block_comment = ["<#", "#>"]
+
+[[plugin]]
+name = "just"
+label = "Just"
+description = "justfile highlighting and outline, with just-lsp."
+server = '''
+# github.com/terror/just-lsp 0.13.1
+[[language_server]]
+name = "just-lsp"
+label = "just-lsp"
+languages = ["just"]
+command = "just-lsp"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/terror/just-lsp/releases/download/0.13.1/just-lsp-0.13.1-aarch64-apple-darwin.tar.gz"
+sha256 = "c66e9fdf127aa25c44eb878ba8185388e9ef981ec7040d3ba73e699caeb11848"
+binary = "just-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/terror/just-lsp/releases/download/0.13.1/just-lsp-0.13.1-x86_64-apple-darwin.tar.gz"
+sha256 = "2eff1aa49bfe2f670821ed7f1611bbc8d04a30d267f73b4936e9ec99d6297a51"
+binary = "just-lsp"
+'''
+[[plugin.language]]
+grammar = "just"
+name = "just"
+extensions = ["just"]
+filenames = ["justfile", "Justfile", ".justfile"]
+first_line = "^#!.*\\bjust\\b"
+line_comments = ["# "]
+
+[[plugin]]
+name = "r"
+label = "R"
+description = "R highlighting and outline."
+[[plugin.language]]
+grammar = "r"
+name = "r"
+extensions = ["r"]
+filenames = [".Rprofile"]
+first_line = "^#!.*\\bRscript\\b"
+line_comments = ["# "]
+tab_size = 2
+
+[[plugin]]
+name = "julia"
+label = "Julia"
+description = "Julia highlighting and outline."
+[[plugin.language]]
+grammar = "julia"
+name = "julia"
+extensions = ["jl"]
+first_line = "^#!.*\\bjulia\\b"
+line_comments = ["# "]
+block_comment = ["#=", "=#"]
+
+[[plugin]]
+name = "perl"
+label = "Perl"
+description = "Perl highlighting and outline."
+[[plugin.language]]
+grammar = "perl"
+name = "perl"
+extensions = ["pl", "pm", "t"]
+first_line = "^#!.*\\bperl\\b"
+line_comments = ["# "]
+
+[[plugin]]
+name = "erlang"
+label = "Erlang"
+description = "Erlang highlighting and outline, with the Erlang Language Platform server."
+server = '''
+# github.com/WhatsApp/erlang-language-platform 2026-12-14, built for OTP 27.3
+[[language_server]]
+name = "elp"
+label = "Erlang LP"
+languages = ["erlang"]
+command = "elp"
+args = ["server"]
+root_markers = ["rebar.config", "erlang.mk"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-12-14/elp-macos-aarch64-apple-darwin-otp-27.3.tar.gz"
+sha256 = "f3540d21d093b7f9d9bf5f1bfaacb460ea816e8d38153df674645fc30e5e2064"
+binary = "elp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-12-14/elp-macos-x86_64-apple-darwin-otp-27.3.tar.gz"
+sha256 = "b8423734ffd81100ee3b823aacd23a9289b0b2909796c1b3f2d19b2c19ca726e"
+binary = "elp"
+'''
+[[plugin.language]]
+grammar = "erlang"
+name = "erlang"
+extensions = ["erl", "hrl", "escript"]
+filenames = ["rebar.config"]
+first_line = "^#!.*\\bescript\\b"
+line_comments = ["% "]
+
+[[plugin]]
+name = "clojure"
+label = "Clojure"
+description = "Clojure highlighting and outline, with clojure-lsp."
+server = '''
+# github.com/clojure-lsp/clojure-lsp 2026.10.15-11.42.38
+[[language_server]]
+name = "clojure-lsp"
+label = "clojure-lsp"
+languages = ["clojure"]
+command = "clojure-lsp"
+args = ["-Djava.io.tmpdir=${project_cache}"]
+root_markers = ["deps.edn", "project.clj", "bb.edn", "shadow-cljs.edn"]
+
+[language_server.env]
+XDG_CACHE_HOME = "${cache}"
+
+[language_server.sandbox]
+write = ["${project}/.lsp", "${project}/.clj-kondo"]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-macos-aarch64.zip"
+sha256 = "84df57e51e27f4ecf20d0cd65aab3296e2ebf28dbaacca4fe216b6cf20485716"
+binary = "clojure-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/clojure-lsp/clojure-lsp/releases/download/2026.10.15-11.42.38/clojure-lsp-native-macos-amd64.zip"
+sha256 = "468c261b48a7276c79cb92a82ddfce5474bc563ba6673df30cabf17a7f239ef3"
+binary = "clojure-lsp"
+'''
+[[plugin.language]]
+grammar = "clojure"
+name = "clojure"
+extensions = ["clj", "cljs", "cljc", "edn", "bb"]
+first_line = "^#!.*\\bbb\\b"
+line_comments = ["; "]
+tab_size = 2
+brackets = "lisp"
+
+[[plugin]]
+name = "groovy"
+label = "Groovy"
+description = "Groovy highlighting and outline, for Gradle and Jenkins files too."
+[[plugin.language]]
+grammar = "groovy"
+name = "groovy"
+extensions = ["groovy", "gvy", "gradle"]
+filenames = ["Jenkinsfile"]
+first_line = "^#!.*\\bgroovy\\b"
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+[[plugin]]
+name = "gleam"
+label = "Gleam"
+description = "Gleam highlighting and outline, with the language server in the gleam compiler."
+server = '''
+# The language server is part of the gleam compiler on PATH.
+[[language_server]]
+name = "gleam"
+label = "Gleam"
+languages = ["gleam"]
+command = "gleam"
+args = ["lsp"]
+root_markers = ["gleam.toml"]
+install = "brew install gleam"
+
+[language_server.sandbox]
+write = ["${project}/build"]
+network = ["repo.hex.pm"]
+'''
+[[plugin.language]]
+grammar = "gleam"
+name = "gleam"
+extensions = ["gleam"]
+line_comments = ["// "]
+tab_size = 2
+
+[[plugin]]
+name = "odin"
+label = "Odin"
+description = "Odin highlighting and outline, with the Odin Language Server."
+server = '''
+# github.com/DanielGavin/ols dev-2026-12
+[[language_server]]
+name = "ols"
+label = "OLS"
+languages = ["odin"]
+command = "ols"
+root_markers = ["ols.json"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-arm64-darwin.zip"
+sha256 = "f975e785841efdddc99a4c536c3553ee11eac02a387a17b73c18af1f38ebee3e"
+binary = "ols-arm64-darwin"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-x86_64-darwin.zip"
+sha256 = "28be76060a2c60551b8badec36c364cbcf3ac78276f15a5f181014a7c99ce7d2"
+binary = "ols-x86_64-darwin"
+'''
+[[plugin.language]]
+grammar = "odin"
+name = "odin"
+extensions = ["odin"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+hard_tabs = true
+
+[[plugin]]
+name = "solidity"
+label = "Solidity"
+description = "Solidity highlighting and outline."
+[[plugin.language]]
+grammar = "solidity"
+name = "solidity"
+extensions = ["sol"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+[[plugin]]
+name = "gdscript"
+label = "GDScript"
+description = "Godot's GDScript highlighting and outline."
+[[plugin.language]]
+grammar = "gdscript"
+name = "gdscript"
+extensions = ["gd"]
+line_comments = ["# "]
+hard_tabs = true
+
+[[plugin]]
+name = "json5"
+label = "JSON5"
+description = "JSON5 highlighting and outline."
+[[plugin.language]]
+grammar = "json5"
+name = "json5"
+# Keys as in JSON.
+append_highlights = "\n(member\n  name: (_) @property)\n"
+extensions = ["json5"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+
+[[plugin]]
+name = "meson"
+label = "Meson"
+description = "Meson build file highlighting and outline."
+[[plugin.language]]
+grammar = "meson"
+name = "meson"
+extensions = ["meson"]
+filenames = ["meson.build", "meson.options", "meson_options.txt"]
+line_comments = ["# "]
+tab_size = 2
+
+[[plugin]]
+name = "jinja"
+label = "Jinja"
+description = "Jinja and Twig template highlighting and outline."
+server = '''
+# github.com/uros-5/jinja-lsp v0.2.3
+[[language_server]]
+name = "jinja-lsp"
+label = "Jinja"
+languages = ["jinja"]
+command = "jinja-lsp"
+
+[language_server.initialization_options]
+templates = "templates"
+backend = []
+lang = "rust"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/uros-5/jinja-lsp/releases/download/v0.2.3/jinja-lsp-aarch64-apple-darwin"
+sha256 = "c2ab977b5acac688955ea3c260fe444d049a695357c56b385c0806715360cd62"
+kind = "file"
+binary = "jinja-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/uros-5/jinja-lsp/releases/download/v0.2.3/jinja-lsp-x86_64-apple-darwin"
+sha256 = "f5b9dfa2ad431a12bfe4cc3cec63ac4cd4a66324ca018244d5ab43c3eba10632"
+kind = "file"
+binary = "jinja-lsp"
+'''
+[[plugin.language]]
+grammar = "jinja"
+name = "jinja"
+extensions = ["jinja", "jinja2", "j2", "twig"]
+block_comment = ["{#", "#}"]
+tab_size = 2
+brackets = ["()", "[]", "{}", "\"\"", "''"]
+[[plugin.language]]
+grammar = "jinja_inline"
+name = "jinja_inline"
+extensions = ["jinjainline"]
+block_comment = ["{#", "#}"]
+
+[[plugin]]
+name = "latex"
+label = "LaTeX"
+description = "LaTeX and BibTeX highlighting and outline."
+[[plugin.language]]
+grammar = "latex"
+name = "latex"
+extensions = ["tex", "sty", "cls"]
+line_comments = ["% "]
+tab_size = 2
+brackets = ["()", "[]", "{}", ["$", "$"]]
+[[plugin.language]]
+grammar = "bibtex"
+name = "bibtex"
+extensions = ["bib"]
+tab_size = 2
+brackets = ["{}", "()", "\"\""]
+
+[[plugin]]
+name = "mermaid"
+label = "Mermaid"
+description = "Mermaid diagram highlighting and outline."
+[[plugin.language]]
+grammar = "mermaid"
+name = "mermaid"
+extensions = ["mmd", "mermaid"]
+line_comments = ["%% "]
+
+[[plugin]]
+name = "elm"
+label = "Elm"
+description = "Elm highlighting and outline."
+[[plugin.language]]
+grammar = "elm"
+name = "elm"
+extensions = ["elm"]
+line_comments = ["-- "]
+block_comment = ["{-", "-}"]
+
+[[plugin]]
+name = "helm"
+label = "Go templates"
+description = "Go template and Helm chart template highlighting, with helm-ls."
+server = '''
+# github.com/mrjosh/helm-ls v0.5.5
+[[language_server]]
+name = "helm-ls"
+label = "Helm"
+languages = ["helm"]
+command = "helm_ls"
+args = ["serve"]
+root_markers = ["Chart.yaml"]
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/mrjosh/helm-ls/releases/download/v0.5.5/helm_ls_darwin_arm64"
+sha256 = "eff31a57f802f1c6ad1b25eb48ffd7c387cee50dca3f21beb17330878318d158"
+kind = "file"
+binary = "helm_ls"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/mrjosh/helm-ls/releases/download/v0.5.5/helm_ls_darwin_amd64"
+sha256 = "6c38c4796089f81f01112965bec3da06b33fb2002e9941df5e0d93778007cebb"
+kind = "file"
+binary = "helm_ls"
+'''
+[[plugin.language]]
+grammar = "gotmpl"
+name = "gotmpl"
+extensions = ["gotmpl", "gohtml", "tmpl"]
+block_comment = ["{{/*", "*/}}"]
+tab_size = 2
+[[plugin.language]]
+grammar = "helm"
+name = "helm"
+extensions = ["tpl"]
+block_comment = ["{{/*", "*/}}"]
+tab_size = 2
+
+[[plugin]]
+name = "systemd"
+label = "Desktop and systemd units"
+description = "Highlighting and outline for .desktop files and systemd units, with systemd-lsp."
+server = '''
+# github.com/JFryy/systemd-lsp v2026.12.03
+[[language_server]]
+name = "systemd-lsp"
+label = "systemd"
+languages = ["systemd"]
+command = "systemd-lsp"
+
+[language_server.sandbox]
+
+[language_server.download.darwin-aarch64]
+url = "https://github.com/JFryy/systemd-lsp/releases/download/v2026.12.03/systemd-lsp-aarch64-apple-darwin"
+sha256 = "eb8da91d4599b7ac46f2bd279fa773c4a316803b39650e106b023456dfc9fd9b"
+kind = "file"
+binary = "systemd-lsp"
+
+[language_server.download.darwin-x86_64]
+url = "https://github.com/JFryy/systemd-lsp/releases/download/v2026.12.03/systemd-lsp-x86_64-apple-darwin"
+sha256 = "af9e0ff768de9dc7b5fbc3396889fc1663b5132db9d59a145f925d2e6727d2a7"
+kind = "file"
+binary = "systemd-lsp"
+'''
+[[plugin.language]]
+grammar = "desktop"
+name = "desktop"
+extensions = ["desktop"]
+line_comments = ["# "]
+brackets = ["[]", "\"\""]
+[[plugin.language]]
+grammar = "desktop"
+name = "systemd"
+extensions = ["service", "socket", "timer", "target", "mount"]
+line_comments = ["# "]
+brackets = ["[]", "\"\""]

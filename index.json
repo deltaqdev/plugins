@@ -1,0 +1,3868 @@
+{
+  "api": "1",
+  "plugins": [
+    {
+      "id": "rexa.astro",
+      "name": "Astro",
+      "version": "0.1.0",
+      "description": "Astro components: errors, completion and hover, and .astro imports in TypeScript.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/astro",
+      "requires": [
+        "rexa.typescript"
+      ],
+      "offer_for": [
+        "astro"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "astro-ls",
+          "label": "Astro",
+          "languages": [
+            "astro"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "b5b1120793ab39ed254194967e940b66108c39a75aaf606d32b2c65477add7dd",
+          "size": 924
+        },
+        {
+          "path": "servers/astro/deno.lock",
+          "sha256": "dbf9057a392ec0f94da9930e2ccc0748db7068d4f7793e0f350ce4f5cf8f5985",
+          "size": 17496
+        },
+        {
+          "path": "servers/astro/package.json",
+          "sha256": "d7e4e55d98f4ca097d964134264132562bc0f01f684ada2ac4e76bf7332a2647",
+          "size": 151
+        }
+      ]
+    },
+    {
+      "id": "rexa.ayu",
+      "name": "Ayu",
+      "version": "0.1.0",
+      "description": "Ayu dark, mirage and light.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/ayu",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Ayu Dark",
+          "appearance": "dark"
+        },
+        {
+          "name": "Ayu Mirage",
+          "appearance": "dark"
+        },
+        {
+          "name": "Ayu Light",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "b2c797d3cd2f1c96c609ec99485f08a5ac1dfdec80c9cffdec11d35feb37ab52",
+          "size": 1071
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "3a1cd99b1b0a89923a088a303743900f1fa79b98b69c611781cbe04cd06c97bf",
+          "size": 283
+        },
+        {
+          "path": "themes/dark.json",
+          "sha256": "1c540185659c795b2340e53f192fa7abc08a51b04bba412a291222eee7285548",
+          "size": 2951
+        },
+        {
+          "path": "themes/light.json",
+          "sha256": "a2052b077ba9ba98bb7f84f74e0631bbe3c5a39f9123cdd4670d2d2fa67b7126",
+          "size": 2955
+        },
+        {
+          "path": "themes/mirage.json",
+          "sha256": "3724db7920d5fdcec6a9cf97e6c15f018573e9ed5b66ac20a83fa30aea366e5e",
+          "size": 2953
+        }
+      ]
+    },
+    {
+      "id": "rexa.bash",
+      "name": "Bash",
+      "version": "0.1.0",
+      "description": "Shell script completion, hover and go to definition; ShellCheck's warnings when it is on PATH.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/bash",
+      "requires": [],
+      "offer_for": [
+        "bash"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "bash-language-server",
+          "label": "Bash",
+          "languages": [
+            "bash"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "7111608505b02b2968c6bae8061676054fc8e59eed0c8720251a58952875a29f",
+          "size": 613
+        },
+        {
+          "path": "servers/bash/deno.lock",
+          "sha256": "ce83b132bedd3add1735fe0d14759ddb6c34a8883b095947dcc4c18240333aee",
+          "size": 7299
+        },
+        {
+          "path": "servers/bash/package.json",
+          "sha256": "d57dbd3d28a891bcd5412d63fa47a793ce857f74af87fc3fd703e28702fac3fc",
+          "size": 83
+        }
+      ]
+    },
+    {
+      "id": "rexa.catppuccin",
+      "name": "Catppuccin",
+      "version": "0.1.0",
+      "description": "The four Catppuccin flavors.",
+      "license": "MIT",
+      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "path": "plugins/catppuccin",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Catppuccin Latte",
+          "appearance": "light"
+        },
+        {
+          "name": "Catppuccin Frappé",
+          "appearance": "dark"
+        },
+        {
+          "name": "Catppuccin Macchiato",
+          "appearance": "dark"
+        },
+        {
+          "name": "Catppuccin Mocha",
+          "appearance": "dark"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "814096d2c34cc216c624738a49356f32b7237733b4f7edb0685f4e50ef5074ba",
+          "size": 1067
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "d8ebe38836268500e57bd93de318080e7fd7d16db55e13115adc1a52be51b766",
+          "size": 341
+        },
+        {
+          "path": "themes/frappe.json",
+          "sha256": "3d63f9efa1054a3f22f85baa7fa49c1c55355bfa51aa990070d90bf928a411ac",
+          "size": 2693
+        },
+        {
+          "path": "themes/latte.json",
+          "sha256": "e66a1cabe36b87a1e8a6d4b701437d197494b8fddce0f5f79c87a0b101ec8de1",
+          "size": 2692
+        },
+        {
+          "path": "themes/macchiato.json",
+          "sha256": "6569bfd1b54bf07ef86ef72ee352e0565534e820064ba3df49631e6bc4e658c8",
+          "size": 2695
+        },
+        {
+          "path": "themes/mocha.json",
+          "sha256": "1204fbe89d74b3026b4aa703749d5f14699920fe0cf36443e5fe32eb90bdc781",
+          "size": 2691
+        }
+      ]
+    },
+    {
+      "id": "rexa.clojure",
+      "name": "Clojure",
+      "version": "0.1.0",
+      "description": "Clojure highlighting and outline, with clojure-lsp.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/clojure",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "clojure",
+          "extensions": [
+            "clj",
+            "cljs",
+            "cljc",
+            "edn",
+            "bb"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "clojure-lsp",
+          "label": "clojure-lsp",
+          "languages": [
+            "clojure"
+          ],
+          "sandbox": {
+            "write": [
+              "${project}/.lsp",
+              "${project}/.clj-kondo"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-clojure",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "size": 7048
+        },
+        {
+          "path": "grammars/clojure.wasm",
+          "sha256": "055b17e42d00a180a5408390e80dfcd7b0d8b9857783f79ca4373feab15899af",
+          "size": 98158
+        },
+        {
+          "path": "languages/clojure/highlights.scm",
+          "sha256": "42bc00bdaaa64f8f7f2ecf6c4fc503ace2d579dd471abf1a0abb379ff2a000a2",
+          "size": 13647
+        },
+        {
+          "path": "languages/clojure/outline.scm",
+          "sha256": "e3d254e12e6a8a87db5326d6ec181c7c7c0d704550781b2f401e6a882c11faa9",
+          "size": 178
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "dd131a9d5883aca20a17abcace673d48e071bdc09d61de673d0d1bfd7d1ec54f",
+          "size": 1783
+        }
+      ]
+    },
+    {
+      "id": "rexa.cmake",
+      "name": "CMake",
+      "version": "0.1.0",
+      "description": "CMake errors, completion and formatting with neocmakelsp.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/cmake",
+      "requires": [],
+      "offer_for": [
+        "cmake"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "neocmakelsp",
+          "label": "CMake",
+          "languages": [
+            "cmake"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "c6ab2e1648f7267797e349c6a5e875c0dc2a77432237b6880936a0ac46f34a74",
+          "size": 1016
+        }
+      ]
+    },
+    {
+      "id": "rexa.cpp",
+      "name": "C and C++",
+      "version": "0.1.0",
+      "description": "C and C++ errors, completion and navigation with clangd.",
+      "license": "Apache-2.0 WITH LLVM-exception",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/cpp",
+      "requires": [],
+      "offer_for": [
+        "c",
+        "cpp"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "clangd",
+          "label": "clangd",
+          "languages": [
+            "c",
+            "cpp"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "b4abfb369ab525efc5dba15cc5dae5a382c858586476db9c1f007010eade9120",
+          "size": 1024
+        }
+      ]
+    },
+    {
+      "id": "rexa.css",
+      "name": "CSS",
+      "version": "0.1.0",
+      "description": "CSS and SCSS errors, completion and hover.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/css",
+      "requires": [],
+      "offer_for": [
+        "css",
+        "scss"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "vscode-css-language-server",
+          "label": "CSS",
+          "languages": [
+            "css",
+            "scss"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "62cb3097edcf8defd3e673d09aeeb33e92476a968e5592875949431687eb3b42",
+          "size": 674
+        },
+        {
+          "path": "servers/css/deno.lock",
+          "sha256": "ef06a3c835bdae7556ab0195e5cc6a9a553a1a4a219926b23631ac1eec8c4b15",
+          "size": 7500
+        },
+        {
+          "path": "servers/css/package.json",
+          "sha256": "05d9057ee4ff3ca87a6eac2c4e7b3c085a22a1121235a7bea225f69d92351b72",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "id": "rexa.csv",
+      "name": "CSV",
+      "version": "0.1.0",
+      "description": "CSV and TSV highlighting, a color for each column.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/csv",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "csv",
+          "extensions": [
+            "csv"
+          ],
+          "filenames": []
+        },
+        {
+          "name": "tsv",
+          "extensions": [
+            "tsv"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-csv",
+          "sha256": "099c44248f8cf353123211318680e93465587c005a4b3730ce8cb5334de043d6",
+          "size": 1101
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-tsv",
+          "sha256": "099c44248f8cf353123211318680e93465587c005a4b3730ce8cb5334de043d6",
+          "size": 1101
+        },
+        {
+          "path": "grammars/csv.wasm",
+          "sha256": "f44fdf07c6b1d20b92d78327ad38ab77c8bc50e694a2281b134d4bbfbb50d573",
+          "size": 6022
+        },
+        {
+          "path": "grammars/tsv.wasm",
+          "sha256": "1018e3ee21983f890cbaf550e226667505befb5759028b370526763ff56c4f3b",
+          "size": 5271
+        },
+        {
+          "path": "languages/csv/highlights.scm",
+          "sha256": "822121f0a99af731207ec1f24273da16e0225161819586fb71e44a609ffc57c3",
+          "size": 220
+        },
+        {
+          "path": "languages/tsv/highlights.scm",
+          "sha256": "05b4f9054417a714670a43e283de7a3835479f0aef6110549476b55073fac4f3",
+          "size": 192
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "859acbe191104308924be416426141260a53af025d881e84ac3b5dd08f270628",
+          "size": 1088
+        }
+      ]
+    },
+    {
+      "id": "rexa.docker",
+      "name": "Docker",
+      "version": "0.1.0",
+      "description": "Dockerfile errors, completion and hover.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/docker",
+      "requires": [],
+      "offer_for": [
+        "dockerfile"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "docker-langserver",
+          "label": "Docker",
+          "languages": [
+            "dockerfile"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "c19b5d5747e4eb99ef5b0e6b549c1bf3428b37ed4bcaed813bb6ecf57b498528",
+          "size": 513
+        },
+        {
+          "path": "servers/docker/deno.lock",
+          "sha256": "b693bc6a16d518329bfe1ec02aeb2582f547beb8f62e04a6335e275f1d548cb6",
+          "size": 2770
+        },
+        {
+          "path": "servers/docker/package.json",
+          "sha256": "3b47ab28c2d81180f430848a791e84f1c420778055602b3d2cf47bd748a5deae",
+          "size": 97
+        }
+      ]
+    },
+    {
+      "id": "rexa.dracula",
+      "name": "Dracula",
+      "version": "0.1.0",
+      "description": "Dracula and its light theme, Alucard.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/dracula",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Dracula",
+          "appearance": "dark"
+        },
+        {
+          "name": "Alucard",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "38b806a7e799cca4e9821e6f8d65cf0d8bfaaddbe454b41f12e5baad52d310f1",
+          "size": 1080
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "6bf721bf1b05efc6951362d57bcdf7c438b8c89227ce31d5ef67fe30c3b4e859",
+          "size": 267
+        },
+        {
+          "path": "themes/alucard.json",
+          "sha256": "4f5e40ed3c713639d93a3eb7e438ca5a1569db92ec7338016ed443ddbf9b7938",
+          "size": 2884
+        },
+        {
+          "path": "themes/dracula.json",
+          "sha256": "d8c7eb0704ff376574318802b8e0e64f9b3a50eaac59ddf8d624a821377fc1bd",
+          "size": 2883
+        }
+      ]
+    },
+    {
+      "id": "rexa.elm",
+      "name": "Elm",
+      "version": "0.1.0",
+      "description": "Elm highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/elm",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "elm",
+          "extensions": [
+            "elm"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-elm",
+          "sha256": "26f7bf09693dd895ea64777316bad0133b131a8478a660b4785d4b9d1322f9a1",
+          "size": 1078
+        },
+        {
+          "path": "grammars/elm.wasm",
+          "sha256": "b2d4a0180708ce445e18c0055a9b3bc305292a8dd1a83cae1c39ce53380185d8",
+          "size": 182433
+        },
+        {
+          "path": "languages/elm/highlights.scm",
+          "sha256": "77b1e1ad3c09efd9412f2390d2a104bb7f53418db366cf1971ba684c5c9ff2e9",
+          "size": 3861
+        },
+        {
+          "path": "languages/elm/injections.scm",
+          "sha256": "6046f0ce0cb3a16b3a72bb47b1f615aeec220fdaae3f6c36d9985abd9d411fd4",
+          "size": 194
+        },
+        {
+          "path": "languages/elm/outline.scm",
+          "sha256": "74d70e5dc2c934cb5a1fe2f90f2098920429ad1f9229632305a4a0ec7e95ae90",
+          "size": 276
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "95321beea5dd523d9aa448e6d3a0dbc6b2b5fa833fc31391c11f4040f5d44ab0",
+          "size": 782
+        }
+      ]
+    },
+    {
+      "id": "rexa.emmet",
+      "name": "Emmet",
+      "version": "0.1.0",
+      "description": "Emmet abbreviations as completions in HTML, CSS and JSX.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/emmet",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [
+        {
+          "name": "emmet-language-server",
+          "label": "Emmet",
+          "languages": [
+            "html",
+            "css",
+            "scss",
+            "jsx",
+            "tsx",
+            "vue",
+            "svelte",
+            "astro"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "2ba3f9ea1eafafe43167ca623b280924ad1d11eebbf173100e61fc19a86c501e",
+          "size": 542
+        },
+        {
+          "path": "servers/emmet/deno.lock",
+          "sha256": "57058f386aacdf4c5b09c6d3419a42160e98cef98b98be0c345e51e282c09d70",
+          "size": 13724
+        },
+        {
+          "path": "servers/emmet/package.json",
+          "sha256": "2ab6ae7fb16627a2c52d701d8f5925598c8abc54f909bb06c2cbd19f07319002",
+          "size": 91
+        }
+      ]
+    },
+    {
+      "id": "rexa.erlang",
+      "name": "Erlang",
+      "version": "0.1.0",
+      "description": "Erlang highlighting and outline, with the Erlang Language Platform server.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/erlang",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "erlang",
+          "extensions": [
+            "erl",
+            "hrl",
+            "escript"
+          ],
+          "filenames": [
+            "rebar.config"
+          ]
+        }
+      ],
+      "servers": [
+        {
+          "name": "elp",
+          "label": "Erlang LP",
+          "languages": [
+            "erlang"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-erlang",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/erlang.wasm",
+          "sha256": "ad9daa4612b59567e80e42b343ffd4933f7d5c7d48a21ae3c5a151f6df785cea",
+          "size": 532753
+        },
+        {
+          "path": "languages/erlang/highlights.scm",
+          "sha256": "ec1cb2c0e5626f6627e2661241931a183818eaf0fe7291894e22404586fddcce",
+          "size": 2610
+        },
+        {
+          "path": "languages/erlang/outline.scm",
+          "sha256": "87c76de598c5d97003582e8110ea9381bb725c32c6cb3a69904dd94c41d94c3f",
+          "size": 181
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "5527e9141c7d2932b4af4238c054b92212f491ebd056ece50eb005093300886a",
+          "size": 1700
+        }
+      ]
+    },
+    {
+      "id": "rexa.eslint",
+      "name": "ESLint",
+      "version": "0.1.0",
+      "description": "The project's own ESLint rules as you type.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/eslint",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [
+        {
+          "name": "eslint",
+          "label": "ESLint",
+          "languages": [
+            "javascript",
+            "jsx",
+            "typescript",
+            "tsx"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "b4e711507c268778d8fd59545b2bc00a1a231f71148fddc2a8e22a7b0c1f0a9f",
+          "size": 1303
+        },
+        {
+          "path": "servers/eslint/deno.lock",
+          "sha256": "ef06a3c835bdae7556ab0195e5cc6a9a553a1a4a219926b23631ac1eec8c4b15",
+          "size": 7500
+        },
+        {
+          "path": "servers/eslint/package.json",
+          "sha256": "05d9057ee4ff3ca87a6eac2c4e7b3c085a22a1121235a7bea225f69d92351b72",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "id": "rexa.everforest",
+      "name": "Everforest",
+      "version": "0.1.0",
+      "description": "Everforest dark and light, medium contrast.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/everforest",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Everforest Dark",
+          "appearance": "dark"
+        },
+        {
+          "name": "Everforest Light",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "6504b9e62794cb58b61c90ea5fe598274086119f2126b8d8245708b2bfcc0e36",
+          "size": 1064
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "1bf08f73ba417e4fd38dc05bd0035fe732b272bc3793ee3d00fbb33a1c32af48",
+          "size": 274
+        },
+        {
+          "path": "themes/dark.json",
+          "sha256": "30b06b61615d4fb6e814e20c5c9a2c7c65a6006d2df865698184f8c28db2983a",
+          "size": 2891
+        },
+        {
+          "path": "themes/light.json",
+          "sha256": "c3084f766bcae5e81b4625fddef84da2e38b6f3ab47ea38eeae03b9ac2a78104",
+          "size": 2893
+        }
+      ]
+    },
+    {
+      "id": "rexa.fish",
+      "name": "Fish",
+      "version": "0.1.0",
+      "description": "Fish shell highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/fish",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "fish",
+          "extensions": [
+            "fish"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-fish",
+          "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+          "size": 1211
+        },
+        {
+          "path": "grammars/fish.wasm",
+          "sha256": "7577088038d4b4472c67c9c6278a18f43ccc60ee2d6d5c39ddb7822779bd32ad",
+          "size": 81049
+        },
+        {
+          "path": "languages/fish/highlights.scm",
+          "sha256": "fc87be3a1987d8dd83bc371c4751bf9f4ac6d8f80801fa6e037ff14cb19b1653",
+          "size": 5363
+        },
+        {
+          "path": "languages/fish/outline.scm",
+          "sha256": "b332b59611361f1fbe32f6cf6594d27f4b4f45f061da97a0d20d603808b9bd0f",
+          "size": 60
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "f47a1fa5240c56c7e1fd2dc51f48bdf81cb44f244c93791e699d9cf02eeb4e83",
+          "size": 794
+        }
+      ]
+    },
+    {
+      "id": "rexa.gdscript",
+      "name": "GDScript",
+      "version": "0.1.0",
+      "description": "Godot's GDScript highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/gdscript",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "gdscript",
+          "extensions": [
+            "gd"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-gdscript",
+          "sha256": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f",
+          "size": 1080
+        },
+        {
+          "path": "grammars/gdscript.wasm",
+          "sha256": "fac2ba44a20a9855ce8c6675a1f6226d5158a03d76ea49c8acad419d99f53e30",
+          "size": 268537
+        },
+        {
+          "path": "languages/gdscript/highlights.scm",
+          "sha256": "6808513dd88c1d0ae8119bbe0fd45278cda5e3114b49c0b241a791f449622370",
+          "size": 36178
+        },
+        {
+          "path": "languages/gdscript/outline.scm",
+          "sha256": "e029294a83c81ec0a83a52201f65abe9538bbc34ba6db58c4d3ac85b8666a080",
+          "size": 225
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "9cf22c071176d6950f0f572e556885bd96a72cd1cc322782813a4e75f175a7d5",
+          "size": 822
+        }
+      ]
+    },
+    {
+      "id": "rexa.github",
+      "name": "GitHub",
+      "version": "0.1.0",
+      "description": "GitHub's light, dark, dimmed and high contrast themes.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/github",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "GitHub Light",
+          "appearance": "light"
+        },
+        {
+          "name": "GitHub Dark",
+          "appearance": "dark"
+        },
+        {
+          "name": "GitHub Dark Dimmed",
+          "appearance": "dark"
+        },
+        {
+          "name": "GitHub Light High Contrast",
+          "appearance": "light"
+        },
+        {
+          "name": "GitHub Dark High Contrast",
+          "appearance": "dark"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "e2c871bb6effe9f6ec8d94d6596db33c4bfe4dd94969a6a9a2fb0473ebe6442e",
+          "size": 1063
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "ac3509a6c74206f8fa6919050d09720bd7caadb81f6ceddb6757dc1702265d67",
+          "size": 424
+        },
+        {
+          "path": "themes/dark-dimmed.json",
+          "sha256": "ea8e63f961b81582f14be288c46caf2dd83b88a653caff3c08ff4621c7f4c6f0",
+          "size": 2902
+        },
+        {
+          "path": "themes/dark-high-contrast.json",
+          "sha256": "02fd49ab389464809e656ce1be9785a06ae9c019b03865e579bb7fe1d9b17756",
+          "size": 2740
+        },
+        {
+          "path": "themes/dark.json",
+          "sha256": "c2948d845cce9cf194b4751d4b6076fdfa7a22661bb14dfa648e675218ba2002",
+          "size": 2895
+        },
+        {
+          "path": "themes/light-high-contrast.json",
+          "sha256": "24688cd4f6eb89a6ee6a06747ce9001f4ef28bdcb075452d9722f7ca38066c7f",
+          "size": 2907
+        },
+        {
+          "path": "themes/light.json",
+          "sha256": "6c9b582132c6c733df88b5ca7f23d089406761591841c7a7ae550d75b3b146cf",
+          "size": 2897
+        }
+      ]
+    },
+    {
+      "id": "rexa.gleam",
+      "name": "Gleam",
+      "version": "0.1.0",
+      "description": "Gleam highlighting and outline, with the language server in the gleam compiler.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/gleam",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "gleam",
+          "extensions": [
+            "gleam"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "gleam",
+          "label": "Gleam",
+          "languages": [
+            "gleam"
+          ],
+          "sandbox": {
+            "write": [
+              "${project}/build",
+              "${project}/manifest.toml"
+            ],
+            "network": [
+              "repo.hex.pm"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-gleam",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "size": 11358
+        },
+        {
+          "path": "grammars/gleam.wasm",
+          "sha256": "f75733fd146fea5eccadf8a1e696ce7740086a4f035f10335795576c99084ca0",
+          "size": 421773
+        },
+        {
+          "path": "languages/gleam/highlights.scm",
+          "sha256": "0895f4aaba73ae507b29795b67c4a77c4e62769e9e168f284489f5ab760c63e2",
+          "size": 2690
+        },
+        {
+          "path": "languages/gleam/outline.scm",
+          "sha256": "ecd0a7d89081eb534a827beec6281c2fc59aa7a40f8afe7d9c4800509f06ba6a",
+          "size": 184
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "b649abd3d626fcf42df991e2a2f6a474bc50b8c2f26442d6f64da13e484190eb",
+          "size": 1159
+        }
+      ]
+    },
+    {
+      "id": "rexa.glsl",
+      "name": "GLSL",
+      "version": "0.1.0",
+      "description": "GLSL shader highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/glsl",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "glsl",
+          "extensions": [
+            "glsl",
+            "vert",
+            "frag",
+            "geom",
+            "comp",
+            "tesc",
+            "tese"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-glsl",
+          "sha256": "f44d7107a33801260dc82624c91a71ebf5918b4038a0fb0e3ef60e2dd9ba1999",
+          "size": 1114
+        },
+        {
+          "path": "grammars/glsl.wasm",
+          "sha256": "fae1996ecca7e592970cbf1f66049520f1b2874d504005af08e55df76def86e7",
+          "size": 867931
+        },
+        {
+          "path": "languages/glsl/highlights.scm",
+          "sha256": "b77d2c26e254b102c2ac1e5deacd3a4a8da25fbbd45ec231a20258d0537b52c6",
+          "size": 6460
+        },
+        {
+          "path": "languages/glsl/injections.scm",
+          "sha256": "12a1ff9e0efbfb67d26ddd6f4a5ca5a82ac82670af93342600ef4b9877564782",
+          "size": 194
+        },
+        {
+          "path": "languages/glsl/outline.scm",
+          "sha256": "121cdd3e435a522b1c549a60bf631f474ea279ec4a980abadcc40e703434e6bf",
+          "size": 183
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "348db95e97155db971d61af0d9ef62df7794b76f2f63a671732066e637da08f5",
+          "size": 856
+        }
+      ]
+    },
+    {
+      "id": "rexa.graphql",
+      "name": "GraphQL",
+      "version": "0.1.0",
+      "description": "GraphQL errors, completion and hover in a project with a GraphQL config.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/graphql",
+      "requires": [],
+      "offer_for": [
+        "graphql"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "graphql-lsp",
+          "label": "GraphQL",
+          "languages": [
+            "graphql"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "487603c1d484000aa6125afc494820ff57d827de935395cca4891d5b432da4f4",
+          "size": 730
+        },
+        {
+          "path": "servers/graphql/deno.lock",
+          "sha256": "8e77bf9135769aea77c79070f4d3bfbffae9dfd871c0b98b023cd8693874ee40",
+          "size": 46743
+        },
+        {
+          "path": "servers/graphql/package.json",
+          "sha256": "1609b536e67cb3683947afa55684954caae845eb0d8fe804dedbb8d825835076",
+          "size": 116
+        }
+      ]
+    },
+    {
+      "id": "rexa.groovy",
+      "name": "Groovy",
+      "version": "0.1.0",
+      "description": "Groovy highlighting and outline, for Gradle and Jenkins files too.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/groovy",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "groovy",
+          "extensions": [
+            "groovy",
+            "gvy",
+            "gradle"
+          ],
+          "filenames": [
+            "Jenkinsfile"
+          ]
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-groovy",
+          "sha256": "5f10fff4ea3c4892af1e2f1af0b9ba7fa79843598808a1dbbbbc8231ca81d1ad",
+          "size": 1071
+        },
+        {
+          "path": "grammars/groovy.wasm",
+          "sha256": "dc6d5474b5cacb194c72b2e86df3f1625cd0c16d537e6d0097a98ae780d1a98b",
+          "size": 856492
+        },
+        {
+          "path": "languages/groovy/highlights.scm",
+          "sha256": "de05017bc520acb87642fcb93fca185e341d0f2935bc99d9b3f3bfba75eaee28",
+          "size": 3388
+        },
+        {
+          "path": "languages/groovy/outline.scm",
+          "sha256": "0928609a803f359901138f26130c7535230a0c40b02c8945a03bec9d4ecabf5f",
+          "size": 132
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "288a7ddfd0a61c399e6bf828e5eb21a511211272345af4edfb74ae60e38ba7e3",
+          "size": 922
+        }
+      ]
+    },
+    {
+      "id": "rexa.gruvbox",
+      "name": "Gruvbox",
+      "version": "0.1.0",
+      "description": "Gruvbox dark and light, in medium, hard and soft contrast.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/gruvbox",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Gruvbox Dark",
+          "appearance": "dark"
+        },
+        {
+          "name": "Gruvbox Light",
+          "appearance": "light"
+        },
+        {
+          "name": "Gruvbox Dark Hard",
+          "appearance": "dark"
+        },
+        {
+          "name": "Gruvbox Dark Soft",
+          "appearance": "dark"
+        },
+        {
+          "name": "Gruvbox Light Hard",
+          "appearance": "light"
+        },
+        {
+          "name": "Gruvbox Light Soft",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "5e13382c7a38a77dded15cbb8ab22f07792061cf688372dc07e490003bf28690",
+          "size": 1126
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "d447a9634ebe51cf94613a157e6344262d3c5fb7fec8ce64c96ce493c4908d6d",
+          "size": 453
+        },
+        {
+          "path": "themes/dark-hard.json",
+          "sha256": "17e1890988855150dbc461ee1179ca4bee05fc6e3e86d336a53a0bf645ce50ef",
+          "size": 2730
+        },
+        {
+          "path": "themes/dark-soft.json",
+          "sha256": "eee441a8e3b4ef03633c781fd1f47e57104855be88cfa09803dc785582a11aac",
+          "size": 2730
+        },
+        {
+          "path": "themes/dark.json",
+          "sha256": "b72ff97e57b68b5b4e5d3c052a6e9d674b1b4f1e5fe7861867ce4a867cf23ced",
+          "size": 2725
+        },
+        {
+          "path": "themes/light-hard.json",
+          "sha256": "d7da1075edefbe8c8114ab8cb319b136e8841cd91563ef94c0dfe2934c2d5024",
+          "size": 2732
+        },
+        {
+          "path": "themes/light-soft.json",
+          "sha256": "78d42710c4716fd2d5c018b0119bd2353ee8d410fc6477333a2dc07d62d4d87a",
+          "size": 2732
+        },
+        {
+          "path": "themes/light.json",
+          "sha256": "455fd22d7597962ea1f897e7287cf38d4cef065d8014cb652b904de208dd751f",
+          "size": 2727
+        }
+      ]
+    },
+    {
+      "id": "rexa.helm",
+      "name": "Go templates",
+      "version": "0.1.0",
+      "description": "Go template and Helm chart template highlighting, with helm-ls.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/helm",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "gotmpl",
+          "extensions": [
+            "gotmpl",
+            "gohtml",
+            "tmpl"
+          ],
+          "filenames": []
+        },
+        {
+          "name": "helm",
+          "extensions": [
+            "tpl"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "helm-ls",
+          "label": "Helm",
+          "languages": [
+            "helm"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-gotmpl",
+          "sha256": "44ee910db99318d5d0b74b0d187ab2c8cbc411ca0be632ad9300e54036a9d822",
+          "size": 1071
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-helm",
+          "sha256": "44ee910db99318d5d0b74b0d187ab2c8cbc411ca0be632ad9300e54036a9d822",
+          "size": 1071
+        },
+        {
+          "path": "grammars/gotmpl.wasm",
+          "sha256": "0b6e60c9d9739be92c8c9d72595be76cac90bfc9cd32c4e6b67e070f79baddf8",
+          "size": 67349
+        },
+        {
+          "path": "grammars/helm.wasm",
+          "sha256": "10f52bad8fcf528e57bb0d835e556c8c51940fdcc8515e434afb12c175ab9df4",
+          "size": 67347
+        },
+        {
+          "path": "languages/gotmpl/highlights.scm",
+          "sha256": "4250deb15d6062d16ecef63fbadd2ca4232be4944a03e0e8aace32085971a962",
+          "size": 1867
+        },
+        {
+          "path": "languages/gotmpl/outline.scm",
+          "sha256": "cbb567a87c38e1b48f2138880f75a0baf0cf4dde370f4357ac864f3db128367c",
+          "size": 59
+        },
+        {
+          "path": "languages/helm/highlights.scm",
+          "sha256": "607dda3933e2faf5a6db8da652a0515ff31932c7688b8712b06faa20801fcb68",
+          "size": 4622
+        },
+        {
+          "path": "languages/helm/injections.scm",
+          "sha256": "735db1e37493367408f28fa2ef24a475e94b213bbee7ca2392cd91de09b2a2ab",
+          "size": 216
+        },
+        {
+          "path": "languages/helm/outline.scm",
+          "sha256": "cbb567a87c38e1b48f2138880f75a0baf0cf4dde370f4357ac864f3db128367c",
+          "size": 59
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "83bd0b0adc4ecbc525a9bbe09b617fa4451dd7ec3b75a166604a43adfd6c11b2",
+          "size": 2123
+        }
+      ]
+    },
+    {
+      "id": "rexa.html",
+      "name": "HTML",
+      "version": "0.1.0",
+      "description": "HTML completion, hover and formatting, with the CSS and JavaScript inside.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/html",
+      "requires": [],
+      "offer_for": [
+        "html"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "vscode-html-language-server",
+          "label": "HTML",
+          "languages": [
+            "html"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "e74fbfaac92710018d6cfa1e80a9ecb8cbe2da1a01ac962381fd8ea25cd9f0d0",
+          "size": 725
+        },
+        {
+          "path": "servers/html/deno.lock",
+          "sha256": "ef06a3c835bdae7556ab0195e5cc6a9a553a1a4a219926b23631ac1eec8c4b15",
+          "size": 7500
+        },
+        {
+          "path": "servers/html/package.json",
+          "sha256": "05d9057ee4ff3ca87a6eac2c4e7b3c085a22a1121235a7bea225f69d92351b72",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "id": "rexa.ini",
+      "name": "INI",
+      "version": "0.1.0",
+      "description": "INI highlighting and outline, for .editorconfig and similar files too.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/ini",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "ini",
+          "extensions": [
+            "ini",
+            "cfg"
+          ],
+          "filenames": [
+            ".editorconfig",
+            ".gitconfig",
+            ".gitmodules",
+            ".npmrc",
+            ".flake8",
+            ".pylintrc",
+            "pip.conf"
+          ]
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-ini",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/ini.wasm",
+          "sha256": "f397f04169d69b3d1e6a8fbc2c92f35264605b13d00ea67257896a7abd417143",
+          "size": 4956
+        },
+        {
+          "path": "languages/ini/highlights.scm",
+          "sha256": "627cfe0cfece1713edc109812cbfee429564f11f7b5d9ad087b75c0db0253d6c",
+          "size": 298
+        },
+        {
+          "path": "languages/ini/outline.scm",
+          "sha256": "3ad4cbc533d6d1b76812baf0c75c40a8be4322962d7a475104c74ef8e8b6c534",
+          "size": 56
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "a1fc0e4a2b53a2d41dcd6298fd8fd2ee9d4f1d264b0744586bd602cfaeb4fc44",
+          "size": 815
+        }
+      ]
+    },
+    {
+      "id": "rexa.java",
+      "name": "Java",
+      "version": "0.1.0",
+      "description": "Java errors, completion and go to definition for Maven and Gradle projects, with Lombok, by Eclipse JDT LS.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/java",
+      "requires": [],
+      "offer_for": [
+        "java"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "jdtls",
+          "label": "Java",
+          "languages": [
+            "java"
+          ],
+          "sandbox": {
+            "network": [
+              "repo.maven.apache.org",
+              "repo1.maven.org",
+              "plugins.gradle.org",
+              "plugins-artifacts.gradle.org",
+              "services.gradle.org"
+            ],
+            "loopback": true,
+            "write_in_modules": [
+              "build",
+              "target",
+              ".gradle"
+            ],
+            "gradle_daemons": "${project_cache}/gradle-daemons"
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "ca9e02723d8e5219056c19c7e891295a7751cb3beee7cd75a477bb025df1a6ed",
+          "size": 6487
+        }
+      ]
+    },
+    {
+      "id": "rexa.jinja",
+      "name": "Jinja",
+      "version": "0.1.0",
+      "description": "Jinja and Twig template highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/jinja",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "jinja",
+          "extensions": [
+            "jinja",
+            "jinja2",
+            "j2",
+            "twig"
+          ],
+          "filenames": []
+        },
+        {
+          "name": "jinja_inline",
+          "extensions": [
+            "jinjainline"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "jinja-lsp",
+          "label": "Jinja",
+          "languages": [
+            "jinja"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-jinja",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-jinja_inline",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "grammars/jinja.wasm",
+          "sha256": "230137f478ad3801150161fc00f75ccfcaf6dc991b13af91ad5769d0a78313cf",
+          "size": 125997
+        },
+        {
+          "path": "grammars/jinja_inline.wasm",
+          "sha256": "05dea2711343fce6791bc8821c01115e8d18ee57b0d5948c45add2811beccad1",
+          "size": 169025
+        },
+        {
+          "path": "languages/jinja/highlights.scm",
+          "sha256": "b786db02660300f269c9adc8b7719687119460bd90065e969fb70e76546fa935",
+          "size": 2344
+        },
+        {
+          "path": "languages/jinja/injections.scm",
+          "sha256": "0d4f0adf6dd8d1aa380868c0c0fa219a7f1b9be17fe2100da56194d6c095b57b",
+          "size": 198
+        },
+        {
+          "path": "languages/jinja/outline.scm",
+          "sha256": "090b665863a225e48fe4800ff46c2501b6d8c383c441c40931da66fc18011f5a",
+          "size": 151
+        },
+        {
+          "path": "languages/jinja_inline/highlights.scm",
+          "sha256": "22e2eb6142964532bf025ae7a3cd65a394826424f7b2046cef0056085d694255",
+          "size": 2188
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "0bb16e86f6575c3069f34891a689b43567e13d250f3d715ecb17978643b5f570",
+          "size": 2214
+        }
+      ]
+    },
+    {
+      "id": "rexa.json",
+      "name": "JSON",
+      "version": "0.1.0",
+      "description": "JSON errors, completion and hover from the schema a file names.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/json",
+      "requires": [],
+      "offer_for": [
+        "json",
+        "jsonc"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "vscode-json-language-server",
+          "label": "JSON",
+          "languages": [
+            "json",
+            "jsonc"
+          ],
+          "sandbox": {
+            "network": [
+              "www.schemastore.org",
+              "json.schemastore.org"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "6d48122185d2d5664ec827fded917003db61cafd2a3c5883475be7fad3a6968b",
+          "size": 802
+        },
+        {
+          "path": "servers/json/deno.lock",
+          "sha256": "ef06a3c835bdae7556ab0195e5cc6a9a553a1a4a219926b23631ac1eec8c4b15",
+          "size": 7500
+        },
+        {
+          "path": "servers/json/package.json",
+          "sha256": "05d9057ee4ff3ca87a6eac2c4e7b3c085a22a1121235a7bea225f69d92351b72",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "id": "rexa.json5",
+      "name": "JSON5",
+      "version": "0.1.0",
+      "description": "JSON5 highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/json5",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "json5",
+          "extensions": [
+            "json5"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-json5",
+          "sha256": "c91845be8393ab50c602041e1b1e96994ad40a1d28fec9b9ee3ffe0933e4e641",
+          "size": 1085
+        },
+        {
+          "path": "grammars/json5.wasm",
+          "sha256": "b322c003f33d1c06aa21f0b8ba19e07a743433efa8bcf8f19f50871a4a493c15",
+          "size": 21073
+        },
+        {
+          "path": "languages/json5/highlights.scm",
+          "sha256": "f30b12c3d05256a09a0909d2a876e2035e911591bce99065764f0fcae78ea4cd",
+          "size": 301
+        },
+        {
+          "path": "languages/json5/outline.scm",
+          "sha256": "9e898733494c2835a16cc2499b62a9a9659bb69b25a15161e4a1c892e9d66851",
+          "size": 83
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "d91febd70bc45c86216913ab7f1a1a8f6fae79a22ea73d44a3ab84fa6649e821",
+          "size": 798
+        }
+      ]
+    },
+    {
+      "id": "rexa.julia",
+      "name": "Julia",
+      "version": "0.1.0",
+      "description": "Julia highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/julia",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "julia",
+          "extensions": [
+            "jl"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-julia",
+          "sha256": "74f800107f200f4e28da33e9c3f86230d37d8f4c0a4916f7111e800c395ee3a2",
+          "size": 1088
+        },
+        {
+          "path": "grammars/julia.wasm",
+          "sha256": "81e4d192ef835a635492eb2e809afcb88963a57a1d7e2abc3cbe56a758262e40",
+          "size": 420199
+        },
+        {
+          "path": "languages/julia/highlights.scm",
+          "sha256": "9323a4304fcbf60328e691cae5dfe083772f5aebd989de96174be64588e8e769",
+          "size": 6909
+        },
+        {
+          "path": "languages/julia/injections.scm",
+          "sha256": "286b9bd0c6207faade73957dea31bf6d2ae5311717901536b48a2471c9e21795",
+          "size": 1813
+        },
+        {
+          "path": "languages/julia/outline.scm",
+          "sha256": "dfd80ac8d90c22a1f3166f7e4d3cef46dee118d1eeb8cda8fca4d9c5d5fe1afa",
+          "size": 708
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "d92336b92eb1236cd4bb4e4f0e4afd797bd2c9da55790161f7c321cb1cf0aa8d",
+          "size": 839
+        }
+      ]
+    },
+    {
+      "id": "rexa.just",
+      "name": "Just",
+      "version": "0.1.0",
+      "description": "justfile highlighting and outline, with just-lsp.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/just",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "just",
+          "extensions": [
+            "just"
+          ],
+          "filenames": [
+            "justfile",
+            "Justfile",
+            ".justfile"
+          ]
+        }
+      ],
+      "servers": [
+        {
+          "name": "just-lsp",
+          "label": "just-lsp",
+          "languages": [
+            "just"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-just",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/just.wasm",
+          "sha256": "b30a10f49eb0fc195d1ce85be0a2839060fe8e02ae0f9cf7e46c8e6fb4cb00cd",
+          "size": 45196
+        },
+        {
+          "path": "languages/just/highlights.scm",
+          "sha256": "62d9b04bb744736fe3a7e7d83c4c962e5ad6afb0740010ca5985777f59f0a42b",
+          "size": 2196
+        },
+        {
+          "path": "languages/just/injections.scm",
+          "sha256": "5b6a3c0424102d4409e9c7f4040eefad50948b33ac60bec097374b66b1c8342e",
+          "size": 1121
+        },
+        {
+          "path": "languages/just/outline.scm",
+          "sha256": "2d3bf9c8ed790c1dfd2613454387eb57c447b81380e08e106dee6a3157e4cde8",
+          "size": 67
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "1bc04fa4878653fa7e03d5927da878bde7c758b301ebfae4e03e68b717a1fdac",
+          "size": 1519
+        }
+      ]
+    },
+    {
+      "id": "rexa.kanagawa",
+      "name": "Kanagawa",
+      "version": "0.1.0",
+      "description": "Kanagawa Wave, Dragon and Lotus.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/kanagawa",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Kanagawa Wave",
+          "appearance": "dark"
+        },
+        {
+          "name": "Kanagawa Dragon",
+          "appearance": "dark"
+        },
+        {
+          "name": "Kanagawa Lotus",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "dfce81e2e5bf5b5b1b440269abc551ddf96a673be9fdf64f082d5802787a4b04",
+          "size": 1073
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "ca164775d538c5c716df6ad1f13f37d330e4ee57e31179270e54b5deb225b730",
+          "size": 298
+        },
+        {
+          "path": "themes/dragon.json",
+          "sha256": "0e9850dba541c01ab3e3b23ac4b17afd0250d6f0ecf86f50c1435ac85fc4d0ff",
+          "size": 2777
+        },
+        {
+          "path": "themes/lotus.json",
+          "sha256": "f5aa9a3e22e6d71e143235cf3579c15ae3e2c1fbd8e10a2ca50e5cd9c1b71058",
+          "size": 2891
+        },
+        {
+          "path": "themes/wave.json",
+          "sha256": "26b8f067ab1fe874fe2ab9065e0faac7204bb645650824f14164ea01331c2bc8",
+          "size": 2889
+        }
+      ]
+    },
+    {
+      "id": "rexa.latex",
+      "name": "LaTeX",
+      "version": "0.1.0",
+      "description": "LaTeX and BibTeX highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/latex",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "latex",
+          "extensions": [
+            "tex",
+            "sty",
+            "cls"
+          ],
+          "filenames": []
+        },
+        {
+          "name": "bibtex",
+          "extensions": [
+            "bib"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-bibtex",
+          "sha256": "e4bfcc87169fdab12e351211541723132f58648a5ffad8f0f45b534349dbed45",
+          "size": 1073
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-latex",
+          "sha256": "7174d0c27fa92745f89c7e64bdf3cdc94eacac77915cad97790d993cdc24a010",
+          "size": 1073
+        },
+        {
+          "path": "grammars/bibtex.wasm",
+          "sha256": "f350ab557cdcb5eecf920e8a1ad560a24e4df6d7ed7c123800244d53f73e606b",
+          "size": 15100
+        },
+        {
+          "path": "grammars/latex.wasm",
+          "sha256": "7d4f111c1fbf0b4a19052ad4cd7ff76826a1f1f54f8dc61f74f4f98b2d3151b2",
+          "size": 3632670
+        },
+        {
+          "path": "languages/bibtex/highlights.scm",
+          "sha256": "9677615f83c0e7e8371a2e13dd1aed1618cb8ac6296d8ac3205a008732105da5",
+          "size": 966
+        },
+        {
+          "path": "languages/bibtex/outline.scm",
+          "sha256": "8b5bf5fc36a43921be53aa30238c69d19a49b972599ca9fedf648e67fd9597fa",
+          "size": 70
+        },
+        {
+          "path": "languages/latex/highlights.scm",
+          "sha256": "0827da0f66abbc930e35262d473b30ee95dc5d5216a0997095409c8a38333482",
+          "size": 7525
+        },
+        {
+          "path": "languages/latex/injections.scm",
+          "sha256": "23c1aef38036b5c462b3d7f179c488333ce05f517b6c58034358fb2e9ff49198",
+          "size": 854
+        },
+        {
+          "path": "languages/latex/outline.scm",
+          "sha256": "aced6932b22a751c562ab32d664cc87a515c6eec1be532783d76c509602c6aed",
+          "size": 263
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "6a4ca3c622c597a8de6e8b1d59daf3917cdfb390c2712e69e79b5031328c90d3",
+          "size": 1263
+        }
+      ]
+    },
+    {
+      "id": "rexa.lua",
+      "name": "Lua",
+      "version": "0.1.0",
+      "description": "Lua warnings, completion and hover.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/lua",
+      "requires": [],
+      "offer_for": [
+        "lua"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "lua-language-server",
+          "label": "Lua",
+          "languages": [
+            "lua"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "7ea76d9f2e2f3ca9928e72bb2f4b65da9223975f8db0c9bde30cf65d3e1dfbc0",
+          "size": 1065
+        }
+      ]
+    },
+    {
+      "id": "rexa.markdown",
+      "name": "Markdown",
+      "version": "0.1.0",
+      "description": "Markdown links, headings and references: completion, navigation and broken-link errors with Marksman.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/markdown",
+      "requires": [],
+      "offer_for": [
+        "markdown"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "marksman",
+          "label": "Marksman",
+          "languages": [
+            "markdown"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "d9f1ff17beda5559a9ea5e7989747d7582779f43a52d64faffbae7b515df370f",
+          "size": 998
+        }
+      ]
+    },
+    {
+      "id": "rexa.mermaid",
+      "name": "Mermaid",
+      "version": "0.1.0",
+      "description": "Mermaid diagram highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/mermaid",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "mermaid",
+          "extensions": [
+            "mmd",
+            "mermaid"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-mermaid",
+          "sha256": "40e46efcec726e70cc95c553ac377674f0a5d2eec6089483ba237af7dae4c54c",
+          "size": 1072
+        },
+        {
+          "path": "grammars/mermaid.wasm",
+          "sha256": "d4559377a33c795e609ac6b1e556aeae3e1d45cb623a2aa2f7b571d86142326b",
+          "size": 201050
+        },
+        {
+          "path": "languages/mermaid/highlights.scm",
+          "sha256": "aa82a2b391c1e82e90a5375c799ea26b715868254d9879bb9feb241ac64f839a",
+          "size": 3578
+        },
+        {
+          "path": "languages/mermaid/outline.scm",
+          "sha256": "a765000ec26b0d3d1b160922f19ebee9c560f585c7cd2ce523285dedb95d0778",
+          "size": 63
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "39373c0f84674b2518d68fe718fd24b6d2dfadd7bf5c81c2ad2ef2dd34efa38b",
+          "size": 803
+        }
+      ]
+    },
+    {
+      "id": "rexa.meson",
+      "name": "Meson",
+      "version": "0.1.0",
+      "description": "Meson build file highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/meson",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "meson",
+          "extensions": [
+            "meson"
+          ],
+          "filenames": [
+            "meson.build",
+            "meson.options",
+            "meson_options.txt"
+          ]
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-meson",
+          "sha256": "62bca3ac5aaf95fdebc7f3d22f061dfa2fabd069c21b89cf18f704ef428f92b9",
+          "size": 1071
+        },
+        {
+          "path": "grammars/meson.wasm",
+          "sha256": "da34572efd97ee9a6e0e0f71449e6a4132d1c78f0ccf7c336a017bd247e610d9",
+          "size": 116737
+        },
+        {
+          "path": "languages/meson/highlights.scm",
+          "sha256": "5e306b5aa53c7fbc459225b4662262b21d6c5eba21dcf57558517be0479ef42c",
+          "size": 946
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "c0e7a30070107375fd826e0515bd1d8cc027877f7683bce2627125ef0b9bf78c",
+          "size": 858
+        }
+      ]
+    },
+    {
+      "id": "rexa.nginx",
+      "name": "nginx",
+      "version": "0.1.0",
+      "description": "nginx configuration highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/nginx",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "nginx",
+          "extensions": [
+            "nginx",
+            "nginxconf"
+          ],
+          "filenames": [
+            "nginx.conf"
+          ]
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-nginx",
+          "sha256": "5edebab3318dc8aabfaf032f62aec7c4a597745948102f5c4a4ab0e1dd218c72",
+          "size": 1071
+        },
+        {
+          "path": "grammars/nginx.wasm",
+          "sha256": "3e4917680c8fd2a26771dac6ef2a905aa30aa34c9392e80d5702b92aea3f48b8",
+          "size": 99169
+        },
+        {
+          "path": "languages/nginx/highlights.scm",
+          "sha256": "4f1bbb7ab4e28f9aad6cd6bfa6d27cbeaf2c3e38bfb5bc3e72b7832d02fa0f91",
+          "size": 729
+        },
+        {
+          "path": "languages/nginx/outline.scm",
+          "sha256": "4bc52ec5dc3ce9c44925ae8c13aacd17c9d8fbd0902cbe1a006c06abb5fe0b90",
+          "size": 72
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "20cddae7b1e9d52952c2ce74bbf0661a35917e5115f88798ce30fc5013fd4610",
+          "size": 821
+        }
+      ]
+    },
+    {
+      "id": "rexa.night-owl",
+      "name": "Night Owl",
+      "version": "0.1.0",
+      "description": "Night Owl and Light Owl.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/night-owl",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Night Owl",
+          "appearance": "dark"
+        },
+        {
+          "name": "Light Owl",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "7167d2a386e197ad4bf85f9bc60653ddce195bfc1243733dc92975e77dc94968",
+          "size": 1070
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "9054c139a86bab5cc7e06790ad29b971d9a3bfe07f6ccd782ca2bad04933c85b",
+          "size": 262
+        },
+        {
+          "path": "themes/light-owl.json",
+          "sha256": "9958e572826e46d9be22b2d0eec2ce53828210a983123bbf9d3e5d5cc06e12a5",
+          "size": 2917
+        },
+        {
+          "path": "themes/night-owl.json",
+          "sha256": "eef4296cdd655610da6fc1ac523c962354e505b5e79780b71707e3ae222df151",
+          "size": 2724
+        }
+      ]
+    },
+    {
+      "id": "rexa.nightfox",
+      "name": "Nightfox",
+      "version": "0.1.0",
+      "description": "The seven fox themes, five dark and two light.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/nightfox",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Nightfox",
+          "appearance": "dark"
+        },
+        {
+          "name": "Duskfox",
+          "appearance": "dark"
+        },
+        {
+          "name": "Nordfox",
+          "appearance": "dark"
+        },
+        {
+          "name": "Terafox",
+          "appearance": "dark"
+        },
+        {
+          "name": "Carbonfox",
+          "appearance": "dark"
+        },
+        {
+          "name": "Dayfox",
+          "appearance": "light"
+        },
+        {
+          "name": "Dawnfox",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "280a27a527db4e93e03d525a1226ee66ca96a2cbaedb3517eccfba40ac0d7a9f",
+          "size": 1070
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "9aabff149abff7249b429cc7bd472ab88db740661c3bd2cec9a60e2c6b2eee5f",
+          "size": 480
+        },
+        {
+          "path": "themes/carbonfox.json",
+          "sha256": "835fbf0e72cb26bbfca41663c71998b0eb59d095ea8987054a6a94eb55b283d4",
+          "size": 2885
+        },
+        {
+          "path": "themes/dawnfox.json",
+          "sha256": "a7ef92c1a8d58a9adfbac7ce263c2b42d66a7e6678e1ec3c0e4d95aba839045e",
+          "size": 2884
+        },
+        {
+          "path": "themes/dayfox.json",
+          "sha256": "3538a91a4891d4379ad29cbf040af82747e3634afa19232bc0ec30c22492c895",
+          "size": 2883
+        },
+        {
+          "path": "themes/duskfox.json",
+          "sha256": "37fe62ad0fc12ff4720b73c1082b4e5738995e58b9c32ba5723a6848831258c4",
+          "size": 2883
+        },
+        {
+          "path": "themes/nightfox.json",
+          "sha256": "20398be8db04cc0c42f8fe12ca0a1e0ab0ff305ee293d5556d33d7d97a071444",
+          "size": 2884
+        },
+        {
+          "path": "themes/nordfox.json",
+          "sha256": "265d06b531d19624a4eab5abb04473ae5bc467f96e3ed1d5fb95ccf2181d787a",
+          "size": 2883
+        },
+        {
+          "path": "themes/terafox.json",
+          "sha256": "4c8b0d79569550f100442a11204daea688c794acc0d1bd50d4cb92da45468a6f",
+          "size": 2883
+        }
+      ]
+    },
+    {
+      "id": "rexa.nord",
+      "name": "Nord",
+      "version": "0.1.0",
+      "description": "The Nord arctic color theme.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/nord",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Nord",
+          "appearance": "dark"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "25ac8188d670bd2ad2ce2f4f55ab88573010ee9f7a4502543cb1eea1e2274f8a",
+          "size": 1132
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "816765a4bd7a47d026e40e2adcb38250c9b90ae237e159db09639ccd11d7d34b",
+          "size": 209
+        },
+        {
+          "path": "themes/nord.json",
+          "sha256": "5f2b68b3304cb13cfdcee693d55e0a34dca6713a55f2dc42418c6f8100d9e8cd",
+          "size": 2721
+        }
+      ]
+    },
+    {
+      "id": "rexa.nushell",
+      "name": "Nushell",
+      "version": "0.1.0",
+      "description": "Nushell highlighting and outline, with the language server built into nu.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/nushell",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "nu",
+          "extensions": [
+            "nu"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "nu-lsp",
+          "label": "Nushell",
+          "languages": [
+            "nu"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-nu",
+          "sha256": "e189616e535e9f7bf410a72e6fc51ad1e0ae461c58d592e186c2669daa5d1e5d",
+          "size": 1094
+        },
+        {
+          "path": "grammars/nu.wasm",
+          "sha256": "266ae74a6210a5a38429258298384d9fac45a80836505762b121abcce04de926",
+          "size": 2194692
+        },
+        {
+          "path": "languages/nu/highlights.scm",
+          "sha256": "ca4a88bbe26fdd26f2a22bc1a415a8f54ad1f9efdf1de09c2ea4360b66dce97d",
+          "size": 5895
+        },
+        {
+          "path": "languages/nu/outline.scm",
+          "sha256": "533146d9c698469fdcab33120f70df4f5efaff4941b86d5e36341e65a575970c",
+          "size": 137
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "b9a4ef3c5cda26265dacabb5e4e0f1b5c43fba0821a2b96e4d3ecc0129f71228",
+          "size": 1053
+        }
+      ]
+    },
+    {
+      "id": "rexa.odin",
+      "name": "Odin",
+      "version": "0.1.0",
+      "description": "Odin highlighting and outline, with the Odin Language Server.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/odin",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "odin",
+          "extensions": [
+            "odin"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "ols",
+          "label": "OLS",
+          "languages": [
+            "odin"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-odin",
+          "sha256": "099c44248f8cf353123211318680e93465587c005a4b3730ce8cb5334de043d6",
+          "size": 1101
+        },
+        {
+          "path": "grammars/odin.wasm",
+          "sha256": "872f76dc6c93cb1547c98c3ef0f8019393d767fce24739a448fef5f556d2e38e",
+          "size": 2236846
+        },
+        {
+          "path": "languages/odin/highlights.scm",
+          "sha256": "7ecc303d909f6b8327ccaef5f1515f0b244bb6f8588bfe1913ae26853a129110",
+          "size": 4444
+        },
+        {
+          "path": "languages/odin/outline.scm",
+          "sha256": "e634329ae9a4b0d5c439adf79db3817c630c59df81394534a75d7baf5f433504",
+          "size": 274
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "af482e23538babda955c9031f6ce19fcd4b92106be98263302a1cd5615f99042",
+          "size": 1513
+        }
+      ]
+    },
+    {
+      "id": "rexa.one-dark-pro",
+      "name": "One Dark Pro",
+      "version": "0.1.0",
+      "description": "One Dark Pro, with One Light as its light theme.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/one-dark-pro",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "One Dark Pro",
+          "appearance": "dark"
+        },
+        {
+          "name": "One Light",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "b4bdb28c670386f4fa093650b0bb8773714ce53171a2d1a9adb81756119200f1",
+          "size": 1080
+        },
+        {
+          "path": "LICENSE-one-light",
+          "sha256": "3ef9ebb4bf1676792b5c98efaaf27335a3f6c5861c68d952e565df2fa7524d5e",
+          "size": 1079
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "ed619d475a1ef202d0a5f605c434481621ba1239cc240dfb4b10b43e76119f94",
+          "size": 295
+        },
+        {
+          "path": "themes/one-dark-pro.json",
+          "sha256": "a91a505fda57dbb1ee776451de8fb1219a3b1ffb191b61685b4609b94f4c9b11",
+          "size": 2890
+        },
+        {
+          "path": "themes/one-light.json",
+          "sha256": "50665740d8c25b3e6de91e175f4af6988cd9f1039f7f7edfd885767608ff2acb",
+          "size": 2560
+        }
+      ]
+    },
+    {
+      "id": "rexa.perl",
+      "name": "Perl",
+      "version": "0.1.0",
+      "description": "Perl highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/perl",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "perl",
+          "extensions": [
+            "pl",
+            "pm",
+            "t"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-perl",
+          "sha256": "68a9a526ae357ed5a2f8ca5dabb14131b283554b69639bb04816088d4b1f2fa0",
+          "size": 1071
+        },
+        {
+          "path": "grammars/perl.wasm",
+          "sha256": "39ef6784fea9aba4560beaedfa3581d8cd5ba50410153dfcc21e2f8a48695ff2",
+          "size": 1650462
+        },
+        {
+          "path": "languages/perl/highlights.scm",
+          "sha256": "635ad691c60a7a7579e5e78833f5932da86e7568828ee1f0b4832c64e5443522",
+          "size": 6634
+        },
+        {
+          "path": "languages/perl/injections.scm",
+          "sha256": "02780254a4c4f623d4729fad6febea2ea920f228673a14b9bc107a272780e28d",
+          "size": 494
+        },
+        {
+          "path": "languages/perl/outline.scm",
+          "sha256": "c81c8c14f3f7664f956cdef6123c86033f1e5ac0c027415d9c8e4643cacf8732",
+          "size": 140
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "25f50d298a4ff774cbf6920cfd01083d956df03a187ead55388ef87c6cd8c355",
+          "size": 807
+        }
+      ]
+    },
+    {
+      "id": "rexa.php",
+      "name": "PHP",
+      "version": "0.1.0",
+      "description": "PHP errors, completion and navigation with Intelephense, which is downloaded from npm under its own license; premium features need the author's key.",
+      "license": "LicenseRef-Intelephense",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/php",
+      "requires": [],
+      "offer_for": [
+        "php"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "intelephense",
+          "label": "PHP",
+          "languages": [
+            "php"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "eec649e58c3b96c0b50a107a6e61a9bc4be931aa9d2bb5897836520935276b63",
+          "size": 807
+        },
+        {
+          "path": "servers/php/deno.lock",
+          "sha256": "6c8c48aec00fd4d44c02d5e24fc85120be4522bd15eda2c8101d5c23178919b9",
+          "size": 28502
+        },
+        {
+          "path": "servers/php/package.json",
+          "sha256": "2268b30a29cf10a81d0f20d566adca83483a8185bc25442983622abcfef7abf7",
+          "size": 76
+        }
+      ]
+    },
+    {
+      "id": "rexa.powershell",
+      "name": "PowerShell",
+      "version": "0.1.0",
+      "description": "PowerShell highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/powershell",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "powershell",
+          "extensions": [
+            "ps1",
+            "psm1",
+            "psd1"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-powershell",
+          "sha256": "1fca8454c0d77a73f9922a52d39e1f7c339f5da5d03f2766eff66b859fa19477",
+          "size": 1068
+        },
+        {
+          "path": "grammars/powershell.wasm",
+          "sha256": "f97106f7c6d9d96d3c6de6c57cbf025f4efba30ec7ab02f632fb9cdc2dfe0506",
+          "size": 1012241
+        },
+        {
+          "path": "languages/powershell/highlights.scm",
+          "sha256": "34d5b0fa977c213b6e8d50af0ce30f93b030e40bee56ae0a4da17046e20fdd50",
+          "size": 9603
+        },
+        {
+          "path": "languages/powershell/outline.scm",
+          "sha256": "02ca386ba1f3da4cb1e46be57223368ea5d2d43c03a26a6764ee2a428b5bce7d",
+          "size": 187
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "1c0141302863b8f6ab7ec22a669ff3cd11ed5da57dbc71f638afa4b7d91603af",
+          "size": 891
+        }
+      ]
+    },
+    {
+      "id": "rexa.prisma",
+      "name": "Prisma",
+      "version": "0.1.0",
+      "description": "Prisma schema errors, completion and formatting.",
+      "license": "Apache-2.0",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/prisma",
+      "requires": [],
+      "offer_for": [
+        "prisma"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "prisma-language-server",
+          "label": "Prisma",
+          "languages": [
+            "prisma"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "f39c2022de0a14645edb318a56e076ee6f8d8cde3f30ad3e2bc8725acfcbbeb0",
+          "size": 576
+        },
+        {
+          "path": "servers/prisma/deno.lock",
+          "sha256": "d5c86bbf5df34f65bdfbb13add82bf0f1adf0b87e4a8b724b79b98dac03187cc",
+          "size": 7825
+        },
+        {
+          "path": "servers/prisma/package.json",
+          "sha256": "15cc048d8d8a68f618aa0c549de70ab2da4454228231f3f423da4816b3b31f86",
+          "size": 88
+        }
+      ]
+    },
+    {
+      "id": "rexa.proto",
+      "name": "Protocol Buffers",
+      "version": "0.1.0",
+      "description": "Protocol Buffers errors, completion and navigation with Buf.",
+      "license": "Apache-2.0",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/proto",
+      "requires": [],
+      "offer_for": [
+        "proto"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "buf",
+          "label": "Buf",
+          "languages": [
+            "proto"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "581f918c348745643564f01df8bf899f29b555dce88007406739bde7c47cdba2",
+          "size": 1013
+        }
+      ]
+    },
+    {
+      "id": "rexa.python",
+      "name": "Python",
+      "version": "0.1.0",
+      "description": "Python type errors, completion and navigation with Pyright.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/python",
+      "requires": [],
+      "offer_for": [
+        "python"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "pyright",
+          "label": "Python",
+          "languages": [
+            "python"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "c025e286adcc10ece8212383dba4705db3fdc5864ea6f0535775b0007b492f6f",
+          "size": 686
+        },
+        {
+          "path": "servers/python/deno.lock",
+          "sha256": "5202d314a499722b6be75c06fc4160741e877d26ef9b1eb2c72fc0b5cae43a1f",
+          "size": 630
+        },
+        {
+          "path": "servers/python/package.json",
+          "sha256": "78387dc4f6ef9aa265785b3299c400dbf671c99ed9dd3b2312ff6e3f7d7d5c56",
+          "size": 72
+        }
+      ]
+    },
+    {
+      "id": "rexa.r",
+      "name": "R",
+      "version": "0.1.0",
+      "description": "R highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/r",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "r",
+          "extensions": [
+            "r"
+          ],
+          "filenames": [
+            ".Rprofile"
+          ]
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-r",
+          "sha256": "de2e49529f03d573bc3fa229dc83acfe22c63a5ad1766b289563edfd45b72dea",
+          "size": 1078
+        },
+        {
+          "path": "grammars/r.wasm",
+          "sha256": "3292def70de210bc26651898be15d497fdbca5f4ed3f329b90614eeea135a6a7",
+          "size": 484875
+        },
+        {
+          "path": "languages/r/highlights.scm",
+          "sha256": "a8bd69008ba4e9528a5db7b86fbcb1eb38dabcdfdbbc21b04565fc267b8a2344",
+          "size": 1859
+        },
+        {
+          "path": "languages/r/outline.scm",
+          "sha256": "9d438d1eecd31f98362d3df30fb7f8c11f462479f3fd6c33246c302d7a1f1c36",
+          "size": 94
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "adb6c88a54e37759cd15374d42d6fa4233ccf92035fae482c10cbcc65d970fe0",
+          "size": 786
+        }
+      ]
+    },
+    {
+      "id": "rexa.rose-pine",
+      "name": "Rosé Pine",
+      "version": "0.1.0",
+      "description": "Rosé Pine, Moon and Dawn.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/rose-pine",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Rosé Pine",
+          "appearance": "dark"
+        },
+        {
+          "name": "Rosé Pine Moon",
+          "appearance": "dark"
+        },
+        {
+          "name": "Rosé Pine Dawn",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "fb2535bcb42729f0547691eea7feee12d6870d184d704a7a929513973974d7bd",
+          "size": 1067
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "573639f322c55f04265fd47e0490f6744c3cd752f8300701cb031ef48452ba12",
+          "size": 292
+        },
+        {
+          "path": "themes/dawn.json",
+          "sha256": "96a553cf05b4be6c1f657633fd44a83611924ade17ca2ce0c5a026b398f59722",
+          "size": 2731
+        },
+        {
+          "path": "themes/main.json",
+          "sha256": "966815483627e4313e5886560ce845897a6e9624689ff76383b0533ab5b9734a",
+          "size": 2725
+        },
+        {
+          "path": "themes/moon.json",
+          "sha256": "16433bb983235037e77ad49be2c6b9b5e9fc1cd5aca8a6aa47ebeed4081ccc24",
+          "size": 2730
+        }
+      ]
+    },
+    {
+      "id": "rexa.ruff",
+      "name": "Ruff",
+      "version": "0.1.0",
+      "description": "Python lint warnings and formatting with Ruff.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/ruff",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [
+        {
+          "name": "ruff",
+          "label": "Ruff",
+          "languages": [
+            "python"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "ff770e30da6cfb70535467ddd48b6d757a63dabce3d4e73750d11989412482e9",
+          "size": 1024
+        }
+      ]
+    },
+    {
+      "id": "rexa.rust",
+      "name": "Rust",
+      "version": "0.1.0",
+      "description": "rust-analyzer in a sandbox: a project's build scripts and macros cannot open the rest of your files, and can reach only crates.io.",
+      "license": "Apache-2.0",
+      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "path": "plugins/rust",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [
+        {
+          "name": "rust-analyzer",
+          "label": "Rust",
+          "languages": [
+            "rust"
+          ],
+          "sandbox": {
+            "read": [
+              "~/.rustup",
+              "~/.cargo"
+            ],
+            "write": [
+              "${project}/Cargo.lock"
+            ],
+            "deny": [
+              "~/.cargo/credentials.toml",
+              "~/.cargo/credentials"
+            ],
+            "network": [
+              "index.crates.io",
+              "static.crates.io"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "c4ad86b9510c24c0fe96111311601b546136a4d82d9dd1d99c10544b60235286",
+          "size": 1106
+        }
+      ]
+    },
+    {
+      "id": "rexa.scss",
+      "name": "SCSS",
+      "version": "0.1.0",
+      "description": "SCSS highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/scss",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "scss",
+          "extensions": [
+            "scss"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-scss",
+          "sha256": "81ac283acf0719011b9b412b0c3e12190b1aa0554e58ddb38474b9d3ea15d9bd",
+          "size": 1083
+        },
+        {
+          "path": "grammars/scss.wasm",
+          "sha256": "3bab5d474a88da41416a430b9163ed2ab4ec07d22380ca696933bcea2e2ac0c9",
+          "size": 470567
+        },
+        {
+          "path": "languages/scss/highlights.scm",
+          "sha256": "acfb2851df9f559b693cc22f7331f973e6c04afffa3bbc81b5398ff9eff4c703",
+          "size": 5687
+        },
+        {
+          "path": "languages/scss/outline.scm",
+          "sha256": "34c86423cb7d55e8b0d862f2fda6cbb38e96de6b3e40394ddd73ea8c41357ba3",
+          "size": 162
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "ad4861a3e4527e4aea1c2fddd8861efc4e2f8f1a872098f95fe2ddce1870394b",
+          "size": 790
+        }
+      ]
+    },
+    {
+      "id": "rexa.snazzy",
+      "name": "Snazzy",
+      "version": "0.1.0",
+      "description": "The elegant Snazzy theme with bright colors.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/snazzy",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Snazzy",
+          "appearance": "dark"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0",
+          "size": 1109
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "6660acb04960e3bb73b46b3b9291e0d79fb4bd93a07776a7253e3613cb598ef7",
+          "size": 231
+        },
+        {
+          "path": "themes/snazzy.json",
+          "sha256": "6e3905b0c80472f4f7cbcbff996ec7b84793a5d790293aec3cc900af08fe9846",
+          "size": 2664
+        }
+      ]
+    },
+    {
+      "id": "rexa.solarized",
+      "name": "Solarized",
+      "version": "0.1.0",
+      "description": "Solarized dark and light.",
+      "license": "MIT",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/solarized",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Solarized Dark",
+          "appearance": "dark"
+        },
+        {
+          "name": "Solarized Light",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "494aefdabf86acce06bd63001ad8aedad4ee38da23509d3f917d95aa3368b9a6",
+          "size": 1061
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "21f90f10248266d9dac0883655c9ea01684c3d664981907e5b0e368d8eb0b81d",
+          "size": 254
+        },
+        {
+          "path": "themes/dark.json",
+          "sha256": "5a89310675254b142fb1a0f536c198f213c149c2be7dd246fb98e49289f20dc9",
+          "size": 2727
+        },
+        {
+          "path": "themes/light.json",
+          "sha256": "63fb7f1e6e27544a75225e09dce289a6017ec497e32d3442a5949f0b4414eabd",
+          "size": 2729
+        }
+      ]
+    },
+    {
+      "id": "rexa.solidity",
+      "name": "Solidity",
+      "version": "0.1.0",
+      "description": "Solidity highlighting and outline.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/solidity",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "solidity",
+          "extensions": [
+            "sol"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-solidity",
+          "sha256": "8844f0cc9b76b9c8a9d0251904eb7536b6bb9976e0ec577e8f27ab96d42523ef",
+          "size": 1054
+        },
+        {
+          "path": "grammars/solidity.wasm",
+          "sha256": "e779f004ae5348c4a4a1fd774e03f911b62b466f5493691079196fc5980da481",
+          "size": 511032
+        },
+        {
+          "path": "languages/solidity/highlights.scm",
+          "sha256": "d692f7752f5c83095025a9ed12fd66b28ccdcbec4a4b2682b7368dcac760f888",
+          "size": 4335
+        },
+        {
+          "path": "languages/solidity/outline.scm",
+          "sha256": "c7be88cfd86ae32396665d4c52054581569e445f8ff2f40c83759edb77542066",
+          "size": 456
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "d90995b1e865089b36f0e36d784cb9bfba01dc63936fdcf715d7e2fcb7e44246",
+          "size": 826
+        }
+      ]
+    },
+    {
+      "id": "rexa.svelte",
+      "name": "Svelte",
+      "version": "0.1.0",
+      "description": "Svelte components: errors, completion and hover, and .svelte imports in TypeScript.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/svelte",
+      "requires": [
+        "rexa.typescript"
+      ],
+      "offer_for": [
+        "svelte"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "svelte-language-server",
+          "label": "Svelte",
+          "languages": [
+            "svelte"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "33fa5ad384363c32ec606e8a4153e8f0637f0ef264b13ed41e38e5c248231438",
+          "size": 814
+        },
+        {
+          "path": "servers/svelte/deno.lock",
+          "sha256": "f997433a857cbc6d6d8e55c2f13c2d090d1879ff853f5de9678470601eb07b09",
+          "size": 11801
+        },
+        {
+          "path": "servers/svelte/package.json",
+          "sha256": "d1fb85664da141c9748ae917779bf1ce3c06d2ed2cee1b184ddb82e87d1c56c8",
+          "size": 179
+        }
+      ]
+    },
+    {
+      "id": "rexa.systemd",
+      "name": "Desktop and systemd units",
+      "version": "0.1.0",
+      "description": "Highlighting and outline for .desktop files and systemd units, with systemd-lsp.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/systemd",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "desktop",
+          "extensions": [
+            "desktop"
+          ],
+          "filenames": []
+        },
+        {
+          "name": "systemd",
+          "extensions": [
+            "service",
+            "socket",
+            "timer",
+            "target",
+            "mount"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "systemd-lsp",
+          "label": "systemd",
+          "languages": [
+            "systemd"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-desktop",
+          "sha256": "5bc7e4feb189430ab358ba74589b0f94096e4f9bf19faedd3dcfe14efdf29fde",
+          "size": 1055
+        },
+        {
+          "path": "grammars/desktop.wasm",
+          "sha256": "c72cb0c424a09809270bd2881b39392954457337e58c41283274cd8a408d668f",
+          "size": 9702
+        },
+        {
+          "path": "languages/desktop/highlights.scm",
+          "sha256": "b10c3bb51fc9063f4a8887c28b04f6f746cf4f9d12d7d32a33574da9fd3cea08",
+          "size": 3058
+        },
+        {
+          "path": "languages/desktop/injections.scm",
+          "sha256": "500e098751fabab721a86883bb1822476312b5c0627a6a97863d7af70f542335",
+          "size": 259
+        },
+        {
+          "path": "languages/desktop/outline.scm",
+          "sha256": "b266801a4e1f3b86729b37eda312358e92793a2c05d733db934e3c7d1742522b",
+          "size": 52
+        },
+        {
+          "path": "languages/systemd/highlights.scm",
+          "sha256": "b10c3bb51fc9063f4a8887c28b04f6f746cf4f9d12d7d32a33574da9fd3cea08",
+          "size": 3058
+        },
+        {
+          "path": "languages/systemd/injections.scm",
+          "sha256": "500e098751fabab721a86883bb1822476312b5c0627a6a97863d7af70f542335",
+          "size": 259
+        },
+        {
+          "path": "languages/systemd/outline.scm",
+          "sha256": "b266801a4e1f3b86729b37eda312358e92793a2c05d733db934e3c7d1742522b",
+          "size": 52
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "2cbc3cade713f57ed3b0f8bc84676d031865c56ca5b1e4f6281ec8899778c473",
+          "size": 1763
+        }
+      ]
+    },
+    {
+      "id": "rexa.tailwind",
+      "name": "Tailwind CSS",
+      "version": "0.1.0",
+      "description": "Tailwind CSS class completion, hover and warnings.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/tailwind",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [
+        {
+          "name": "tailwindcss-language-server",
+          "label": "Tailwind CSS",
+          "languages": [
+            "html",
+            "css",
+            "scss",
+            "javascript",
+            "jsx",
+            "typescript",
+            "tsx",
+            "vue",
+            "svelte",
+            "astro"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "9a8d2df941f7861a10a72bf29fcab479d47f20e4550ced0a57c85b5f36994432",
+          "size": 879
+        },
+        {
+          "path": "servers/tailwind/deno.lock",
+          "sha256": "8271d3f8d3d2dd7b4fb9bc1926b9d078e64295d0fc0e990bfb0f176032b9a850",
+          "size": 434
+        },
+        {
+          "path": "servers/tailwind/package.json",
+          "sha256": "6df8ea772d846d4221112eb77de175855973369e9045137519dc7a9840992078",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "id": "rexa.terraform",
+      "name": "Terraform",
+      "version": "0.1.0",
+      "description": "Terraform errors, completion and hover.",
+      "license": "MPL-2.0",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/terraform",
+      "requires": [],
+      "offer_for": [
+        "hcl"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "terraform-ls",
+          "label": "Terraform",
+          "languages": [
+            "hcl"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "f49f3c7a114b5bdfa48f17ec948426930cdea9e5e9677c174be843f8a5a9120b",
+          "size": 991
+        }
+      ]
+    },
+    {
+      "id": "rexa.tokyo-night",
+      "name": "Tokyo Night",
+      "version": "0.1.0",
+      "description": "Tokyo Night in its night, storm, moon and day styles.",
+      "license": "Apache-2.0",
+      "rev": "749a43b64a8badf9bb89f8699437e1db4327f384",
+      "path": "plugins/tokyo-night",
+      "requires": [],
+      "offer_for": [],
+      "languages": [],
+      "servers": [],
+      "themes": [
+        {
+          "name": "Tokyo Night",
+          "appearance": "dark"
+        },
+        {
+          "name": "Tokyo Night Storm",
+          "appearance": "dark"
+        },
+        {
+          "name": "Tokyo Night Moon",
+          "appearance": "dark"
+        },
+        {
+          "name": "Tokyo Night Day",
+          "appearance": "light"
+        }
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "03ee4b551aba9a8e6e9d5cfeb5bd7f8e481bb0f5c4ff50e0a42e5c415b10ca43",
+          "size": 367
+        },
+        {
+          "path": "themes/day.json",
+          "sha256": "12eb32d0bdb5e970076890e0ba8794f08cf72f77200ff6ac60c53588824fc250",
+          "size": 2892
+        },
+        {
+          "path": "themes/moon.json",
+          "sha256": "dc2acd9b0538963d9a59441ccb00951425eeb3911041851c5a02a58b2ecdb467",
+          "size": 2892
+        },
+        {
+          "path": "themes/night.json",
+          "sha256": "b654c026d8eed7da918c6b4fa7827b8d49fc7dbba02b9a64fc710877a67ee572",
+          "size": 2887
+        },
+        {
+          "path": "themes/storm.json",
+          "sha256": "5d19724c49954fbf24d770fdb8d1763ea34c5c3b09f94a6084ce8d2cd0485fde",
+          "size": 2893
+        }
+      ]
+    },
+    {
+      "id": "rexa.toml",
+      "name": "TOML",
+      "version": "0.1.0",
+      "description": "TOML errors, completion and formatting with Tombi, using the schemas it carries and those a file names beside it.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/toml",
+      "requires": [],
+      "offer_for": [
+        "toml"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "tombi",
+          "label": "Tombi",
+          "languages": [
+            "toml"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "1cfbe004d794f1d4f64b3bb5fc1eb1073cb5bceca63fa30fa0e33cb1fb58a52a",
+          "size": 1237
+        }
+      ]
+    },
+    {
+      "id": "rexa.typescript",
+      "name": "TypeScript",
+      "version": "0.1.0",
+      "description": "TypeScript and JavaScript errors, completion and navigation, with the project's own TypeScript when it has one.",
+      "license": "Apache-2.0",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/typescript",
+      "requires": [],
+      "offer_for": [
+        "typescript",
+        "tsx",
+        "javascript",
+        "jsx"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "typescript-language-server",
+          "label": "TypeScript",
+          "languages": [
+            "typescript",
+            "tsx",
+            "javascript",
+            "jsx"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "2df4fc9f514276b384b2e8dd702049507ed9e67e6f50748c18b22668ca1de103",
+          "size": 813
+        },
+        {
+          "path": "servers/typescript/deno.lock",
+          "sha256": "eabeac757386ff1fff4936a944a28f3bcb15d43695f19cb7592b7641c1a0563b",
+          "size": 662
+        },
+        {
+          "path": "servers/typescript/package.json",
+          "sha256": "56808dc1ec636b755f17a6b52f5aa76eaae3c5fbaac059bd7c6b7254d36ea853",
+          "size": 116
+        }
+      ]
+    },
+    {
+      "id": "rexa.typst",
+      "name": "Typst",
+      "version": "0.1.0",
+      "description": "Typst highlighting, outline and the Tinymist language server.",
+      "license": "MIT",
+      "rev": "c77904c3a297987a3dce8349b541f3672fa90992",
+      "path": "plugins/typst",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "typst",
+          "extensions": [
+            "typ"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "tinymist",
+          "label": "Tinymist",
+          "languages": [
+            "typst"
+          ],
+          "sandbox": {
+            "read": [
+              "~/Library/Fonts"
+            ],
+            "network": [
+              "packages.typst.org"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "grammars/LICENSE-tree-sitter-typst",
+          "sha256": "0d129fe54977b282fa928da9bcf1f609d3388b54862361c9292d83605f71bd4b",
+          "size": 1075
+        },
+        {
+          "path": "grammars/typst.wasm",
+          "sha256": "dbbf890c26343146e9e4a646d766211c2171f853b1807dad6bd510aeb3067737",
+          "size": 759807
+        },
+        {
+          "path": "languages/typst/highlights.scm",
+          "sha256": "5d5e9c891dcdd9feb010bf534a3037bcf05c158ea3b617171154d3579b07012a",
+          "size": 1827
+        },
+        {
+          "path": "languages/typst/injections.scm",
+          "sha256": "46aa84c4b0a3c9a4f5dda9e7181aae446e858967a1cd9d6b4936bd564ec7986b",
+          "size": 118
+        },
+        {
+          "path": "languages/typst/outline.scm",
+          "sha256": "620c9c99238c4526672bd5e75079edd7a54469c8277664db40f2ba22ff20e1b0",
+          "size": 147
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "66f3b2e8f4f703b287236160db91d0171f0ebd596a31353e09089c59be67825e",
+          "size": 1805
+        }
+      ]
+    },
+    {
+      "id": "rexa.vue",
+      "name": "Vue",
+      "version": "0.1.0",
+      "description": "Vue single-file components: template, style and TypeScript checks.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/vue",
+      "requires": [
+        "rexa.typescript"
+      ],
+      "offer_for": [
+        "vue"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "vue-language-server",
+          "label": "Vue",
+          "languages": [
+            "vue"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "7f9c7da1379e4e19fb2f7fbbb8ef19f772056d679a0522c7492ec0ed7e02ad82",
+          "size": 1189
+        },
+        {
+          "path": "servers/vue/deno.lock",
+          "sha256": "203aa79ad05d62ddad3e0b7174948a4cb74e5c18644f587b4770fc1b0b06186d",
+          "size": 21655
+        },
+        {
+          "path": "servers/vue/package.json",
+          "sha256": "ff61582d71933e8f1bb227090bfb1c419587f4215c16adc3689374256cc98a09",
+          "size": 149
+        }
+      ]
+    },
+    {
+      "id": "rexa.wgsl",
+      "name": "WGSL",
+      "version": "0.1.0",
+      "description": "WGSL shader highlighting and outline, with wgsl-analyzer.",
+      "license": "Apache-2.0",
+      "rev": "47fbeab6500cd1fdfc002353a09a01c498b2f620",
+      "path": "plugins/wgsl",
+      "requires": [],
+      "offer_for": [],
+      "languages": [
+        {
+          "name": "wgsl",
+          "extensions": [
+            "wgsl"
+          ],
+          "filenames": []
+        }
+      ],
+      "servers": [
+        {
+          "name": "wgsl-analyzer",
+          "label": "wgsl-analyzer",
+          "languages": [
+            "wgsl"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "LICENSE-nvim-treesitter",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "size": 11357
+        },
+        {
+          "path": "grammars/LICENSE-tree-sitter-wgsl",
+          "sha256": "d1b7f7ca8ec73d915cec4aa64d9e8b7f2d89b874225d4532e00d9c36c98528fe",
+          "size": 1070
+        },
+        {
+          "path": "grammars/wgsl.wasm",
+          "sha256": "c305e736826101cbec1922cc35e614b81bf684c09ebd4a5a7b76823a8fde5ae1",
+          "size": 66698
+        },
+        {
+          "path": "languages/wgsl/highlights.scm",
+          "sha256": "c403e4fc3895922c093e4ce81b7fd6094e110865b08aad82026c42466c7c54d5",
+          "size": 1482
+        },
+        {
+          "path": "languages/wgsl/outline.scm",
+          "sha256": "3960e3c276cf4f6bbcce17d68e36a0ea58ae76188876d5059961cc3150acc24f",
+          "size": 131
+        },
+        {
+          "path": "plugin.toml",
+          "sha256": "64c975bdefeed816fd86196154157df185c3803faa582541d2054b1525d64b4a",
+          "size": 1290
+        }
+      ]
+    },
+    {
+      "id": "rexa.yaml",
+      "name": "YAML",
+      "version": "0.1.0",
+      "description": "YAML errors, completion and hover, checked against SchemaStore schemas.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/yaml",
+      "requires": [],
+      "offer_for": [
+        "yaml"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "yaml-language-server",
+          "label": "YAML",
+          "languages": [
+            "yaml"
+          ],
+          "sandbox": {
+            "network": [
+              "www.schemastore.org",
+              "json.schemastore.org"
+            ]
+          }
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "11ea672078bed4b544d1abca8dc4e97fca1850fd8abcdc4fabaa69b65eaf3779",
+          "size": 744
+        },
+        {
+          "path": "servers/yaml/deno.lock",
+          "sha256": "42b78a3c904be09ee2faeb9c9c01e89ffa324a487bd3f8c51cdf48c4e367c02e",
+          "size": 4247
+        },
+        {
+          "path": "servers/yaml/package.json",
+          "sha256": "12f0d3ae49637d88f416767e871d6dcbd0bc7a76fcbab8e741372da5884b23b5",
+          "size": 83
+        }
+      ]
+    },
+    {
+      "id": "rexa.zig",
+      "name": "Zig",
+      "version": "0.1.0",
+      "description": "Zig errors, completion and navigation with ZLS; the standard library needs Zig on PATH.",
+      "license": "MIT",
+      "rev": "f3ff574bde83048ffa331ee3225bd2c7436e32b7",
+      "path": "plugins/zig",
+      "requires": [],
+      "offer_for": [
+        "zig"
+      ],
+      "languages": [],
+      "servers": [
+        {
+          "name": "zls",
+          "label": "Zig",
+          "languages": [
+            "zig"
+          ],
+          "sandbox": {}
+        }
+      ],
+      "themes": [],
+      "files": [
+        {
+          "path": "plugin.toml",
+          "sha256": "a098f9c7a58172dd75e36566938ef3cfc187816ee0e44203596853aa3af34a71",
+          "size": 948
+        }
+      ]
+    }
+  ]
+}
